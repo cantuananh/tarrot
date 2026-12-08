@@ -174,7 +174,7 @@
   <!-- Bước: chọn lá -->
   <section class="panel compact" id="stepPick" hidden aria-labelledby="pickTitle">
     <h2 class="h3" id="pickTitle">Hít thở chậm. Chọn thêm 3 lá</h2>
-    <p class="small muted" id="pickHint">Vuốt ngang để xoay vòng bài, chạm vào lá bạn thấy cuốn hút.</p>
+    <p class="small muted" id="pickHint">Đặt ngón tay lên vòng bài và rê nhẹ, lá dưới tay sẽ nhô lên. Thả tay để rút lá đó.</p>
     <div class="positions" id="pickPositions"><span>Quá khứ</span><span>Hiện tại</span><span>Tương lai</span></div>
     <div class="actions"><button class="btn btn-ghost btn-block" id="intuitionBtn" type="button">Để trực giác chọn</button></div>
   </section>
@@ -1052,13 +1052,48 @@ function updateShuffle(now) {
 }
 
 /* ---------- Bước chọn lá ---------- */
-const FAN_R = 3.2, FAN_A = THREE.MathUtils.degToRad(150);
+const FAN_A = THREE.MathUtils.degToRad(150);
+let FAN_R = 3.2, FAN_Z = -1.2; // bán kính & vị trí đỉnh vòng cung — tính lại theo màn hình
+/* Co vòng bài cho hai đầu nằm gọn trong màn hình (không tràn viền) */
+function fitFan() {
+  const v = presetVectors('fan');
+  const cam = new THREE.PerspectiveCamera(camera.fov, camera.aspect, 0.05, 300);
+  cam.position.copy(v.pos); cam.lookAt(v.target); cam.updateMatrixWorld();
+  // Mép trên của bảng hướng dẫn (toạ độ màn hình -1..1): vòng bài phải nằm phía trên nó
+  const panelTop = panels.pick.hidden ? canvas.clientHeight : panels.pick.getBoundingClientRect().top;
+  const minY = 1 - (2 * (panelTop - 12)) / canvas.clientHeight;
+  const th = FAN_A / 2, halfL = CARD_H / 2 + 0.06, halfW = CARD_W / 2;
+  const tmp = new THREE.Vector3();
+  const fits = (R, Z) => [[R + halfL, halfW], [R - halfL, halfW], [R + halfL, -halfW], [R - halfL, -halfW]].every(([r, t]) => {
+    // các góc của lá ở đầu vòng cung — chỗ dễ tràn mép và dễ bị bảng che nhất
+    tmp.set(r * Math.sin(th) + t * Math.cos(th), 0.05, -r * Math.cos(th) + t * Math.sin(th) + R + Z).project(cam);
+    return Math.abs(tmp.x) <= 0.94 && tmp.y >= minY;
+  });
+  const zs = camera.aspect < 1 ? [-0.5, -0.75, -1.0, -1.25] : [-1.2]; // màn hình dọc: ưu tiên kéo vòng bài lại gần cho to
+  for (let R = 3.2; R >= 0.8; R -= 0.05) for (const Z of zs) if (fits(R, Z)) { FAN_R = R; FAN_Z = Z; return; }
+  FAN_R = 0.8; FAN_Z = zs[zs.length - 1];
+}
+/* Tìm lá dưới ngón tay theo góc trên vòng cung (ổn định hơn dò từng lá) */
+const tablePlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05), planeHit = new THREE.Vector3();
+function fanCardAt(ev) {
+  const r = canvas.getBoundingClientRect();
+  ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+  raycaster.setFromCamera(ndc, camera);
+  if (!raycaster.ray.intersectPlane(tablePlane, planeHit)) return null;
+  const dx = planeHit.x, dz = planeHit.z - (FAN_R + FAN_Z);
+  const rad = Math.hypot(dx, dz), th = Math.atan2(dx, -dz);
+  if (rad < FAN_R - CARD_H * 0.6 || rad > FAN_R + CARD_H * 0.75 || Math.abs(th) > FAN_A / 2 + 0.08) return null;
+  const n = deckOrder.length, i0 = clamp(Math.round(((th + FAN_A / 2) / FAN_A) * (n - 1)), 0, n - 1);
+  for (let d = 0; d <= 4; d++) for (const i of [i0 - d, i0 + d]) if (deckOrder[i]?.state === 'fan') return deckOrder[i];
+  return null;
+}
 const fanAngle = (i) => -FAN_A / 2 + (i * FAN_A) / (deckOrder.length - 1);
 function goPick() {
   state.stage = 'pick'; state.picked = []; state.fanRot = state.fanRotTarget = 0; state.intuition = null; state.kbIndex = Math.floor(deckOrder.length / 2);
+  state.hovered = null;
   const now = performance.now();
   deckOrder.forEach((c, i) => { c.state = 'fan'; c.delayUntil = now + dur(i * 8); });
-  updatePickUI(); showPanel('pick'); camTo('fan', DUR.ritual);
+  updatePickUI(); showPanel('pick'); fitFan(); camTo('fan', DUR.ritual);
   announce('Bộ bài đã xoè ra. Chọn 3 lá.');
 }
 function updatePickUI() {
@@ -1076,10 +1111,10 @@ function fanTargets(now) {
     if (c === state.highlighted) lift = 0.14;
     if (c === state.intuition) lift = 0.1 + 0.06 * (0.5 + 0.5 * Math.sin((t * Math.PI * 2) / 1.2));
     const out = lift * 0.6;
-    c.target = { x: (FAN_R + out) * Math.sin(th), y: y + lift, z: -(FAN_R + out) * Math.cos(th) + FAN_R - 1.2, rz: -th };
+    c.target = { x: (FAN_R + out) * Math.sin(th), y: y + lift, z: -(FAN_R + out) * Math.cos(th) + FAN_R + FAN_Z, rz: -th };
   });
 }
-function centerFanOn(card) { const i = deckOrder.indexOf(card); state.fanRotTarget = clamp(-fanAngle(i), -FAN_A / 2, FAN_A / 2); state.kbIndex = i; }
+function centerFanOn(card) { state.kbIndex = deckOrder.indexOf(card); } // vòng bài đã nằm gọn trong màn hình, không cần xoay
 $('intuitionBtn').onclick = () => {
   if (state.stage !== 'pick') return;
   if (state.intuition) { pick(state.intuition); return; }
@@ -1305,36 +1340,37 @@ function hitCard(ev, filter) {
 let drag = null;
 canvas.addEventListener('pointerdown', (e) => {
   state.lastPointer = e.pointerType;
-  drag = { x: e.clientX, y: e.clientY, moved: false, startRot: state.fanRotTarget };
+  drag = { x: e.clientX, y: e.clientY, moved: false };
   canvas.setPointerCapture(e.pointerId);
+  if (state.stage === 'pick') { state.hovered = fanCardAt(e); if (state.hovered) vibrate(5); }
 });
 canvas.addEventListener('pointermove', (e) => {
   if (e.pointerType === 'mouse') {
     state.lastPointer = 'mouse';
     tiltTarget.set((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1);
-    if (state.stage === 'pick' && !drag) state.hovered = hitCard(e, (c) => c.state === 'fan');
+    if (state.stage === 'pick' && !drag) state.hovered = fanCardAt(e);
   }
-  if (drag && state.stage === 'pick') {
-    const dx = e.clientX - drag.x;
-    if (Math.abs(dx) > 8) drag.moved = true;
-    if (drag.moved) {
-      const dist = camera.position.distanceTo(new THREE.Vector3(0, 0.2, -0.6));
-      const worldPerPx = (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * dist) / innerHeight;
-      state.fanRotTarget = clamp(drag.startRot + (dx * worldPerPx) / FAN_R, -FAN_A / 2, FAN_A / 2);
+  if (drag) {
+    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 8) drag.moved = true;
+    if (state.stage === 'pick') { // rê ngón tay dọc vòng bài: lá dưới tay nhô lên
+      const c = fanCardAt(e);
+      if (c && c !== state.hovered) vibrate(4);
+      state.hovered = c;
     }
   }
 });
 canvas.addEventListener('pointerup', (e) => {
-  const d = drag; drag = null; if (!d || d.moved) return;
-  if (state.stage === 'pick') {
-    const c = hitCard(e, (c) => c.state === 'fan');
+  const d = drag; drag = null; if (!d) return;
+  if (state.stage === 'pick') { // thả tay → rút lá đang nhô lên
+    const c = fanCardAt(e) || state.hovered;
+    if (e.pointerType !== 'mouse') state.hovered = null;
     if (c) pick(c);
-  } else if (state.stage === 'reveal') {
+  } else if (state.stage === 'reveal' && !d.moved) {
     const c = hitCard(e, (c) => c.state === 'placed' && state.picked.includes(c) && !c.flipped);
     if (c) flip(c);
   }
 });
-canvas.addEventListener('pointercancel', () => { drag = null; });
+canvas.addEventListener('pointercancel', () => { drag = null; if (state.lastPointer !== 'mouse') state.hovered = null; });
 window.addEventListener('keydown', (e) => {
   if (state.stage === 'pick') {
     const avail = deckOrder.map((c, i) => [c, i]).filter(([c]) => c.state === 'fan');
@@ -1404,6 +1440,7 @@ function resize() {
   const w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight;
   if (!w || !h) return;
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  if (state.stage === 'pick') fitFan();
   if (state.stage !== 'intro' && currentView !== 'sky') { // căn lại camera theo khung hình mới
     const v = typeof currentView === 'string' ? presetVectors(currentView) : currentView();
     camBase.copy(v.pos); camTarget.copy(v.target);
@@ -1481,13 +1518,8 @@ function loop(now) {
   if (state.stage === 'shuffle') updateShuffle(now);
   if (state.stage === 'pick') {
     state.fanRot = lerp(state.fanRot, state.fanRotTarget, 1 - Math.exp(-dt * 10));
-    if (state.lastPointer === 'mouse') state.highlighted = state.hovered;
-    else if (state.lastPointer === 'keyboard') state.highlighted = deckOrder[state.kbIndex]?.state === 'fan' ? deckOrder[state.kbIndex] : null;
-    else { // chạm: lá gần giữa nhất được nhô lên
-      let best = null, bestA = 0.12;
-      deckOrder.forEach((c, i) => { if (c.state !== 'fan') return; const a = Math.abs(fanAngle(i) + state.fanRot); if (a < bestA) { bestA = a; best = c; } });
-      state.highlighted = best;
-    }
+    if (state.lastPointer === 'keyboard') state.highlighted = deckOrder[state.kbIndex]?.state === 'fan' ? deckOrder[state.kbIndex] : null;
+    else state.highlighted = state.hovered && state.hovered.state === 'fan' ? state.hovered : null;
     fanTargets(now);
   }
   const k = 1 - Math.exp(-dt * (state.stage === 'shuffle' ? 18 : 10));

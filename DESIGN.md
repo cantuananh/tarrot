@@ -325,10 +325,15 @@ Người dùng **không** tự xoay camera tự do (tránh lạc hướng); ch�
 
 ### 6.6 Bố cục vòng cung khi chọn bài
 
-- Số lá `n` = 78 (hoặc 22). Bán kính `R = 3.2`. Góc trải `A = 150°`.
-- Lá `i`: `θ = -A/2 + i·A/(n-1)`, `x = R·sinθ`, `z = -R·cosθ + R - 1.2`, `y = 0.02 + i·0.0005`, xoay `rotY = -θ`, nghiêng `rotX = -12°`.
-- **Màn hình dọc:** vòng cung rộng hơn màn hình; kéo ngang để **xoay vòng cung**; khoảng 25 lá trong tầm nhìn.
-  Lá ở giữa màn hình nhô lên (+0.15 y, lò xo) và phát sáng viền vàng. Chạm → rút lá đó.
+- Số lá `n` = 78 (hoặc 22). Bán kính tối đa `R = 3.2`. Góc trải `A = 150°`.
+- Lá `i`: `θ = -A/2 + i·A/(n-1)`, `x = R·sinθ`, `z = -R·cosθ + R + Z`, `y = 0.02 + i·0.0005`, xoay `rotY = -θ`.
+- **Vòng cung luôn nằm gọn trong màn hình** (không tràn viền): mỗi khi vào bước chọn bài hoặc đổi kích thước màn hình,
+  tính `R` (lớn nhất có thể, từ 3.2 trở xuống) và `Z` (đỉnh vòng cung; màn hình ngang `-1.2`, màn hình dọc thử `-0.5 → -1.25`)
+  sao cho các góc của lá ở hai đầu vòng cung chiếu lên màn hình nằm trong ±94% chiều ngang **và** phía trên mép bảng hướng dẫn.
+  *(Đã bỏ cách cũ "vòng cung rộng hơn màn hình, kéo để xoay" vì trông như lỗi tràn viền.)*
+- **Chạm (điện thoại):** đặt ngón tay lên vòng bài và rê dọc theo vòng — lá dưới ngón tay nhô lên (+0.14 y) và phát sáng viền vàng,
+  rung nhẹ khi đổi lá; **thả tay → rút lá đó**. Lá dưới ngón tay được tìm theo **góc trên vòng cung** (giao tia với mặt bàn),
+  không dò từng lá, để không bị nhảy giữa các lá mỏng sát nhau.
 - Máy tính: rê chuột lên lá → lá nhô; bấm → rút.
 - Bàn phím: mũi tên trái/phải chọn lá, Enter rút (mục 14).
 
