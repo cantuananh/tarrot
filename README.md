@@ -4,12 +4,12 @@ Thiết kế và đặc tả đầy đủ: xem [DESIGN.md](DESIGN.md).
 
 ## Giai đoạn 0 — Bản thử cảm giác
 
-Tệp: `prototype/index.html` (một tệp duy nhất, không cần cài đặt).
+Tệp: `public/index.html` (một tệp duy nhất, không cần cài đặt).
 
 **Mở trên máy tính:** bấm đúp vào tệp, hoặc chạy
 
 ```bash
-cd prototype && python3 -m http.server 8000
+cd public && python3 -m http.server 8000
 # mở http://localhost:8000
 ```
 
