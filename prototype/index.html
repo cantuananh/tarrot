@@ -124,6 +124,88 @@
   @media (min-width: 1024px) {
     #stepReading { position:fixed; right:24px; top:88px; bottom:24px; width:440px; max-height:none; margin:0; }
   }
+
+  /* ===== Bản sắc "Đêm trăng Đông Dương": khung sơn mài viền vàng, hoa sen, trống đồng ===== */
+  .brand { display:flex; align-items:center; gap:10px; }
+  .brand-moon { width:30px; height:30px; flex:none; filter:drop-shadow(0 0 10px rgba(217,174,91,.45)); }
+
+  .panel { position:relative; border-color:rgba(168,130,47,.42);
+    background-color:rgba(17,21,38,.74);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg transform='rotate(0 15 15)' fill='none' stroke='%23D9AE5B' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M2 20V9a7 7 0 0 1 7-7h11' opacity='.75'/%3E%3Cpath d='M6 24V11a5 5 0 0 1 5-5h13' opacity='.35'/%3E%3Cpath d='M9 9.5c1.6-.3 2.6-1.3 3-3 .4 1.7 1.4 2.7 3 3-1.6.3-2.6 1.3-3 3-.4-1.7-1.4-2.7-3-3z' fill='%23D9AE5B' stroke='none'/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg transform='rotate(90 15 15)' fill='none' stroke='%23D9AE5B' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M2 20V9a7 7 0 0 1 7-7h11' opacity='.75'/%3E%3Cpath d='M6 24V11a5 5 0 0 1 5-5h13' opacity='.35'/%3E%3Cpath d='M9 9.5c1.6-.3 2.6-1.3 3-3 .4 1.7 1.4 2.7 3 3-1.6.3-2.6 1.3-3 3-.4-1.7-1.4-2.7-3-3z' fill='%23D9AE5B' stroke='none'/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg transform='rotate(270 15 15)' fill='none' stroke='%23D9AE5B' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M2 20V9a7 7 0 0 1 7-7h11' opacity='.75'/%3E%3Cpath d='M6 24V11a5 5 0 0 1 5-5h13' opacity='.35'/%3E%3Cpath d='M9 9.5c1.6-.3 2.6-1.3 3-3 .4 1.7 1.4 2.7 3 3-1.6.3-2.6 1.3-3 3-.4-1.7-1.4-2.7-3-3z' fill='%23D9AE5B' stroke='none'/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg transform='rotate(180 15 15)' fill='none' stroke='%23D9AE5B' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M2 20V9a7 7 0 0 1 7-7h11' opacity='.75'/%3E%3Cpath d='M6 24V11a5 5 0 0 1 5-5h13' opacity='.35'/%3E%3Cpath d='M9 9.5c1.6-.3 2.6-1.3 3-3 .4 1.7 1.4 2.7 3 3-1.6.3-2.6 1.3-3 3-.4-1.7-1.4-2.7-3-3z' fill='%23D9AE5B' stroke='none'/%3E%3C/g%3E%3C/svg%3E"),
+      radial-gradient(120% 70% at 50% 0%, rgba(217,174,91,.07), transparent 60%);
+    background-position:8px 8px, calc(100% - 8px) 8px, 8px calc(100% - 8px), calc(100% - 8px) calc(100% - 8px), 0 0;
+    background-repeat:no-repeat;
+    box-shadow:0 24px 60px rgba(10,13,24,.55), inset 0 1px 0 rgba(244,236,221,.05); }
+  .panel:not(.reading)::before { content:''; position:absolute; inset:6px; border:1px solid rgba(217,174,91,.14); border-radius:14px; pointer-events:none; }
+
+  /* Đường hoa văn sen dưới tiêu đề */
+  #askTitle::after, #shuffleTitle::after, #pickTitle::after, #revealTitle::after, .summary::after {
+    content:''; display:block; width:132px; height:14px; margin-top:8px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='14' viewBox='0 0 132 14'%3E%3Cdefs%3E%3ClinearGradient id='l' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23D9AE5B' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23D9AE5B'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='1' x2='0'%3E%3Cstop offset='0' stop-color='%23D9AE5B' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23D9AE5B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='0' y='9' width='50' height='1' fill='url(%23l)'/%3E%3Crect x='82' y='9' width='50' height='1' fill='url(%23r)'/%3E%3Ccircle cx='53' cy='9.5' r='1.2' fill='%23D9AE5B'/%3E%3Ccircle cx='79' cy='9.5' r='1.2' fill='%23D9AE5B'/%3E%3Cg fill='%23D9AE5B'%3E%3Cpath d='M66 .5c3.2 3 3.2 7.6 0 12.5-3.2-4.9-3.2-9.5 0-12.5z'/%3E%3Cpath d='M66 13c-4.6-.3-8.3-3-9.6-7.4 4.3.6 7.6 3.3 9.6 7.4z' opacity='.7'/%3E%3Cpath d='M66 13c4.6-.3 8.3-3 9.6-7.4-4.3.6-7.6 3.3-9.6 7.4z' opacity='.7'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain; }
+  #askTitle { margin-bottom:16px; }
+  #shuffleTitle::after { margin-inline:auto; }
+  .summary::after { margin-top:16px; }
+
+  /* Nút: vàng dát, có vệt sáng lướt qua */
+  .btn { position:relative; overflow:hidden; isolation:isolate; }
+  .btn-primary { background:linear-gradient(180deg, var(--gold-400) 0%, var(--gold-400) 45%, var(--gold-600) 130%);
+    box-shadow:var(--glow-gold), inset 0 1px 0 rgba(244,236,221,.55), inset 0 -1px 0 rgba(10,13,24,.25); }
+  .btn-primary::after { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
+    background:linear-gradient(105deg, transparent 35%, rgba(244,236,221,.45) 50%, transparent 65%);
+    transform:translateX(-120%); animation:sheen 5s var(--ease-in-out) infinite 1.5s; }
+  @keyframes sheen { 0%, 70% { transform:translateX(-120%); } 100% { transform:translateX(120%); } }
+  .btn-ghost { border-color:rgba(217,174,91,.32); background:rgba(10,13,24,.25); }
+  @media (hover:hover) {
+    .btn-primary:hover { box-shadow:0 0 32px rgba(217,174,91,.5), inset 0 1px 0 rgba(244,236,221,.55); }
+    .btn-ghost:hover { border-color:var(--gold-400); color:var(--gold-400); }
+    .chip:hover, .sample:hover { border-color:rgba(217,174,91,.5); color:var(--ivory-50); }
+  }
+  .btn:disabled { opacity:.55; cursor:default; }
+  @media (prefers-reduced-motion: reduce) { .btn-primary::after { animation:none; } }
+
+  /* Chủ đề: mỗi chủ đề một màu riêng (DESIGN.md mục 3.1) */
+  .chip { --c:var(--gold-400); display:inline-flex; align-items:center; gap:8px; }
+  .chip[data-id="tinh-yeu"] { --c:var(--lotus-400); }
+  .chip[data-id="cong-viec"] { --c:var(--lantern-500); }
+  .chip[data-id="suc-khoe"] { --c:var(--jade-400); }
+  .chip::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--c); opacity:.55; transition:all var(--dur-fast) var(--ease-out); }
+  .chip[aria-pressed="true"] { border-color:var(--c); color:var(--ivory-50);
+    background:color-mix(in srgb, var(--c) 18%, transparent); box-shadow:0 0 18px color-mix(in srgb, var(--c) 30%, transparent); }
+  .chip[aria-pressed="true"]::before { opacity:1; box-shadow:0 0 8px var(--c); }
+
+  textarea { border-color:rgba(168,130,47,.3); transition:border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), opacity var(--dur-slow) var(--ease-out), filter var(--dur-slow) var(--ease-out); }
+  textarea:focus { outline:none; border-color:var(--gold-400); box-shadow:0 0 0 3px rgba(217,174,91,.14); }
+  .sample { border-color:rgba(217,174,91,.22); font-style:italic; }
+  .sample::before { content:'“'; color:var(--gold-400); margin-right:2px; }
+  .sample::after { content:'”'; color:var(--gold-400); margin-left:2px; }
+  .spread-tag { flex:1 1 150px; min-width:0; text-align:right; }
+
+  /* Nút giữ để xáo: mặt trống đồng xoay */
+  .hold { width:112px; height:112px; display:grid; place-items:center; overflow:visible;
+    background:radial-gradient(circle at 50% 38%, var(--gold-400) 0%, var(--gold-400) 45%, var(--gold-600) 100%);
+    box-shadow:var(--glow-gold), inset 0 2px 0 rgba(244,236,221,.45), inset 0 -3px 8px rgba(10,13,24,.3);
+    transition:transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out); }
+  .hold > span { position:relative; z-index:1; text-shadow:0 1px 0 rgba(244,236,221,.4); }
+  .hold .drum { position:absolute; inset:6px; width:calc(100% - 12px); height:calc(100% - 12px); color:var(--ink-950); opacity:.28;
+    transform:none; animation:drum 40s linear infinite; }
+  .hold.active .drum { animation-duration:4s; opacity:.4; }
+  @keyframes drum { to { transform:rotate(360deg); } }
+  .hold svg:not(.drum) { inset:-10px; width:132px; height:132px; }
+  @media (prefers-reduced-motion: reduce) { .hold .drum { animation:none; } }
+  .hold .drum circle { stroke:currentColor; stroke-width:1.2; }
+
+  /* Ba ô lá nhỏ: lấp dần khi rút */
+  .positions { margin-top:12px; }
+  .positions span { display:flex; flex-direction:column; align-items:center; gap:6px; transition:color var(--dur-base) var(--ease-out); }
+  .positions span::before { content:''; width:30px; height:50px; border-radius:5px; border:1px dashed rgba(217,174,91,.4);
+    background:rgba(10,13,24,.3); transition:all var(--dur-slow) var(--ease-out); }
+  .positions span.done::before { border:1px solid var(--gold-400); box-shadow:0 0 14px rgba(217,174,91,.45);
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%23D9AE5B' stroke-width='.9'%3E%3Ccircle cx='10' cy='10' r='8'/%3E%3Ccircle cx='10' cy='10' r='5.2' opacity='.6'/%3E%3C/g%3E%3Cg fill='%23D9AE5B'%3E%3Cpath d='M10 4.5c1.6 1.5 1.6 3.8 0 6.2-1.6-2.4-1.6-4.7 0-6.2z'/%3E%3Cpath d='M10 10.7c-2.3-.2-4.1-1.5-4.8-3.7 2.2.3 3.8 1.6 4.8 3.7zM10 10.7c2.3-.2 4.1-1.5 4.8-3.7-2.2.3-3.8 1.6-4.8 3.7z' opacity='.7'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / 20px, linear-gradient(160deg, var(--ink-700), var(--ink-950)); transform:translateY(-2px); }
+
+  /* Lời giải: số La Mã cho từng vị trí */
+  #positionsOut { counter-reset:pos; }
+  .pos { counter-increment:pos; border-top-color:rgba(168,130,47,.25); }
+  .pos-name::before { content:counter(pos, upper-roman); display:inline-block; min-width:28px; margin-right:6px;
+    font-size:16px; font-weight:600; color:var(--gold-400); letter-spacing:.06em; }
   .fallback { position:fixed; inset:0; display:grid; place-items:center; padding:24px; text-align:center; }
 </style>
 </head>
@@ -132,7 +214,7 @@
 
 <div id="ui">
   <header class="topbar">
-    <div class="brand">Đêm trăng<small>Bản thử</small></div>
+    <div class="brand"><svg class="brand-moon" viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="bm" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#F4ECDD"/><stop offset=".55" stop-color="#D9AE5B"/><stop offset="1" stop-color="#A8822F"/></radialGradient></defs><circle cx="16" cy="16" r="14.5" fill="none" stroke="#D9AE5B" stroke-opacity=".35"/><path d="M19.5 5.2A11 11 0 1 0 26.8 21 9 9 0 1 1 19.5 5.2z" fill="url(#bm)"/><circle cx="23.5" cy="9" r=".9" fill="#F4ECDD"/></svg><span>Đêm trăng<small>Bản thử</small></span></div>
     <div class="top-actions">
       <button class="quality-chip" id="qualityBtn" type="button" aria-label="Đổi mức hiệu ứng">Tự động</button>
       <button class="icon-btn" id="soundBtn" type="button" aria-label="Bật âm thanh" aria-pressed="false"></button>
@@ -152,7 +234,7 @@
     <div class="samples" id="samples" aria-label="Câu hỏi mẫu"></div>
     <div class="row between" style="margin-top:8px">
       <label class="toggle"><input type="checkbox" id="reversedToggle" checked> Có lá ngược</label>
-      <span class="small muted">Trải bài: Dòng thời gian · 3 lá</span>
+      <span class="small muted spread-tag">Trải bài: Dòng thời gian · 3 lá</span>
     </div>
     <div id="careBox" class="notice care" hidden></div>
     <div class="actions"><button class="btn btn-primary btn-block" id="askBtn" type="button">Gửi câu hỏi vào ánh trăng</button></div>
@@ -163,8 +245,9 @@
     <div class="hold-wrap">
       <h2 class="h3" id="shuffleTitle">Tập trung vào câu hỏi của bạn</h2>
       <button class="hold" id="holdBtn" type="button" aria-describedby="shuffleHint">
+        <svg class="drum" id="drumFace" viewBox="0 0 100 100" aria-hidden="true"></svg>
         <svg viewBox="0 0 112 112" aria-hidden="true"><circle id="holdRing" cx="56" cy="56" r="52" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg>
-        Giữ để<br>xáo bài
+        <span>Giữ để<br>xáo bài</span>
       </button>
       <p class="hint" id="shuffleHint">Giữ càng lâu, bài xáo càng kỹ</p>
       <button class="btn btn-ghost" id="autoShuffleBtn" type="button">Xáo giúp tôi</button>
@@ -182,7 +265,7 @@
   <!-- Bước: lật bài -->
   <section class="panel compact" id="stepReveal" hidden aria-labelledby="revealTitle">
     <h2 class="h3" id="revealTitle">Chạm vào từng lá để lật</h2>
-    <div class="positions"><span>Quá khứ</span><span>Hiện tại</span><span>Tương lai</span></div>
+    <div class="positions"><span class="done">Quá khứ</span><span class="done">Hiện tại</span><span class="done">Tương lai</span></div>
     <div class="actions"><button class="btn btn-primary btn-block" id="flipAllBtn" type="button">Lật tất cả</button></div>
   </section>
 
@@ -954,6 +1037,14 @@ function showPanel(name) {
 }
 const announce = (msg) => { $('live').textContent = ''; setTimeout(() => ($('live').textContent = msg), 30); };
 
+/* Mặt trống đồng trên nút xáo: mặt trời 14 cánh giữa các vòng hoa văn */
+{
+  const n = 14, pts = [];
+  for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * Math.PI * 2 - Math.PI / 2, r = i % 2 ? 9 : 27; pts.push(`${(50 + r * Math.cos(a)).toFixed(1)},${(50 + r * Math.sin(a)).toFixed(1)}`); }
+  const ticks = Array.from({ length: 36 }, (_, i) => { const a = (i / 36) * Math.PI * 2; return `M${(50 + 38 * Math.cos(a)).toFixed(1)} ${(50 + 38 * Math.sin(a)).toFixed(1)}L${(50 + 42 * Math.cos(a)).toFixed(1)} ${(50 + 42 * Math.sin(a)).toFixed(1)}`; }).join('');
+  $('drumFace').innerHTML = `<g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="43.5"/><circle cx="50" cy="50" r="36.5"/><circle cx="50" cy="50" r="31" stroke-dasharray="1.5 3"/><path d="${ticks}"/></g><polygon points="${pts.join(' ')}" fill="currentColor"/>`;
+}
+
 /* ---------- Bước hỏi ---------- */
 TOPICS.forEach((t) => {
   const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = t.label; b.dataset.id = t.id;
@@ -1480,9 +1571,11 @@ function applyQuality(level) {
   updateQualityChip();
 }
 let fpsValue = 60;
+const SHOW_FPS = new URLSearchParams(location.search).has('debug');
 function updateQualityChip() {
   const auto = settings.quality === 'auto';
-  $('qualityBtn').textContent = `${QUALITY[quality].label} · ${Math.round(fpsValue)} FPS`;
+  $('qualityBtn').textContent = SHOW_FPS ? `${QUALITY[quality].label} · ${Math.round(fpsValue)} FPS` : `✦ ${QUALITY[quality].label}`;
+  $('qualityBtn').setAttribute('aria-label', `Mức hiệu ứng: ${QUALITY[quality].label}. Bấm để đổi`);
   $('qualityBtn').title = auto ? 'Mức hiệu ứng: tự động' : 'Mức hiệu ứng: chọn tay';
 }
 $('qualityBtn').onclick = () => {
