@@ -228,7 +228,7 @@ intro ─► asking ─► choosingSpread ─► choosingDeck* ─► shuffling 
 | `choosingDeck` | Thẻ chọn bộ bài | Mặt sau bài đổi theo | Chọn bộ |
 | `shuffling` | Nút tròn "Giữ để xáo" + thanh tiến độ + nút "Xáo giúp tôi" | Bộ bài xáo | Thả tay sau ≥ 1 giây, hoặc bấm nút thay thế |
 | `cutting` | Chữ "Vuốt để cắt bài" + nút "Bỏ qua" | Bộ bài tách 3 chồng | Chọn 1 chồng |
-| `picking` | "Chọn thêm N lá" + nút "Để trực giác chọn" | 78 lá xòe vòng cung | Đủ số lá |
+| `picking` | "Chọn thêm N lá" + ba ô lá nhỏ + nút "Để trực giác chọn" | 78 lá thành quả cầu quanh người xem (mục 6.6) | Đủ số lá |
 | `revealing` | Nút "Lật tất cả" | Từng lá lật | Đủ lá đã lật |
 | `reading` | Bảng lời giải (mục 11) | Camera đi qua từng lá, nối chòm sao | Đọc xong |
 | `done` | Nút: Lưu nhật ký · Chia sẻ ảnh · Bói lại · Hỏi tiếp (GĐ 3) | Cảnh tĩnh | — |
@@ -323,19 +323,18 @@ Scene
 Chuyển camera dùng `ritual` + `ease-in-out`. Màn hình dọc: lùi camera thêm 25% để lọt khung.
 Người dùng **không** tự xoay camera tự do (tránh lạc hướng); chỉ có hiệu ứng nghiêng nhẹ (parallax) theo cảm biến/chuột, tối đa ±3°.
 
-### 6.6 Bố cục vòng cung khi chọn bài
+### 6.6 Quả cầu bài khi chọn bài
 
-- Số lá `n` = 78 (hoặc 22). Bán kính tối đa `R = 3.2`. Góc trải `A = 150°`.
-- Lá `i`: `θ = -A/2 + i·A/(n-1)`, `x = R·sinθ`, `z = -R·cosθ + R + Z`, `y = 0.02 + i·0.0005`, xoay `rotY = -θ`.
-- **Vòng cung luôn nằm gọn trong màn hình** (không tràn viền): mỗi khi vào bước chọn bài hoặc đổi kích thước màn hình,
-  tính `R` (lớn nhất có thể, từ 3.2 trở xuống) và `Z` (đỉnh vòng cung; màn hình ngang `-1.2`, màn hình dọc thử `-0.5 → -1.25`)
-  sao cho các góc của lá ở hai đầu vòng cung chiếu lên màn hình nằm trong ±94% chiều ngang **và** phía trên mép bảng hướng dẫn.
-  *(Đã bỏ cách cũ "vòng cung rộng hơn màn hình, kéo để xoay" vì trông như lỗi tràn viền.)*
-- **Chạm (điện thoại):** đặt ngón tay lên vòng bài và rê dọc theo vòng — lá dưới ngón tay nhô lên (+0.14 y) và phát sáng viền vàng,
-  rung nhẹ khi đổi lá; **thả tay → rút lá đó**. Lá dưới ngón tay được tìm theo **góc trên vòng cung** (giao tia với mặt bàn),
-  không dò từng lá, để không bị nhảy giữa các lá mỏng sát nhau.
-- Máy tính: rê chuột lên lá → lá nhô; bấm → rút.
-- Bàn phím: mũi tên trái/phải chọn lá, Enter rút (mục 14).
+- 78 lá bay lên thành **quả cầu bao quanh người xem**; camera đứng ở tâm `C = (0, 6.2, 0.6)`, nhìn về phía trăng.
+  Bán kính `R = 4.6`. Hướng của từng lá rải đều kiểu hoa hướng dương trong dải vĩ độ ±62° (tránh hai cực),
+  mỗi lá nghiêng ngẫu nhiên nhẹ (±0.25 rad) cho tự nhiên; mặt sau hướng vào tâm.
+- Góc nhìn rộng hơn khi đứng giữa quả cầu: 58° (ngang), 74° (dọc); về lại 45° ở các bước khác.
+- **Kéo/vuốt** để xoay quả cầu cả ngang lẫn dọc (dọc giới hạn ±0.6 rad); thả tay thì trôi theo quán tính rồi về tốc độ tự quay chậm.
+  Con lăn chuột cũng xoay được.
+- **Chạm vào lá → rút**: lá bay ra trước mặt, rồi lượn xuống ô vị trí trên bàn. Máy tính: rê chuột lên lá → lá tiến lại gần và sáng quầng.
+- **Để trực giác chọn**: quả cầu quay 2 vòng rồi dừng một lá ngẫu nhiên đúng giữa tầm nhìn, lá đó sáng nhấp nháy.
+- Bàn phím: mũi tên xoay quả cầu, Enter rút lá đang sáng hoặc lá giữa tầm nhìn (mục 14).
+- *(Đã thay kiểu xòe vòng cung trên bàn.)*
 
 ---
 
@@ -347,7 +346,7 @@ Người dùng **không** tự xoay camera tự do (tránh lạc hướng); ch�
 | Đặt câu hỏi | Khi gửi: chữ trong ô tách thành hạt sáng, bay vào đèn lồng giữa; lửa bùng lên 1 nhịp | `slow` | Mức Thấp: chữ mờ dần |
 | Xáo bài | Giữ nút: bộ bài tách đôi, xáo kiểu bắc cầu lặp lại, tốc độ tăng theo thời gian giữ (tối đa sau 3s). Rung nhẹ 10ms mỗi nhịp (Android) | 1–3s | Thả tay → dồn bài gọn lại |
 | Cắt bài | Vuốt ngang: bộ bài trượt thành 3 chồng; chạm 1 chồng → chồng đó nhấc lên đặt trên cùng | `slow` | |
-| Xòe bài | Bộ bài trượt ra thành vòng cung từ trái sang phải, mỗi lá trễ 8ms | ~1s | |
+| Bay lên quả cầu | Các lá lần lượt bay từ bộ bài lên quả cầu, mỗi lá trễ 9ms, quả cầu xoáy một vòng mở màn | ~1.5s | |
 | Trực giác | Một lá ngẫu nhiên phát sáng đập nhịp như tim (1.2s/nhịp) | — | Chạm lá đó hoặc bất kỳ lá nào |
 | Rút bài | Lá nhấc lên, bay theo đường cong Bezier tới vị trí trải bài, kéo vệt bụi vàng; vị trí đó sáng lên | `slow` | |
 | Lật bài | Xoay 180° quanh trục dọc, hơi nâng lên giữa chừng; ánh trăng lướt qua mặt lá | `ritual` | Lá Ẩn chính: thêm khoảnh khắc mục 8 |

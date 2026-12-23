@@ -139,7 +139,7 @@
   .panel:not(.reading)::before { content:''; position:absolute; inset:6px; border:1px solid rgba(217,174,91,.14); border-radius:14px; pointer-events:none; }
 
   /* Đường hoa văn sen dưới tiêu đề */
-  #askTitle::after, #shuffleTitle::after, #pickTitle::after, #revealTitle::after, .summary::after {
+  #askTitle::after, #shuffleTitle::after, #cutTitle::after, #pickTitle::after, #revealTitle::after, .summary::after {
     content:''; display:block; width:132px; height:14px; margin-top:8px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='14' viewBox='0 0 132 14'%3E%3Cdefs%3E%3ClinearGradient id='l' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23D9AE5B' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23D9AE5B'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='1' x2='0'%3E%3Cstop offset='0' stop-color='%23D9AE5B' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23D9AE5B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='0' y='9' width='50' height='1' fill='url(%23l)'/%3E%3Crect x='82' y='9' width='50' height='1' fill='url(%23r)'/%3E%3Ccircle cx='53' cy='9.5' r='1.2' fill='%23D9AE5B'/%3E%3Ccircle cx='79' cy='9.5' r='1.2' fill='%23D9AE5B'/%3E%3Cg fill='%23D9AE5B'%3E%3Cpath d='M66 .5c3.2 3 3.2 7.6 0 12.5-3.2-4.9-3.2-9.5 0-12.5z'/%3E%3Cpath d='M66 13c-4.6-.3-8.3-3-9.6-7.4 4.3.6 7.6 3.3 9.6 7.4z' opacity='.7'/%3E%3Cpath d='M66 13c4.6-.3 8.3-3 9.6-7.4-4.3.6-7.6 3.3-9.6 7.4z' opacity='.7'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain; }
   #askTitle { margin-bottom:16px; }
   #shuffleTitle::after { margin-inline:auto; }
@@ -206,6 +206,53 @@
   .pos { counter-increment:pos; border-top-color:rgba(168,130,47,.25); }
   .pos-name::before { content:counter(pos, upper-roman); display:inline-block; min-width:28px; margin-right:6px;
     font-size:16px; font-weight:600; color:var(--gold-400); letter-spacing:.06em; }
+  .justice-line { position:fixed; top:0; bottom:0; left:50%; width:2px; margin-left:-1px; pointer-events:none; opacity:0; transform:scaleY(0);
+    background:linear-gradient(180deg, transparent, var(--ivory-50) 20%, var(--gold-400) 50%, var(--ivory-50) 80%, transparent);
+    box-shadow:0 0 18px var(--gold-400), 0 0 48px rgba(217,174,91,.5); transition:opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out); }
+  .justice-line.on { opacity:1; transform:scaleY(1); }
+  /* Lời nhắc, cắt bài */
+  .notice.reminder { margin:0 0 16px; border-color:rgba(217,174,91,.45); color:var(--ivory-50); }
+  .notice.reminder p { margin-bottom:8px; }
+  .feedback { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px; }
+  .feedback .chip { min-height:40px; }
+  .cut-picks { display:flex; gap:8px; margin-top:12px; flex-wrap:wrap; }
+  .cut-picks .chip { flex:1 1 0; justify-content:center; }
+  .cut-picks .chip::before { display:none; }
+
+  /* Bảng nổi: lá hôm nay, nhật ký, ảnh chia sẻ */
+  .sheet { position:fixed; inset:0; z-index:20; display:grid; place-items:center; padding:16px; }
+  .sheet[hidden] { display:none; }
+  .sheet-backdrop { position:absolute; inset:0; background:rgba(10,13,24,.72); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+    opacity:0; transition:opacity var(--dur-base) var(--ease-out); }
+  .sheet-panel { position:relative; margin:0; width:min(520px, 100%); max-height:calc(100dvh - 32px); overflow-y:auto;
+    opacity:0; transform:translateY(16px) scale(.98); transition:opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+  .sheet.open .sheet-backdrop { opacity:1; }
+  .sheet.open .sheet-panel { opacity:1; transform:none; }
+  .sheet-close { position:absolute; top:12px; right:12px; z-index:1; }
+  .sheet-title { margin-bottom:8px; padding-right:48px; }
+  .daily-card { display:block; margin:16px auto 8px; width:min(240px, 62vw); aspect-ratio:512/884; perspective:1200px; background:none; border:0; padding:0; cursor:pointer; }
+  .daily-inner { position:relative; width:100%; height:100%; transform-style:preserve-3d; transition:transform 1.1s var(--ease-in-out); }
+  .daily-card.flipped .daily-inner { transform:rotateY(180deg); }
+  .daily-face { position:absolute; inset:0; width:100%; height:100%; border-radius:12px; backface-visibility:hidden; -webkit-backface-visibility:hidden; box-shadow:0 12px 40px rgba(10,13,24,.6), var(--glow-gold); }
+  .daily-front { transform:rotateY(180deg); }
+  .daily-info { text-align:center; margin-top:16px; }
+  .daily-info .pos-name::before { display:none; }
+  .daily-text { font-size:18px; line-height:1.7; margin-top:4px; }
+  .daily-prompt { font-family:var(--font-display); font-size:20px; color:var(--gold-400); margin-top:12px; font-style:italic; }
+  .daily-info .kw { justify-content:center; }
+  .journal-item { border-top:1px solid rgba(168,130,47,.25); padding:16px 0 8px; }
+  .journal-head { display:flex; justify-content:space-between; gap:8px; align-items:center; }
+  .journal-topic { font-size:12px; color:var(--gold-400); letter-spacing:.06em; text-transform:uppercase; }
+  .journal-cards { list-style:none; display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:8px 0; }
+  .journal-cards li { display:flex; flex-direction:column; }
+  .journal-name { font-family:var(--font-display); font-weight:600; font-size:18px; line-height:1.25; }
+  .journal-cards .rev { font-size:12px; color:var(--lotus-400); }
+  .journal-summary { font-family:var(--font-display); color:var(--gold-400); font-size:18px; line-height:1.4; }
+  .journal-del { display:block; margin:4px 0 0 auto; background:none; border:0; color:var(--ivory-500); font-size:14px; cursor:pointer; min-height:44px; padding:0 4px; }
+  .journal-empty { margin-top:16px; color:var(--ivory-300); }
+  .share-preview { display:block; width:min(300px, 70vw); margin:12px auto 0; border-radius:12px; box-shadow:0 12px 40px rgba(10,13,24,.6), var(--glow-gold); }
+  .brand > span { white-space:nowrap; }
+  @media (max-width: 420px) { .topbar { padding-inline:12px; } .top-actions { gap:6px; } .quality-chip { padding:0 10px; } .brand { font-size:20px; gap:8px; } .brand-moon { width:26px; height:26px; } }
   .fallback { position:fixed; inset:0; display:grid; place-items:center; padding:24px; text-align:center; }
 </style>
 </head>
@@ -216,6 +263,8 @@
   <header class="topbar">
     <div class="brand"><svg class="brand-moon" viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="bm" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#F4ECDD"/><stop offset=".55" stop-color="#D9AE5B"/><stop offset="1" stop-color="#A8822F"/></radialGradient></defs><circle cx="16" cy="16" r="14.5" fill="none" stroke="#D9AE5B" stroke-opacity=".35"/><path d="M19.5 5.2A11 11 0 1 0 26.8 21 9 9 0 1 1 19.5 5.2z" fill="url(#bm)"/><circle cx="23.5" cy="9" r=".9" fill="#F4ECDD"/></svg><span>Đêm trăng<small>Bản thử</small></span></div>
     <div class="top-actions">
+      <button class="icon-btn" id="dailyBtn" type="button" aria-label="Lá bài hôm nay" title="Lá bài hôm nay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M12 8.5l1.2 2.3 2.5.4-1.8 1.8.4 2.5-2.3-1.2-2.3 1.2.4-2.5-1.8-1.8 2.5-.4z"/></svg></button>
+      <button class="icon-btn" id="journalBtn" type="button" aria-label="Nhật ký" title="Nhật ký"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 11h4"/></svg></button>
       <button class="quality-chip" id="qualityBtn" type="button" aria-label="Đổi mức hiệu ứng">Tự động</button>
       <button class="icon-btn" id="soundBtn" type="button" aria-label="Bật âm thanh" aria-pressed="false"></button>
     </div>
@@ -223,6 +272,7 @@
 
   <!-- Bước: đặt câu hỏi -->
   <section class="panel" id="stepAsk" hidden aria-labelledby="askTitle">
+    <div class="notice reminder" id="reminderBox" hidden></div>
     <h1 class="h2" id="askTitle">Trăng đã lên. Bạn đang nghĩ về điều gì?</h1>
     <div class="caption">Chủ đề</div>
     <div class="chips" id="topicChips" role="group" aria-label="Chọn chủ đề"></div>
@@ -254,6 +304,16 @@
     </div>
   </section>
 
+  <!-- Bước: cắt bài -->
+  <section class="panel compact" id="stepCut" hidden aria-labelledby="cutTitle">
+    <h2 class="h3" id="cutTitle">Vuốt để chia bài làm ba</h2>
+    <p class="small muted" id="cutHint">Vuốt ngang trên bộ bài, hoặc chạm vào bộ bài.</p>
+    <div class="cut-picks" id="cutPicks" hidden role="group" aria-label="Chọn một chồng">
+      <button class="chip" type="button" data-pile="0">Chồng trái</button><button class="chip" type="button" data-pile="1">Chồng giữa</button><button class="chip" type="button" data-pile="2">Chồng phải</button>
+    </div>
+    <div class="actions"><button class="btn btn-ghost btn-block" id="skipCutBtn" type="button">Bỏ qua</button></div>
+  </section>
+
   <!-- Bước: chọn lá -->
   <section class="panel compact" id="stepPick" hidden aria-labelledby="pickTitle">
     <h2 class="h3" id="pickTitle">Hít thở chậm. Chọn thêm 3 lá</h2>
@@ -279,14 +339,24 @@
     <div id="extraNotice"></div>
     <p class="disclaimer">Tarot là công cụ để bạn lắng nghe chính mình, không phải lời tiên tri. Với các vấn đề sức khỏe, pháp lý, tài chính, hãy hỏi ý kiến chuyên gia.</p>
     <div class="actions">
-      <button class="btn btn-primary" id="againBtn" type="button">Bói lại</button>
-      <button class="btn btn-ghost" id="demoMoonBtn" type="button">Xem thử khoảnh khắc Mặt Trăng</button>
+      <button class="btn btn-primary" id="shareBtn" type="button">Lưu ảnh chia sẻ</button>
+      <button class="btn btn-ghost" id="saveJournalBtn" type="button">Lưu vào nhật ký</button>
+      <button class="btn btn-ghost" id="againBtn" type="button">Bói lại</button>
+      <button class="btn btn-ghost" id="replayMomentBtn" type="button" hidden>Xem lại khoảnh khắc</button>
     </div>
   </section>
 </div>
 
 <button class="btn btn-ghost skip" id="skipIntroBtn" type="button" hidden>Bỏ qua</button>
 <div id="live" class="sr-only" aria-live="polite"></div>
+<div id="justiceLine" class="justice-line" aria-hidden="true"></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet-backdrop" data-close></div>
+  <section class="panel sheet-panel">
+    <button class="icon-btn sheet-close" id="sheetClose" type="button" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="sheetBody"></div>
+  </section>
+</div>
 
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'; // nạp trực tiếp, không cần import map (iOS < 16.4 không hỗ trợ)
@@ -519,12 +589,12 @@ moon.position.set(-14, 22, -60); moon.scale.setScalar(MOON_SCALE);
 scene.add(moon);
 
 /* Mặt hồ */
-const lakeUniforms = { uTime: { value: 0 }, uBright: { value: 0 } };
+const lakeUniforms = { uTime: { value: 0 }, uBright: { value: 0 }, uCalm: { value: 0 } };
 const lakeShader = new THREE.ShaderMaterial({
   fog: false, uniforms: lakeUniforms,
   vertexShader: `varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }`,
   fragmentShader: `
-    varying vec3 vW; uniform float uTime; uniform float uBright;
+    varying vec3 vW; uniform float uTime; uniform float uBright; uniform float uCalm;
     void main(){
       vec3 deep = vec3(0.016,0.024,0.05), far = vec3(0.07,0.09,0.17);
       float horizon = smoothstep(0.0, 70.0, -vW.z + 4.0);
@@ -533,8 +603,8 @@ const lakeShader = new THREE.ShaderMaterial({
       float width = 0.5 + max(0.0, 4.0 - vW.z) * 0.045;
       float camDist = length(vW.xz - cameraPosition.xz);
       float detail = 1.0 - smoothstep(8.0, 28.0, camDist); // xa thì làm mịn, tránh sọc răng cưa khi nhìn xiên
-      float ripple = mix(0.5, sin(vW.z * 2.4 + uTime * 1.3 + sin(vW.x * 1.7 + uTime * 0.6) * 1.6) * 0.5 + 0.5, detail);
-      float streak = exp(-pow((vW.x - cx) / width, 2.0)) * smoothstep(4.0, -6.0, vW.z);
+      float ripple = mix(mix(0.5, 0.92, uCalm), sin(vW.z * 2.4 + uTime * 1.3 + sin(vW.x * 1.7 + uTime * 0.6) * 1.6) * 0.5 + 0.5, detail * (1.0 - uCalm)); // Nữ Tư Tế: mặt hồ lặng như gương
+      float streak = exp(-pow((vW.x - cx) / (width * (1.0 - 0.6 * uCalm)), 2.0)) * smoothstep(4.0, -6.0, vW.z);
       vec3 moonCol = vec3(0.81, 0.88, 1.0);
       col += moonCol * streak * (0.14 + 0.22 * ripple) * (0.7 + uBright);
       float spark = pow(max(0.0, sin(vW.x * 9.0 + uTime * 1.7) * sin(vW.z * 6.0 - uTime * 1.1)), 30.0); // lấp lánh mềm
@@ -822,7 +892,17 @@ function drawMinorArt(g, card, cx, cy) {
     drawSuit(g, card.suit, x, cy - ((rows - 1) * gapY) / 2 + row * gapY, s);
   }
 }
-function frontTexture(card) {
+/* Tranh Rider–Waite–Smith 1909 (phạm vi công cộng, Wikimedia Commons) — tải khi cần */
+const cardImgCache = new Map();
+function cardImage(id) {
+  if (!cardImgCache.has(id)) cardImgCache.set(id, new Promise((resolve) => {
+    const img = new Image(); img.decoding = 'async';
+    img.onload = () => resolve(img); img.onerror = () => resolve(null);
+    img.src = `cards/${id}.webp`;
+  }));
+  return cardImgCache.get(id);
+}
+function frontTexture(card, img = null) {
   const [c, g] = makeCanvas();
   roundRect(g, 0, 0, TEX_W, TEX_H, TEX_R); g.save(); g.clip();
   const paper = g.createLinearGradient(0, 0, TEX_W, TEX_H); paper.addColorStop(0, '#F1E6CF'); paper.addColorStop(1, '#DCCAA6');
@@ -830,14 +910,19 @@ function frontTexture(card) {
   const r = seeded(hashStr(card.id));
   g.fillStyle = 'rgba(120,90,50,0.06)'; for (let i = 0; i < 900; i++) g.fillRect(r() * TEX_W, r() * TEX_H, 2, 2);
   // khung tranh
-  const ax = 48, ay = 112, aw = TEX_W - 96, ah = TEX_H - 112 - 168;
+  const ax = img ? 44 : 48, ay = img ? 100 : 112, aw = TEX_W - ax * 2, ah = img ? TEX_H - 100 - 150 : TEX_H - 112 - 168;
   const night = g.createRadialGradient(TEX_W / 2, ay + ah * 0.45, 20, TEX_W / 2, ay + ah * 0.45, ah * 0.7);
   night.addColorStop(0, '#26305A'); night.addColorStop(1, '#0C1022');
   g.fillStyle = night; roundRect(g, ax, ay, aw, ah, 10); g.fill();
   g.save(); roundRect(g, ax, ay, aw, ah, 10); g.clip();
   g.fillStyle = 'rgba(244,236,221,0.7)'; for (let i = 0; i < 40; i++) { g.beginPath(); g.arc(ax + r() * aw, ay + r() * ah, r() * 1.8 + 0.4, 0, Math.PI * 2); g.fill(); }
   const cx = TEX_W / 2, cy = ay + ah / 2;
-  if (card.arcana === 'major') drawMajorArt(g, card, cx, cy); else drawMinorArt(g, card, cx, cy);
+  if (img) { // phủ kín khung, giữ tỉ lệ tranh
+    const s = Math.max(aw / img.width, ah / img.height), w = img.width * s, hh = img.height * s;
+    g.drawImage(img, ax + (aw - w) / 2, ay + (ah - hh) / 2, w, hh);
+    const v = g.createRadialGradient(TEX_W / 2, ay + ah / 2, ah * 0.35, TEX_W / 2, ay + ah / 2, ah * 0.75); // viền tối nhẹ như giấy cũ
+    v.addColorStop(0, 'rgba(60,35,10,0)'); v.addColorStop(1, 'rgba(60,35,10,0.22)'); g.fillStyle = v; g.fillRect(ax, ay, aw, ah);
+  } else if (card.arcana === 'major') drawMajorArt(g, card, cx, cy); else drawMinorArt(g, card, cx, cy);
   g.restore();
   g.strokeStyle = '#A8822F'; g.lineWidth = 3; roundRect(g, ax, ay, aw, ah, 10); g.stroke();
   g.restore();
@@ -848,12 +933,12 @@ function frontTexture(card) {
   g.textAlign = 'center'; g.textBaseline = 'middle';
   g.fillStyle = '#5B3D12';
   g.font = '600 44px "Cormorant Garamond", Georgia, serif';
-  g.fillText(card.arcana === 'major' ? ROMAN[card.number] : `· ${card.suitVi.toUpperCase()} ·`, TEX_W / 2, 74);
+  g.fillText(card.arcana === 'major' ? ROMAN[card.number] : `· ${card.suitVi.toUpperCase()} ·`, TEX_W / 2, img ? 64 : 74);
   let size = 50; g.font = `600 ${size}px "Cormorant Garamond", Georgia, serif`;
   while (g.measureText(card.nameVi).width > TEX_W - 110 && size > 30) { size -= 2; g.font = `600 ${size}px "Cormorant Garamond", Georgia, serif`; }
-  g.fillStyle = '#2A1D0C'; g.fillText(card.nameVi, TEX_W / 2, TEX_H - 116);
+  g.fillStyle = '#2A1D0C'; g.fillText(card.nameVi, TEX_W / 2, img ? TEX_H - 98 : TEX_H - 116);
   g.font = '500 20px "Be Vietnam Pro", system-ui, sans-serif'; g.fillStyle = '#6B5A3E';
-  g.fillText(card.nameEn.toUpperCase(), TEX_W / 2, TEX_H - 72);
+  g.fillText(card.nameEn.toUpperCase(), TEX_W / 2, img ? TEX_H - 58 : TEX_H - 72);
   return toTexture(c);
 }
 function haloTexture() {
@@ -989,6 +1074,13 @@ const sound = (() => {
     const gn = ctx.createGain(); gn.gain.setValueAtTime(gain, t); gn.gain.exponentialRampToValueAtTime(0.0001, t + len);
     src.connect(f).connect(gn).connect(master); src.start(t);
   }
+  function thunder() {
+    if (!settings.sound) return; ensure(); const t = ctx.currentTime;
+    const src = ctx.createBufferSource(); src.buffer = noiseBuffer(2.6);
+    const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 220;
+    const gn = ctx.createGain(); gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(0.55, t + 0.1); gn.gain.exponentialRampToValueAtTime(0.0001, t + 2.5);
+    src.connect(f).connect(gn).connect(master); src.start(t);
+  }
   function whoosh() {
     if (!settings.sound) return; ensure(); const t = ctx.currentTime;
     const src = ctx.createBufferSource(); src.buffer = whiteBuffer(0.5);
@@ -1014,6 +1106,9 @@ const sound = (() => {
     flip: () => chime(PENTA[randInt(PENTA.length)]),
     major: () => { chime(220, 0.2, 3.5); setTimeout(() => chime(329.6, 0.14, 3), 180); },
     constellation: () => [0, 1, 2].forEach((i) => setTimeout(() => chime([659.25, 783.99, 987.77][i], 0.1, 2), i * 260)),
+    bell: () => { chime(196, 0.22, 5.5); setTimeout(() => chime(392.4, 0.07, 4), 30); },
+    windchime: () => { for (let i = 0; i < 6; i++) setTimeout(() => chime([1318.5, 1568, 1760, 2093, 2349.3][randInt(5)], 0.045, 1.8), i * 150 + Math.random() * 90); },
+    thunder,
     rustle, whoosh, startAmbient, stopAmbient,
     suspend: () => ctx && ctx.suspend(), resume: () => ctx && settings.sound && ctx.resume(),
   };
@@ -1028,11 +1123,12 @@ const state = {
   highlighted: null, hovered: null, intuition: null, lastPointer: 'touch',
   hold: null, lanternBoost: 0, moment: null, constellation: null, revealDone: false,
 };
-const panels = { ask: $('stepAsk'), shuffle: $('stepShuffle'), pick: $('stepPick'), reveal: $('stepReveal'), reading: $('stepReading') };
+const panels = { ask: $('stepAsk'), shuffle: $('stepShuffle'), cut: $('stepCut'), pick: $('stepPick'), reveal: $('stepReveal'), reading: $('stepReading') };
 function showPanel(name) {
   Object.entries(panels).forEach(([k, el]) => { if (k !== name) el.hidden = true; });
   if (!name) return;
   const el = panels[name]; el.hidden = false; el.classList.add('entering');
+  if (name === 'ask' && typeof refreshReminder === 'function') refreshReminder();
   requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('entering')));
 }
 const announce = (msg) => { $('live').textContent = ''; setTimeout(() => ($('live').textContent = msg), 30); };
@@ -1110,7 +1206,7 @@ function endHold() {
   deckOrder = fisherYates(deckOrder);
   cards.forEach((c) => { c.reversed = settings.reversed ? randInt(2) === 1 : false; });
   stackTargets(); sound.rustle(0.3, 1800, 0.16);
-  goPick();
+  goCut();
 }
 const holdBtn = $('holdBtn');
 holdBtn.addEventListener('pointerdown', (e) => { e.preventDefault(); holdBtn.setPointerCapture(e.pointerId); startHold(); });
@@ -1203,7 +1299,7 @@ function goPick() {
   state.stage = 'pick'; state.picked = []; state.intuition = null; state.hovered = null; state.spinning = false;
   sph.yaw = -1.2; sph.pitch = 0; sph.vYaw = 1.6; sph.vPitch = 0; // vào bước chọn bằng một vòng xoáy
   const now = performance.now();
-  deckOrder.forEach((c, i) => { c.state = 'sphere'; c.sIdx = i; c.delayUntil = now + dur(i * 9); c.scaleT = 1; });
+  deckOrder.forEach((c, i) => { c.state = 'sphere'; c.sIdx = i; c.cutPile = null; c.delayUntil = now + dur(i * 9); c.scaleT = 1; });
   updatePickUI(); showPanel('pick'); camTo('sphere', DUR.ritual);
   announce('Bộ bài đã bay lên thành một quả cầu quanh bạn. Kéo để xoay, chạm vào lá để rút. Cần chọn 3 lá.');
 }
@@ -1295,8 +1391,14 @@ async function pick(card) {
 function ensureFront(card) {
   if (card.front.material !== blankFrontMat) return;
   const tex = frontTexture(card.data);
-  card.front.material = new THREE.MeshStandardMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.5, roughness: 0.5, metalness: 0.05, alphaTest: 0.5 });
+  const mat = new THREE.MeshStandardMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.5, roughness: 0.5, metalness: 0.05, alphaTest: 0.5 });
+  card.front.material = mat; card.frontCanvas = tex.image;
   card.foil = new THREE.Mesh(cardGeo, makeFoilMaterial()); card.foil.position.z = 0.0016; card.flipper.add(card.foil);
+  cardImage(card.data.id).then((img) => { // có tranh thật thì vẽ lại mặt lá
+    if (!img || card.front.material !== mat) return;
+    const t2 = frontTexture(card.data, img); mat.map = mat.emissiveMap = t2; mat.needsUpdate = true; tex.dispose(); card.frontCanvas = t2.image;
+    if (card.reflection) { card.reflection.material.map = t2; card.reflection.material.needsUpdate = true; }
+  });
 }
 
 /* ---------- Bước lật bài ---------- */
@@ -1324,26 +1426,116 @@ async function flip(card) {
     card.front.material.color.setScalar(0.8);
     await tween(DUR.slow, (e) => { card.holder.rotation.z = Math.PI * e; }, ease.inOut);
     card.target.rz = Math.PI;
+    if (quality !== 'low') reversedEffects(card);
   }
   card.state = 'placed';
   const pos = POSITIONS[card.slot].label;
   announce(`Vị trí ${pos}: ${card.data.nameVi}${card.reversed ? ', ngược' : ''}.`);
-  if (card.data.arcana === 'major') playMoment(card.data.number);
+  if (card.data.arcana === 'major') playMoment(card.data.number, card);
   if (state.picked.every((c) => c.flipped) && !state.revealDone) { state.revealDone = true; await wait(700); goReading(); }
 }
 $('flipAllBtn').onclick = async () => {
   for (const c of state.picked) { if (!c.flipped) { flip(c); await wait(450); } }
 };
 
-/* ---------- Khoảnh khắc lá Ẩn chính (DESIGN.md mục 8) ---------- */
+/* ---------- Khoảnh khắc lá Ẩn chính (DESIGN.md mục 8) ----------
+   Mỗi lá có một cảnh riêng, đặt quanh chính lá vừa lật để vẫn thấy được khi camera nhìn xuống bàn.
+   Mức Thấp: chỉ đổi màu ánh sáng (không tạo hạt, không rung). */
+const fx = { lanternMul: 1, roll: 0, shake: 0, cardLight: 0 };
+const momentGroup = new THREE.Group(); scene.add(momentGroup);
+const dotTex = (() => {
+  const [c, g] = makeCanvas(64, 64), grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0, 'rgba(255,255,255,1)'); grd.addColorStop(0.35, 'rgba(255,255,255,.55)'); grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grd; g.fillRect(0, 0, 64, 64); return toTexture(c);
+})();
+const petalTex = (() => {
+  const [c, g] = makeCanvas(64, 64);
+  g.fillStyle = '#fff'; g.beginPath(); g.moveTo(32, 4); g.bezierCurveTo(56, 20, 52, 50, 32, 60); g.bezierCurveTo(12, 50, 8, 20, 32, 4); g.fill();
+  return toTexture(c);
+})();
+const cardLight = new THREE.PointLight(COLOR.lanternLight, 0, 3, 2); scene.add(cardLight);
+function glow(color, size, tex = dotTex) {
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+  s.scale.setScalar(size); momentGroup.add(s); return s;
+}
+/* Hạt bay: trả về hàm cập nhật nhận (k, dt) */
+function particles(n, color, size, init, step, tex = dotTex) {
+  const ps = Array.from({ length: n }, (_, i) => { const s = glow(color, size, tex); const p = { s, i, v: new THREE.Vector3(), life: 0 }; init(p); return p; });
+  return (k, dt, age) => ps.forEach((p) => { step(p, dt, age); p.s.material.opacity = k * (p.alpha ?? 1); });
+}
+function lightFlash(times) { // chớp sáng: danh sách thời điểm (giây) → độ sáng
+  return (age) => times.reduce((a, t0) => Math.max(a, age > t0 ? Math.exp(-(age - t0) * 9) : 0), 0);
+}
+const _a = new THREE.Vector3();
+/* Bảng khoảnh khắc: light = màu ánh sáng chung; setup(card) trả về update(k, dt, age) */
+const MOMENTS = {
+  0: { light: [COLOR.ivory50, 0.5], sound: () => sound.whoosh(), setup: (c) => particles(36, 0xffffff, 0.09, (p) => { // gió & cánh hoa trắng
+      p.s.position.set(c.x - 4 + Math.random() * 5, 0.15 + Math.random() * 1.2, c.z - 1.2 + Math.random() * 2.4); p.v.set(1.8 + Math.random() * 1.4, 0.2, -0.3 + Math.random() * 0.6); p.ph = Math.random() * 6; },
+      (p, dt, age) => { p.s.position.addScaledVector(p.v, dt); p.s.position.y += Math.sin(age * 4 + p.ph) * dt * 0.6; p.s.material.rotation += dt * 3; }, petalTex) },
+  1: { light: [COLOR.gold400, 0.6], setup: (c) => { // 4 tia màu xoáy quanh lá rồi nhập vào
+      const cols = [0xff6a5a, 0x6ab8ff, 0xffd36a, 0xffffff], gs = cols.map((col) => glow(col, 0.32));
+      return (k, dt, age) => gs.forEach((g, i) => { const r = 1.1 * Math.max(0, 1 - age / 2.2), a = age * 5 + i * Math.PI / 2; g.position.set(c.x + Math.cos(a) * r, 0.25 + 0.3 * Math.sin(age * 3 + i), c.z + Math.sin(a) * r * 0.7); g.material.opacity = k; }); } },
+  2: { light: [COLOR.moon, 0.7], lake: 1, calm: true, setup: (c) => { const g = glow(COLOR.moon, 2.6); g.position.set(c.x, 0.15, c.z); return (k, dt, age) => { g.material.opacity = k * 0.55 * (0.85 + 0.15 * Math.sin(age * 3)); }; } }, // trăng soi rõ xuống lá
+  3: { light: [COLOR.lotus400, 0.6], bloom: true, setup: (c) => particles(24, COLOR.lotus400, 0.12, (p) => { const a = Math.random() * TAU, r = 0.6 + Math.random() * 1.2; p.s.position.set(c.x + Math.cos(a) * r, 0.05, c.z + Math.sin(a) * r * 0.6); p.v.set(0, 0.25 + Math.random() * 0.3, 0); },
+      (p, dt) => p.s.position.addScaledVector(p.v, dt), petalTex) },
+  4: { light: [COLOR.lantern500, 1.0], warm: 0.5 },
+  5: { light: [COLOR.gold400, 0.6], sound: () => sound.bell(), setup: (c) => { const g = glow(COLOR.gold400, 0.1); g.position.set(c.x, 0.3, c.z);
+      return (k, dt, age) => { g.scale.setScalar(0.4 + Math.min(age, 1.2) * 2.2); g.material.opacity = k * 0.55; }; } },
+  6: { light: [COLOR.lotus400, 0.5], setup: (c) => { const gs = [glow(COLOR.firefly, 0.22), glow(COLOR.firefly, 0.22)];
+      return (k, dt, age) => gs.forEach((g, i) => { const r = 0.9 * Math.max(0, 1 - age / 2.4), a = age * 2.6 + i * Math.PI; g.position.set(c.x + Math.cos(a) * r, 0.35 + Math.sin(age * 2 + i) * 0.1, c.z + Math.sin(a) * r * 0.6); g.material.opacity = k; g.scale.setScalar(0.22 + (age > 2.2 ? 0.25 : 0)); }); } },
+  7: { light: [COLOR.ivory50, 0.4], sound: () => sound.whoosh(), setup: (c) => { const g = glow(COLOR.ivory50, 0.5); g.scale.set(2.4, 0.14, 1);
+      return (k, dt, age) => { g.position.set(-6 + age * 9, 0.4, c.z + 0.3); g.material.opacity = k * (age < 1.4 ? 1 : 0); }; } },
+  8: { light: [COLOR.lanternLight, 1.1], warm: 0.35, breathe: true },
+  9: { light: [COLOR.ink950, -0.8], hermit: true },
+  10: { light: [COLOR.ivory50, 0.4], setup: (c) => { // vòng chòm sao xoay một vòng phía trên lá
+      const n = 12, gs = Array.from({ length: n }, () => glow(COLOR.ivory50, 0.14));
+      const pts = Array.from({ length: n + 1 }, () => new THREE.Vector3());
+      const line = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts.slice(0, n)), new THREE.LineBasicMaterial({ color: COLOR.gold400, transparent: true, opacity: 0, depthWrite: false }));
+      momentGroup.add(line);
+      return (k, dt, age) => { const rot = ease.inOut(Math.min(age / 2.6, 1)) * TAU;
+        gs.forEach((g, i) => { const a = rot + (i / n) * TAU, r = i % 2 ? 0.75 : 0.95; g.position.set(c.x + Math.cos(a) * r, 0.55, c.z + Math.sin(a) * r); g.material.opacity = k; });
+        line.geometry.setFromPoints(gs.map((g) => g.position)); line.material.opacity = k * 0.5; }; } },
+  11: { light: [COLOR.ivory50, 0.4], justice: true },
+  12: { light: [COLOR.moon, 0.3], roll: THREE.MathUtils.degToRad(8) },
+  13: { light: [COLOR.lotus400, 0.3], setup: (c) => particles(30, 0xf6d6de, 0.11, (p) => { p.s.position.set(c.x + (Math.random() - 0.5) * 1.8, 0.5 + Math.random() * 1.1, c.z + (Math.random() - 0.5) * 1.4); p.v.set((Math.random() - 0.5) * 0.3, -0.4 - Math.random() * 0.3, 0); },
+      (p, dt) => { p.s.position.addScaledVector(p.v, dt); p.s.material.rotation += dt * 2; if (p.s.position.y < 0.1) { p.alpha = Math.max(0, (p.alpha ?? 1) - dt * 2.5); if (Math.random() < 0.15) emitDust(p.s.position, 1, 0.1); } }, petalTex) },
+  14: { light: [COLOR.jade400, 0.5], setup: (c) => { // hai dòng sáng chảy qua lại, như rót nước giữa hai chén
+      const A = new THREE.Vector3(c.x - 1.6, 0.3, c.z), B = new THREE.Vector3(c.x + 1.6, 0.3, c.z);
+      return particles(30, COLOR.jade400, 0.12, (p) => { p.u = Math.random(); p.dir = p.i % 2 ? 1 : -1; },
+        (p, dt) => { p.u = (p.u + dt * 0.5 * p.dir + 1) % 1; p.s.position.lerpVectors(A, B, p.u); p.s.position.y += Math.sin(p.u * Math.PI) * (p.dir > 0 ? 0.9 : 0.55); p.s.position.z += p.dir > 0 ? -0.15 : 0.15; }); } },
+  15: { light: [0x8a1c1c, 0.9], fog: [0x2a0d12, 0.05], lanternMul: 0.4 },
+  16: { light: [COLOR.ivory50, 0.2], sound: () => sound.thunder(), flash: lightFlash([0.15, 0.45]), shake: 1 },
+  17: { light: [COLOR.ivory50, 0.4], lake: 1, setup: (c) => particles(22, COLOR.ivory50, 0.1, (p) => { // sao lấp lánh rơi quanh lá
+      p.s.position.set(c.x + (Math.random() - 0.5) * 2.6, 0.3 + Math.random() * 1.4, c.z + (Math.random() - 0.5) * 1.8); p.ph = Math.random() * 6; p.v.set(-0.2, -0.25, 0); },
+      (p, dt, age) => { p.s.position.addScaledVector(p.v, dt); p.alpha = 0.4 + 0.6 * Math.abs(Math.sin(age * 4 + p.ph)); }) },
+  18: { light: [COLOR.moon, 0.6], lake: 1, fog: [COLOR.mist, 0.05], moon: 0.7, mist: 1, setup: (c) => { const g = glow(COLOR.moon, 3.2); g.position.set(c.x, 0.15, c.z); return (k, dt, age) => { g.material.opacity = k * 0.5 * (0.85 + 0.15 * Math.sin(age * 3)); }; } },
+  19: { light: [COLOR.lanternLight, 1.4], warm: 0.8, setup: (c) => { const g = glow(COLOR.lanternLight, 3.6); g.position.set(c.x, 0.15, c.z); return (k, dt, age) => { g.material.opacity = k * 0.6 * (0.85 + 0.15 * Math.sin(age * 3)); }; } },
+  20: { light: [COLOR.ivory50, 0.6], sound: () => sound.windchime(), setup: (c) => { // cột sáng từ trời chiếu xuống lá
+      const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, uniforms: { uK: { value: 0 } },
+        vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+        fragmentShader: 'uniform float uK; varying vec2 vUv; void main(){ float a = (1.0 - vUv.y) * 0.45 + 0.08; gl_FragColor = vec4(vec3(1.0,0.96,0.85) * a * uK, a * uK); }' });
+      const col = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.6, 9, 24, 1, true), mat); col.position.set(c.x, 4.5, c.z); momentGroup.add(col);
+      return (k) => { mat.uniforms.uK.value = k * 0.8; }; } },
+  21: { light: [COLOR.gold400, 0.6], setup: (c) => { // vòng sen sáng + đom đóm xoay thành vòng
+      const n = 18, gs = Array.from({ length: n }, (_, i) => glow(i % 3 ? COLOR.firefly : COLOR.lotus400, 0.16));
+      return (k, dt, age) => gs.forEach((g, i) => { const a = age * 0.9 + (i / n) * TAU, r = 0.85 + 0.05 * Math.sin(age * 3 + i); g.position.set(c.x + Math.cos(a) * r * 0.75, 0.12 + 0.05 * Math.sin(age * 2 + i), c.z + Math.sin(a) * r); g.material.opacity = k; }); } },
+};
 let momentChain = Promise.resolve();
-function playMoment(number) {
+function playMoment(number, card) {
   momentChain = momentChain.then(() => new Promise((resolve) => {
-    state.moment = { number, start: performance.now(), shooting: [] };
-    sound.major();
+    const def = MOMENTS[number] || {};
+    const at = card ? card.holder.position.clone() : new THREE.Vector3(0, 0, SLOT_Z);
+    const update = quality !== 'low' && def.setup ? def.setup(at) : null;
+    state.moment = { number, def, start: performance.now(), update, at };
+    sound.major(); def.sound?.();
     if (number === 17) spawnShootingStars();
+    if (def.justice) { const el = $('justiceLine'); el.style.left = `${(at.clone().project(camera).x + 1) * 50}%`; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), dur(DUR.epic)); }
     setTimeout(resolve, dur(DUR.epic));
   }));
+}
+function endMoment() {
+  momentGroup.children.slice().forEach((o) => { momentGroup.remove(o); o.geometry?.dispose(); o.material?.dispose(); });
+  state.moment = null;
 }
 const shootingGroup = new THREE.Group(); scene.add(shootingGroup);
 function spawnShootingStars() {
@@ -1363,24 +1555,35 @@ function momentEnvelope(now) {
   if (t < 0.25) return ease.out(t / 0.25);
   if (t < 1) return 1;
   if (t < 1.8) return 1 - ease.inOut((t - 1) / 0.8);
-  state.moment = null; return 0;
+  endMoment(); return 0;
 }
 const tmpColor = new THREE.Color();
+let lastMomentT = 0;
 function applyMoment(now) {
-  const k = momentEnvelope(now), m = state.moment, n = m ? m.number : -1;
-  scene.fog.density = BASE_FOG + (n === 18 ? 0.05 * k : 0);
-  scene.fog.color.set(COLOR.ink950).lerp(tmpColor.set(COLOR.mist), n === 18 ? k : 0);
-  moon.scale.setScalar(MOON_SCALE * (1 + (n === 18 ? 0.7 * k : 0)));
-  lakeUniforms.uBright.value = n === 18 || n === 17 ? k : 0;
-  skyUniforms.uWarm.value = n === 19 ? k * 0.8 : 0;
-  skyUniforms.uMist.value = n === 18 ? k : 0;
+  const dt = Math.min(0.05, (now - (lastMomentT || now)) / 1000); lastMomentT = now;
+  const k = momentEnvelope(now), m = state.moment, d = m ? m.def : {}, age = m ? (now - m.start) / 1000 : 0;
+  const flash = d.flash ? d.flash(age) : 0;
+  scene.fog.density = BASE_FOG + (d.fog ? d.fog[1] * k : 0);
+  scene.fog.color.set(COLOR.ink950).lerp(tmpColor.set(d.fog ? d.fog[0] : COLOR.ink950), k);
+  moon.scale.setScalar(MOON_SCALE * (1 + (d.moon || 0) * k));
+  lakeUniforms.uBright.value = (d.lake || 0) * k;
+  lakeUniforms.uCalm.value = d.calm ? k : 0;
+  skyUniforms.uWarm.value = (d.warm || 0) * k;
+  skyUniforms.uMist.value = (d.mist || 0) * k;
   ambient.color.copy(baseAmbient);
-  let amb = 1.1;
-  if (n === 18) { ambient.color.lerp(tmpColor.set(COLOR.moon), k * 0.6); amb += 0.6 * k; }
-  else if (n === 19) { ambient.color.lerp(tmpColor.set(COLOR.lanternLight), k); amb += 1.4 * k; }
-  else if (n >= 0) { ambient.color.lerp(tmpColor.set(COLOR.gold400), k * 0.5); amb += 0.5 * k; }
-  ambient.intensity = amb;
-  ffUniforms.uBoost.value = n >= 0 && n !== 18 ? k * 0.8 : 0;
+  if (d.light) ambient.color.lerp(tmpColor.set(d.light[0]), k * 0.6);
+  if (flash) ambient.color.lerp(tmpColor.set(COLOR.moon), flash);
+  ambient.intensity = Math.max(0.15, 1.1 + (d.light ? d.light[1] * k : 0) + flash * 4);
+  let lm = lerp(1, d.lanternMul ?? (d.hermit ? 0.04 : 1), k);
+  if (d.breathe) lm *= 1 + 0.6 * k * Math.sin(age * 1.6);
+  fx.lanternMul = lm;
+  fx.roll = (d.roll || 0) * k;
+  fx.shake = d.shake && !reducedMotion ? flash : 0;
+  cardLight.intensity = d.hermit ? 5 * k : 0;
+  if (m) cardLight.position.copy(m.at).setY(0.7);
+  lotusGroup.children.forEach((o) => { if (o.geometry.type === 'ConeGeometry') o.scale.setScalar(1 + (d.bloom ? 0.9 * k : 0)); });
+  ffUniforms.uBoost.value = m && !d.hermit && m.number !== 18 ? k * 0.8 : 0;
+  if (m && m.update) m.update(k, dt, age);
   // sao băng
   shootingGroup.children.slice().forEach((l) => {
     const age = (now - l.userData.born) / 1000;
@@ -1388,7 +1591,7 @@ function applyMoment(now) {
     if (age > 1.2) { shootingGroup.remove(l); l.geometry.dispose(); l.material.dispose(); }
   });
 }
-$('demoMoonBtn').onclick = () => playMoment(18);
+$('replayMomentBtn').onclick = () => state.picked.filter((c) => c.data.arcana === 'major').forEach((c) => playMoment(c.data.number, c));
 
 /* ---------- Lời giải soạn sẵn (DESIGN.md mục 11.2) ---------- */
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -1431,6 +1634,8 @@ function goReading() {
   if (state.topic === 'suc-khoe' || EXPERT.some((w) => state.question.toLowerCase().includes(w))) {
     const n = document.createElement('div'); n.className = 'notice'; n.textContent = 'Câu hỏi của bạn chạm tới chuyện sức khoẻ, pháp lý hoặc tài chính lớn. Hãy hỏi thêm ý kiến bác sĩ, luật sư hoặc chuyên gia nhé.'; extra.appendChild(n);
   }
+  $('replayMomentBtn').hidden = !picked.some((c) => c.data.arcana === 'major');
+  state.savedId = null; $('saveJournalBtn').textContent = 'Lưu vào nhật ký'; $('saveJournalBtn').disabled = false;
   showPanel('reading'); $('stepReading').scrollTop = 0;
   camTo(() => spreadView(true), DUR.ritual);
   drawConstellation();
@@ -1463,6 +1668,8 @@ async function drawConstellation() {
 
 /* ---------- Bói lại ---------- */
 $('againBtn').onclick = () => {
+  clearReflections(); state.savedId = null;
+  $('saveJournalBtn').textContent = 'Lưu vào nhật ký'; $('saveJournalBtn').disabled = false;
   constellationGroup.children.slice().forEach((l) => { constellationGroup.remove(l); l.geometry.dispose(); l.material.dispose(); });
   cards.forEach((c) => {
     if (c.front.material !== blankFrontMat) { c.front.material.map.dispose(); c.front.material.dispose(); c.front.material = blankFrontMat; }
@@ -1473,6 +1680,285 @@ $('againBtn').onclick = () => {
   deckOrder = cards.slice(); stackTargets();
   state.picked = []; state.question = ''; $('question').value = ''; updateCounter();
   state.stage = 'ask'; showPanel('ask'); camTo('table', DUR.ritual);
+};
+
+/* =====================================================================
+   10. CẮT BÀI · LÁ NGƯỢC · LÁ HÔM NAY · NHẬT KÝ · ẢNH CHIA SẺ
+   ===================================================================== */
+
+/* ---------- Cắt bài: vuốt chia ba chồng, chọn một chồng đặt lên trên ---------- */
+function goCut() {
+  state.stage = 'cut'; state.cutPiles = null; state.cutBusy = false;
+  $('cutTitle').textContent = 'Vuốt để chia bài làm ba';
+  $('cutHint').textContent = 'Vuốt ngang trên bộ bài, hoặc chạm vào bộ bài.';
+  $('cutPicks').hidden = true;
+  showPanel('cut'); camTo('table', DUR.slow);
+  announce('Vuốt ngang để chia bộ bài làm ba chồng, hoặc bấm Bỏ qua.');
+}
+function splitDeck() {
+  if (state.stage !== 'cut' || state.cutPiles) return;
+  const n = deckOrder.length, a = 18 + randInt(14), b = a + 18 + randInt(14);
+  const piles = [deckOrder.slice(0, a), deckOrder.slice(a, b), deckOrder.slice(b, n)];
+  state.cutPiles = piles;
+  const now = performance.now();
+  piles.forEach((pile, j) => pile.forEach((c, k) => {
+    c.cutPile = j; c.delayUntil = now + dur(j * 90);
+    c.target = { x: (j - 1) * 1.05, y: DECK_POS.y + k * 0.0026, z: DECK_POS.z + (j === 1 ? -0.1 : 0.05), rz: (j - 1) * 0.07 };
+  }));
+  sound.rustle(0.25, 2000, 0.14); vibrate(10);
+  $('cutTitle').textContent = 'Chọn một chồng';
+  $('cutHint').textContent = 'Chồng bạn chọn sẽ được đặt lên trên cùng.';
+  $('cutPicks').hidden = false;
+  announce('Bộ bài đã chia làm ba chồng. Chạm vào một chồng, hoặc chọn bằng nút.');
+}
+async function chooseCut(j) {
+  if (state.stage !== 'cut' || !state.cutPiles || state.cutBusy) return;
+  state.cutBusy = true;
+  const piles = state.cutPiles;
+  piles[j].forEach((c) => { c.target = { ...c.target, y: c.target.y + 0.45 }; });
+  sound.whoosh(); vibrate(12);
+  await wait(450);
+  deckOrder = piles.filter((_, i) => i !== j).flat().concat(piles[j]); // chồng được chọn nằm trên cùng
+  stackTargets(); sound.rustle(0.3, 1800, 0.16);
+  await wait(650);
+  if (state.stage === 'cut') goPick();
+}
+$('skipCutBtn').onclick = () => { if (state.stage === 'cut' && !state.cutBusy) goPick(); };
+document.querySelectorAll('#cutPicks button').forEach((b) => (b.onclick = () => chooseCut(Number(b.dataset.pile))));
+
+/* ---------- Lá ngược: gợn nước + bóng phản chiếu (bóng hiện lại chiều xuôi) ---------- */
+const fadeTex = (() => {
+  const [c, g] = makeCanvas(4, 128), grd = g.createLinearGradient(0, 0, 0, 128);
+  grd.addColorStop(0, '#fff'); grd.addColorStop(1, '#000'); g.fillStyle = grd; g.fillRect(0, 0, 4, 128); return toTexture(c);
+})();
+const reflections = [];
+function reversedEffects(card) {
+  const p = card.holder.position;
+  for (let i = 0; i < 3; i++) {
+    const ring = new THREE.Mesh(new THREE.RingGeometry(0.97, 1, 72), new THREE.MeshBasicMaterial({ color: COLOR.moon, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending }));
+    ring.rotation.x = -Math.PI / 2; ring.position.set(p.x, 0.012, p.z); scene.add(ring);
+    setTimeout(() => tween(dur(1700), (e) => { ring.scale.setScalar(0.35 + e * 1.3); ring.material.opacity = 0.55 * (1 - e); }, ease.out)
+      .then(() => { scene.remove(ring); ring.geometry.dispose(); ring.material.dispose(); }), i * 320);
+  }
+  const mat = new THREE.MeshBasicMaterial({ map: card.front.material.map, alphaMap: fadeTex, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
+  const refl = new THREE.Mesh(cardGeo, mat);
+  refl.rotation.x = -Math.PI / 2; refl.scale.x = -1; refl.position.set(p.x, 0.004, p.z + CARD_H + 0.03);
+  scene.add(refl); card.reflection = refl; reflections.push(refl);
+  tween(dur(DUR.ritual), (e) => { mat.opacity = 0.3 * e; }, ease.out);
+}
+function clearReflections() {
+  reflections.splice(0).forEach((r) => { scene.remove(r); r.material.dispose(); });
+  cards.forEach((c) => { c.reflection = null; });
+}
+
+/* ---------- Bảng nổi dùng chung (lá hôm nay, nhật ký, ảnh chia sẻ) ---------- */
+let sheetReturnFocus = null;
+function openSheet(title, build) {
+  sheetReturnFocus = document.activeElement;
+  const body = $('sheetBody'); body.textContent = '';
+  const h = document.createElement('h2'); h.className = 'h3 sheet-title'; h.id = 'sheetTitle'; h.textContent = title; body.appendChild(h);
+  build(body);
+  $('sheet').hidden = false; requestAnimationFrame(() => $('sheet').classList.add('open'));
+  $('sheetClose').focus();
+}
+function closeSheet() {
+  $('sheet').classList.remove('open');
+  setTimeout(() => { $('sheet').hidden = true; $('sheetBody').textContent = ''; }, 250);
+  sheetReturnFocus?.focus?.();
+}
+document.querySelectorAll('[data-close]').forEach((el) => (el.onclick = closeSheet));
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('sheet').hidden) closeSheet(); });
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+const viDate = (d) => d.toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'Asia/Ho_Chi_Minh' });
+const todayKey = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh' });
+const cardById = (id) => CARD_DATA.find((c) => c.id === id);
+function store(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+function storeSet(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }
+
+/* ---------- Lá bài hôm nay ---------- */
+const DAILY_KEY = 'tarot.v1.daily';
+const DAILY_PROMPTS = [
+  'Hôm nay, một việc nhỏ nào giúp bạn sống đúng với lá này?',
+  'Tối nay, hãy nhìn lại xem lá này đã xuất hiện ở đâu trong ngày của bạn.',
+  'Nếu lá này là một lời khuyên dành riêng cho bạn, nó sẽ nói gì?',
+  'Bạn muốn đón năng lượng này theo cách nhẹ nhàng nào?',
+];
+function dailyCard() {
+  let d = store(DAILY_KEY, null);
+  if (!d || d.date !== todayKey() || !cardById(d.id)) { d = { date: todayKey(), id: CARD_DATA[randInt(CARD_DATA.length)].id, seen: false }; storeSet(DAILY_KEY, d); }
+  return d;
+}
+async function openDaily() {
+  const d = dailyCard(), card = cardById(d.id);
+  const img = await cardImage(card.id);
+  openSheet('Lá bài hôm nay', (body) => {
+    body.appendChild(el('div', 'caption', viDate(new Date())));
+    const flipBox = el('button', 'daily-card' + (d.seen ? ' flipped' : '')); flipBox.type = 'button';
+    flipBox.setAttribute('aria-label', d.seen ? card.nameVi : 'Chạm để lật lá bài hôm nay');
+    const inner = el('div', 'daily-inner');
+    const back = el('img', 'daily-face daily-back'); back.src = backTex.image.toDataURL('image/png'); back.alt = '';
+    const front = frontTexture(card, img).image; front.className = 'daily-face daily-front'; front.setAttribute('role', 'img'); front.setAttribute('aria-label', card.nameVi);
+    inner.append(back, front); flipBox.appendChild(inner);
+    const info = el('div', 'daily-info'); info.hidden = !d.seen;
+    info.append(el('div', 'pos-name', card.nameVi), el('p', 'daily-text', cardText(card, false, 'tong-quat')),
+      el('p', 'daily-prompt', DAILY_PROMPTS[hashStr(d.date) % DAILY_PROMPTS.length]));
+    const kw = el('div', 'kw'); card.up.forEach((w) => kw.appendChild(el('span', null, w))); info.appendChild(kw);
+    const hint = el('p', 'hint', 'Chạm vào lá để lật'); hint.hidden = d.seen;
+    flipBox.onclick = () => {
+      if (flipBox.classList.contains('flipped')) return;
+      flipBox.classList.add('flipped'); sound.flip(); vibrate(10);
+      d.seen = true; storeSet(DAILY_KEY, d); hint.hidden = true;
+      setTimeout(() => { info.hidden = false; announce(`Lá bài hôm nay của bạn: ${card.nameVi}.`); }, 500);
+    };
+    body.append(flipBox, hint, info);
+  });
+}
+$('dailyBtn').onclick = openDaily;
+
+/* ---------- Nhật ký (chỉ lưu trên máy này) ---------- */
+const JOURNAL_KEY = 'tarot.v1.journal';
+const journal = () => store(JOURNAL_KEY, []);
+function saveReadingToJournal() {
+  const list = journal();
+  if (state.savedId && list.some((x) => x.id === state.savedId)) return;
+  const entry = { id: `${Date.now()}-${randInt(1e6)}`, at: new Date().toISOString(), topic: state.topic, question: state.question,
+    cards: state.picked.map((c) => ({ id: c.data.id, reversed: !!c.reversed })), summary: $('summary').textContent, feedback: null, reminded: false };
+  list.unshift(entry); storeSet(JOURNAL_KEY, list.slice(0, 60)); state.savedId = entry.id;
+}
+function setFeedback(id, value) {
+  const list = journal(); const e = list.find((x) => x.id === id); if (!e) return;
+  e.feedback = value; e.reminded = true; storeSet(JOURNAL_KEY, list);
+}
+function feedbackRow(entry, onDone) {
+  const row = el('div', 'feedback');
+  if (entry.feedback) { row.appendChild(el('span', 'small muted', entry.feedback === 'yes' ? 'Bạn thấy lần bói này đúng với mình.' : 'Bạn thấy lần bói này chưa đúng lắm.')); return row; }
+  row.appendChild(el('span', 'small muted', 'Điều đó có đúng với bạn không?'));
+  [['yes', 'Đúng'], ['no', 'Chưa đúng']].forEach(([v, t]) => {
+    const b = el('button', 'chip', t); b.type = 'button';
+    b.onclick = () => { setFeedback(entry.id, v); entry.feedback = v; row.replaceWith(feedbackRow(entry, onDone)); onDone?.(); };
+    row.appendChild(b);
+  });
+  return row;
+}
+function openJournal() {
+  openSheet('Nhật ký của bạn', (body) => {
+    const list = journal();
+    body.appendChild(el('p', 'small muted', 'Chỉ lưu trên máy này, không gửi đi đâu cả.'));
+    if (!list.length) { body.appendChild(el('p', 'journal-empty', 'Chưa có lần bói nào được cất. Sau mỗi lần bói, bấm “Lưu vào nhật ký” nhé.')); return; }
+    list.forEach((e) => {
+      const item = el('article', 'journal-item');
+      const head = el('div', 'journal-head');
+      head.append(el('span', 'caption', viDate(new Date(e.at))), el('span', 'journal-topic', TOPICS.find((t) => t.id === e.topic)?.label || ''));
+      item.appendChild(head);
+      if (e.question) item.appendChild(el('p', 'question-echo', `“${e.question}”`));
+      const names = el('ol', 'journal-cards');
+      e.cards.forEach((c, i) => { const li = el('li'); li.append(el('span', 'caption', POSITIONS[i].label), el('span', 'journal-name', cardById(c.id)?.nameVi || '')); if (c.reversed) li.appendChild(el('span', 'rev', ' (ngược)')); names.appendChild(li); });
+      item.append(names, el('p', 'journal-summary', e.summary), feedbackRow(e));
+      const del = el('button', 'journal-del', 'Xoá'); del.type = 'button';
+      del.onclick = () => { storeSet(JOURNAL_KEY, journal().filter((x) => x.id !== e.id)); item.remove(); if (!body.querySelector('.journal-item')) body.appendChild(el('p', 'journal-empty', 'Nhật ký đang trống.')); };
+      item.appendChild(del);
+      body.appendChild(item);
+    });
+  });
+}
+$('journalBtn').onclick = openJournal;
+$('saveJournalBtn').onclick = () => {
+  saveReadingToJournal();
+  const b = $('saveJournalBtn'); b.textContent = 'Đã cất vào nhật ký của bạn'; b.disabled = true; vibrate(8);
+  announce('Đã cất vào nhật ký của bạn.');
+};
+/* Nhắc lại sau một tuần (DESIGN.md mục 21) */
+function refreshReminder() {
+  const box = $('reminderBox'); box.textContent = ''; box.hidden = true;
+  const week = 7 * 24 * 3600 * 1000;
+  const e = journal().find((x) => !x.feedback && !x.reminded && Date.now() - new Date(x.at).getTime() >= week);
+  if (!e) return;
+  const mid = cardById(e.cards[1]?.id || e.cards[0]?.id);
+  box.appendChild(el('p', null, `Một tuần trước bạn đã rút ${mid ? mid.nameVi : 'một lá bài'}. Điều đó có đúng với bạn không?`));
+  const row = el('div', 'feedback');
+  [['yes', 'Đúng'], ['no', 'Chưa đúng'], ['skip', 'Để sau']].forEach(([v, t]) => {
+    const b = el('button', 'chip', t); b.type = 'button';
+    b.onclick = () => {
+      if (v === 'skip') { const list = journal(); const x = list.find((y) => y.id === e.id); if (x) { x.reminded = true; storeSet(JOURNAL_KEY, list); } }
+      else setFeedback(e.id, v);
+      box.textContent = ''; box.appendChild(el('p', 'small muted', v === 'skip' ? 'Được rồi, bạn xem lại trong Nhật ký lúc nào cũng được.' : 'Cảm ơn bạn đã ghi lại. Mình đã cất vào nhật ký.'));
+      setTimeout(() => { box.hidden = true; }, 2600);
+    };
+    row.appendChild(b);
+  });
+  box.appendChild(row); box.hidden = false;
+}
+
+/* ---------- Ảnh chia sẻ 9:16 ---------- */
+function wrapLines(g, text, maxW) {
+  const words = text.split(/\s+/), lines = []; let line = '';
+  words.forEach((w) => { const t = line ? `${line} ${w}` : w; if (g.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; });
+  if (line) lines.push(line); return lines;
+}
+function makeShareImage() {
+  const W = 1080, H = 1920, [c, g] = makeCanvas(W, H);
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#0A0D18'); bg.addColorStop(0.55, '#141a33'); bg.addColorStop(1, '#0A0D18');
+  g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  const r = seeded(hashStr(state.picked.map((x) => x.data.id).join()));
+  for (let i = 0; i < 220; i++) { g.fillStyle = `rgba(244,236,221,${0.15 + r() * 0.6})`; g.beginPath(); g.arc(r() * W, r() * H * 0.75, r() * 2.2 + 0.4, 0, TAU); g.fill(); }
+  const mg = g.createRadialGradient(880, 320, 30, 880, 320, 380); mg.addColorStop(0, 'rgba(207,224,255,0.45)'); mg.addColorStop(1, 'rgba(207,224,255,0)');
+  g.fillStyle = mg; g.fillRect(0, 0, W, 700);
+  g.fillStyle = '#F3F5FF'; g.beginPath(); g.arc(880, 320, 66, 0, TAU); g.fill();
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = '#D9AE5B'; g.font = '600 64px "Cormorant Garamond", Georgia, serif'; g.fillText('Đêm trăng Tarot', W / 2, 150);
+  const topic = TOPICS.find((t) => t.id === state.topic)?.label || '';
+  g.fillStyle = '#BFB39F'; g.font = '500 26px "Be Vietnam Pro", sans-serif';
+  g.fillText(`DÒNG THỜI GIAN · 3 LÁ · ${topic.toUpperCase()}`, W / 2, 470);
+  let y = 540;
+  if (state.question) {
+    g.fillStyle = '#F4ECDD'; g.font = 'italic 500 46px "Cormorant Garamond", Georgia, serif';
+    wrapLines(g, `“${state.question}”`, 900).slice(0, 3).forEach((l) => { g.fillText(l, W / 2, y); y += 58; });
+  }
+  const cw = 300, ch = Math.round(cw * TEX_H / TEX_W), gap = 30, x0 = (W - (cw * 3 + gap * 2)) / 2, cy = Math.max(y + 40, 700);
+  const centers = state.picked.map((_, i) => [x0 + i * (cw + gap) + cw / 2, cy + ch / 2]);
+  g.strokeStyle = 'rgba(217,174,91,0.75)'; g.lineWidth = 3; // chòm sao nối các lá
+  for (let i = 0; i < centers.length - 1; i++) { const [ax, ay] = centers[i], [bx, by] = centers[i + 1]; g.beginPath(); g.moveTo(ax, cy - 30); g.quadraticCurveTo((ax + bx) / 2, cy - 120, bx, cy - 30); g.stroke(); }
+  centers.forEach(([x]) => { g.fillStyle = '#F6E27A'; g.beginPath(); g.arc(x, cy - 30, 7, 0, TAU); g.fill(); });
+  state.picked.forEach((card, i) => {
+    const [x, yy] = centers[i], src = card.frontCanvas;
+    g.save(); g.translate(x, yy); if (card.reversed) g.rotate(Math.PI);
+    g.shadowColor = 'rgba(217,174,91,0.55)'; g.shadowBlur = 40;
+    if (src) g.drawImage(src, -cw / 2, -ch / 2, cw, ch); g.restore();
+    g.fillStyle = '#D9AE5B'; g.font = '600 24px "Be Vietnam Pro", sans-serif'; g.fillText(POSITIONS[i].label.toUpperCase(), x, cy + ch + 46);
+    g.fillStyle = '#F4ECDD'; g.font = '600 40px "Cormorant Garamond", Georgia, serif';
+    wrapLines(g, card.data.nameVi, cw).forEach((l, k) => g.fillText(l, x, cy + ch + 94 + k * 44));
+    if (card.reversed) { g.fillStyle = '#E79AAE'; g.font = '500 24px "Be Vietnam Pro", sans-serif'; g.fillText('(ngược)', x, cy + ch + 140); }
+  });
+  y = cy + ch + 230;
+  g.fillStyle = '#D9AE5B'; g.font = 'italic 500 44px "Cormorant Garamond", Georgia, serif';
+  wrapLines(g, $('summary').textContent, 900).slice(0, 5).forEach((l) => { g.fillText(l, W / 2, y); y += 56; });
+  const oy = Math.min(y + 40, H - 230); // bông sen ba cánh giữa hai đường kẻ
+  g.strokeStyle = 'rgba(217,174,91,0.6)'; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(W / 2 - 220, oy); g.lineTo(W / 2 - 50, oy); g.moveTo(W / 2 + 50, oy); g.lineTo(W / 2 + 220, oy); g.stroke();
+  drawLotus(g, W / 2, oy - 6, 34, '#D9AE5B', 'rgba(217,174,91,0.25)');
+  g.fillStyle = '#BFB39F'; g.font = '400 26px "Be Vietnam Pro", sans-serif'; g.fillText('Tarot để lắng nghe chính mình, không phải lời tiên tri.', W / 2, H - 105);
+  g.fillStyle = '#D9AE5B'; g.font = '600 28px "Be Vietnam Pro", sans-serif'; g.fillText(location.host || 'Đêm trăng Tarot', W / 2, H - 60);
+  return c;
+}
+$('shareBtn').onclick = () => {
+  const canvas = makeShareImage();
+  canvas.toBlob((blob) => {
+    if (!blob) return;
+    const url = URL.createObjectURL(blob), name = `dem-trang-tarot-${todayKey()}.png`;
+    const file = new File([blob], name, { type: 'image/png' });
+    openSheet('Ảnh lần bói của bạn', (body) => {
+      const img = el('img', 'share-preview'); img.src = url; img.alt = 'Ảnh tóm tắt lần bói: ba lá bài và lời nhắn';
+      const actions = el('div', 'actions');
+      if (navigator.canShare?.({ files: [file] })) {
+        const s = el('button', 'btn btn-primary btn-block', 'Chia sẻ'); s.type = 'button';
+        s.onclick = () => navigator.share({ files: [file], title: 'Đêm trăng Tarot', text: $('summary').textContent }).catch(() => {});
+        actions.appendChild(s);
+      }
+      const a = el('a', 'btn btn-ghost btn-block', 'Tải ảnh'); a.href = url; a.download = name; a.style.display = 'inline-grid'; a.style.placeItems = 'center'; a.style.textDecoration = 'none';
+      actions.appendChild(a);
+      body.append(img, el('p', 'hint', 'Trên điện thoại: chạm giữ vào ảnh để lưu.'), actions);
+    });
+  }, 'image/png');
 };
 
 /* =====================================================================
@@ -1528,6 +2014,9 @@ canvas.addEventListener('pointerup', (e) => {
   } else if (state.stage === 'reveal' && !d.moved) {
     const c = hitCard(e, (c) => c.state === 'placed' && state.picked.includes(c) && !c.flipped);
     if (c) flip(c);
+  } else if (state.stage === 'cut') { // vuốt ngang hoặc chạm bộ bài để chia; chạm một chồng để chọn
+    if (!state.cutPiles) { if (Math.abs(e.clientX - d.x) > 40 || hitCard(e, () => true)) splitDeck(); }
+    else if (!d.moved) { const c = hitCard(e, (c) => c.cutPile != null); if (c) chooseCut(c.cutPile); }
   }
 });
 canvas.addEventListener('pointercancel', () => { drag = null; if (state.lastPointer !== 'mouse') state.hovered = null; });
@@ -1572,6 +2061,7 @@ function applyQuality(level) {
 }
 let fpsValue = 60;
 const SHOW_FPS = new URLSearchParams(location.search).has('debug');
+if (SHOW_FPS) window.__tarot = { state, cards, camera, sph, playMoment: (n, c) => playMoment(n, c), goReading: () => goReading() }; // chỉ để thử, khi có ?debug
 function updateQualityChip() {
   const auto = settings.quality === 'auto';
   $('qualityBtn').textContent = SHOW_FPS ? `${QUALITY[quality].label} · ${Math.round(fpsValue)} FPS` : `✦ ${QUALITY[quality].label}`;
@@ -1729,7 +2219,7 @@ function loop(now) {
   lanterns.forEach((l) => {
     l.pivot.rotation.z = Math.sin(t * 0.6 + l.phase) * 0.04;
     const flicker = 1 + Math.sin(t * 7.3 + l.phase) * 0.04 + Math.sin(t * 13.1 + l.phase * 2) * 0.03;
-    l.light.intensity = 20 * flicker * (1 + state.lanternBoost * (l.main ? 2.5 : 0.8));
+    l.light.intensity = 20 * flicker * fx.lanternMul * (1 + state.lanternBoost * (l.main ? 2.5 : 0.8));
   });
   applyMoment(now);
   updateDust(dt);
@@ -1741,6 +2231,8 @@ function loop(now) {
   const dist = camBase.distanceTo(camTarget), off = Math.tan(THREE.MathUtils.degToRad(3)) * dist;
   camera.position.addScaledVector(camRight, tilt.x * off).addScaledVector(camUp, -tilt.y * off * 0.6);
   camera.lookAt(camTarget);
+  if (fx.shake) camera.position.add(_a.set((Math.random() - 0.5) * 0.08, (Math.random() - 0.5) * 0.05, 0).multiplyScalar(fx.shake));
+  if (fx.roll) camera.rotateZ(fx.roll); // Người Treo Ngược: cảnh nghiêng nhẹ
 
   renderer.render(scene, camera);
 }
