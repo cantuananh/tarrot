@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "major-00",
+    "slug": "chang-kho",
+    "arcana": "major",
+    "suit": null,
+    "number": 0,
+    "nameVi": "Chàng Khờ",
+    "nameEn": "The Fool",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "khởi đầu mới",
+        "tự do",
+        "hồn nhiên"
+      ],
+      "reversed": [
+        "liều lĩnh",
+        "do dự",
+        "thiếu chuẩn bị"
+      ]
+    },
+    "summary": {
+      "upright": "Một chặng đường mới đang mở ra, mời bạn bước tới với trái tim nhẹ nhõm và tò mò.",
+      "reversed": "Bạn có thể đang lao đi quá vội, hoặc ngược lại, quá sợ hãi để bước bước đầu tiên."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài gợi ý một khởi đầu tươi mới, khi bạn sẵn sàng thử điều chưa từng làm. Đừng quá lo về kết quả, hãy để sự tò mò dẫn lối. Đôi khi bước đi hồn nhiên lại mở ra cánh cửa bất ngờ.",
+        "reversed": "Năng lượng phiêu lưu đang bị lệch hướng: hoặc bạn liều lĩnh mà quên nhìn đường, hoặc bạn đứng mãi ở mép vực vì sợ. Hãy dừng lại một nhịp, chuẩn bị thêm chút rồi hẵng bước."
+      },
+      "tinh-yeu": {
+        "upright": "Trong tình cảm, đây có thể là lúc một mối quan hệ mới chớm nở, nhẹ nhàng và đầy bất ngờ. Nếu đã có đôi, hai bạn được mời cùng làm điều gì đó mới mẻ để làm tươi lại cảm xúc.",
+        "reversed": "Bạn có thể đang lao vào chuyện tình cảm mà chưa thật hiểu người kia, hoặc né tránh cam kết vì sợ mất tự do. Hãy hỏi lòng mình điều bạn thật sự mong muốn."
+      },
+      "cong-viec": {
+        "upright": "Một dự án, một vị trí hay một hướng đi mới đang vẫy gọi. Bạn chưa cần biết hết mọi thứ, tinh thần ham học và dám thử chính là lợi thế lớn nhất lúc này.",
+        "reversed": "Bạn có thể đang nhận việc mà chưa tìm hiểu kỹ, hoặc bỏ lỡ cơ hội vì quá dè dặt. Cân nhắc rủi ro một cách thực tế sẽ giúp bạn tự tin hơn."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý tinh thần cởi mở với những cách quản lý tiền mới. Tuy vậy, sự hồn nhiên cần đi kèm một kế hoạch đơn giản để bạn không bị cuốn theo cảm hứng nhất thời.",
+        "reversed": "Có thể bạn đang chi tiêu theo cảm xúc hoặc bỏ qua những chi tiết quan trọng. Đây là lúc nên ghi chép lại và nhìn rõ dòng tiền trước khi quyết định điều gì."
+      },
+      "suc-khoe": {
+        "upright": "Năng lượng của bạn tươi mới, phù hợp để bắt đầu một thói quen tốt như đi bộ hay ngủ sớm hơn. Hãy giữ sự vui vẻ, đừng biến việc chăm sóc bản thân thành áp lực.",
+        "reversed": "Bạn có thể đang chủ quan với cơ thể, làm việc quá sức mà không để ý dấu hiệu mệt mỏi. Hãy chậm lại, lắng nghe cơ thể và nghỉ ngơi đủ."
+      },
+      "gia-dinh": {
+        "upright": "Không khí gia đình có thể nhẹ nhõm, vui tươi hơn, có khi nhờ một tin vui hay một chuyến đi chung. Bạn được khuyến khích mang sự hồn nhiên của mình về nhà.",
+        "reversed": "Những quyết định bốc đồng có thể khiến người thân lo lắng. Hãy chia sẻ dự định của bạn với gia đình để họ hiểu và đồng hành cùng bạn."
+      },
+      "hoc-tap": {
+        "upright": "Đây là thời điểm đẹp để bắt đầu học một môn hay một kỹ năng mới. Đừng ngại mình là người mới, sự tò mò sẽ giúp bạn tiến bộ nhanh hơn bạn nghĩ.",
+        "reversed": "Bạn có thể đang học kiểu tuỳ hứng, nhảy từ thứ này sang thứ khác mà chưa đi sâu. Một lịch học nhỏ, đều đặn sẽ giúp bạn giữ được nhịp."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cho phép mình bắt đầu, dù chưa hoàn hảo. Bước đầu tiên không cần lớn, chỉ cần thật lòng.",
+      "reversed": "Nhìn đường trước khi nhảy. Chuẩn bị một chút không làm mất đi tinh thần phiêu lưu của bạn."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-01",
+    "slug": "nha-ao-thuat",
+    "arcana": "major",
+    "suit": null,
+    "number": 1,
+    "nameVi": "Nhà Ảo Thuật",
+    "nameEn": "The Magician",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "chủ động",
+        "khéo léo",
+        "biến ý tưởng thành hiện thực"
+      ],
+      "reversed": [
+        "phân tán",
+        "thiếu tự tin",
+        "thao túng"
+      ]
+    },
+    "summary": {
+      "upright": "Bạn đang có trong tay đủ công cụ để biến điều mình muốn thành hiện thực.",
+      "reversed": "Tài năng của bạn đang bị phân tán hoặc chưa được dùng đúng hướng."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy bạn đang có đủ khả năng và nguồn lực để hành động. Khi ý định rõ ràng và bạn tập trung, mọi thứ có thể bắt đầu chuyển động theo hướng bạn mong muốn.",
+        "reversed": "Bạn có thể đang có nhiều ý tưởng nhưng chưa biết bắt đầu từ đâu, hoặc nghi ngờ khả năng của chính mình. Cũng nên để ý những lời hứa nghe quá hay từ người khác."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn đang có sức hút tự nhiên và biết cách thể hiện cảm xúc. Đây là lúc tốt để chủ động bày tỏ, hoặc cùng người thương tạo ra điều gì đó đặc biệt.",
+        "reversed": "Có thể có sự thiếu chân thành trong lời nói, từ bạn hoặc từ người kia. Hãy để hành động chứng minh tình cảm, thay vì chỉ dựa vào lời ngọt ngào."
+      },
+      "cong-viec": {
+        "upright": "Kỹ năng của bạn đang ở thời điểm tỏa sáng. Đây là lúc tốt để trình bày ý tưởng, bắt tay vào dự án riêng, hoặc thể hiện năng lực trước người quan trọng.",
+        "reversed": "Bạn có thể đang ôm quá nhiều việc nên không việc nào đến nơi đến chốn. Hãy chọn một mục tiêu chính và dồn sức vào đó trước."
+      },
+      "tai-chinh": {
+        "upright": "Bạn có khả năng tạo ra nguồn thu từ chính kỹ năng của mình. Một kế hoạch rõ ràng sẽ giúp những ý tưởng kiếm tiền trở nên thực tế hơn.",
+        "reversed": "Hãy thận trọng với những lời mời gọi hứa hẹn lợi nhuận dễ dàng. Dành thời gian kiểm tra kỹ trước khi đặt niềm tin hay tiền bạc vào đâu."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang có nhiều năng lượng và ý chí để thay đổi thói quen. Một quyết tâm nhỏ nhưng rõ ràng, như uống đủ nước mỗi ngày, có thể tạo khác biệt lớn.",
+        "reversed": "Năng lượng của bạn có thể đang bị dàn trải vào quá nhiều thứ. Hãy bớt việc lại một chút và dành thời gian cho giấc ngủ, cho tinh thần được nghỉ."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể là người kết nối, khéo léo giúp các thành viên hiểu nhau hơn. Một sáng kiến nhỏ của bạn có thể làm không khí gia đình ấm áp lên.",
+        "reversed": "Có thể có những lời nói chưa thật lòng hoặc sự hiểu lầm trong nhà. Nói thẳng nhưng nhẹ nhàng sẽ giúp gỡ nút thắt tốt hơn là vòng vo."
+      },
+      "hoc-tap": {
+        "upright": "Khả năng tiếp thu của bạn đang rất tốt. Đây là lúc thích hợp để thực hành những gì đã học và biến kiến thức thành kỹ năng thật.",
+        "reversed": "Bạn có thể học nhiều nhưng chưa áp dụng được, hoặc thiếu tự tin khi làm bài. Hãy luyện tập từng phần nhỏ để lấy lại sự chắc tay."
+      }
+    },
+    "advice": {
+      "upright": "Bạn đã có đủ những gì cần thiết. Hãy đặt ý định rõ ràng và bắt tay vào làm.",
+      "reversed": "Gom năng lượng về một mục tiêu, và hãy trung thực với chính mình về điều bạn thật sự muốn."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-02",
+    "slug": "nu-tu-te",
+    "arcana": "major",
+    "suit": null,
+    "number": 2,
+    "nameVi": "Nữ Tư Tế",
+    "nameEn": "The High Priestess",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "trực giác",
+        "tĩnh lặng",
+        "điều ẩn giấu"
+      ],
+      "reversed": [
+        "phớt lờ cảm nhận",
+        "bí mật",
+        "mất kết nối nội tâm"
+      ]
+    },
+    "summary": {
+      "upright": "Câu trả lời bạn tìm có thể đã nằm sẵn trong trực giác của bạn.",
+      "reversed": "Bạn có thể đang quá ồn ào bên ngoài mà quên lắng nghe tiếng nói bên trong."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mời bạn chậm lại và lắng nghe trực giác. Không phải điều gì cũng cần hành động ngay, đôi khi im lặng quan sát sẽ giúp bạn thấy rõ những điều còn ẩn khuất.",
+        "reversed": "Bạn có thể đang gạt đi cảm nhận của mình vì nghe theo ý kiến của quá nhiều người. Cũng có thể có điều gì đó chưa được nói ra. Hãy dành thời gian một mình để tìm lại sự rõ ràng."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm lúc này có chiều sâu nhưng có thể chưa được nói thành lời. Hãy tin vào cảm nhận của bạn về người kia, và để mọi thứ diễn ra tự nhiên.",
+        "reversed": "Có thể có những cảm xúc bị giấu kín hoặc điều chưa được chia sẻ. Bạn được khuyến khích mở lòng một chút, và tin vào linh cảm khi thấy điều gì không ổn."
+      },
+      "cong-viec": {
+        "upright": "Đây là lúc quan sát nhiều hơn nói. Thông tin quan trọng có thể chưa lộ diện hết, nên hãy giữ bình tĩnh và tin vào phán đoán của bạn.",
+        "reversed": "Bạn có thể đang thiếu thông tin hoặc có điều gì đó chưa minh bạch. Hãy hỏi rõ trước khi quyết định, và đừng bỏ qua cảm giác lấn cấn của mình."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý sự kín đáo và cân nhắc trong chuyện tiền bạc. Đừng vội quyết định khi chưa hiểu rõ, trực giác có thể giúp bạn nhận ra điều chưa ổn.",
+        "reversed": "Có thể có chi phí ẩn hoặc chi tiết bạn chưa để ý. Hãy đọc kỹ, hỏi kỹ, và dành thời gian xem lại tình hình tài chính một cách bình tĩnh."
+      },
+      "suc-khoe": {
+        "upright": "Cơ thể và tâm trí đang cần sự tĩnh lặng. Những khoảng thời gian yên tĩnh, thiền hay viết nhật ký có thể giúp bạn cân bằng lại.",
+        "reversed": "Bạn có thể đang bỏ qua những tín hiệu nhỏ mà cơ thể gửi tới. Hãy lắng nghe cơ thể, và nếu có điều khiến bạn băn khoăn, hãy hỏi ý kiến bác sĩ."
+      },
+      "gia-dinh": {
+        "upright": "Có những điều trong gia đình cần được cảm nhận hơn là nói ra. Sự thấu hiểu thầm lặng của bạn có thể là chỗ dựa cho người thân lúc này.",
+        "reversed": "Có thể có chuyện chưa được chia sẻ giữa các thành viên. Một cuộc trò chuyện riêng, nhẹ nhàng có thể giúp mọi người gần nhau hơn."
+      },
+      "hoc-tap": {
+        "upright": "Bạn học tốt nhất khi được yên tĩnh và tự đào sâu. Đây là lúc phù hợp để nghiên cứu, đọc kỹ và hiểu bản chất vấn đề thay vì học thuộc.",
+        "reversed": "Sự xao nhãng có thể đang lấy mất sự tập trung của bạn. Hãy tìm một góc học yên tĩnh và tạm cất điện thoại đi một lúc."
+      }
+    },
+    "advice": {
+      "upright": "Hãy tin vào cảm nhận của bạn. Không cần vội, câu trả lời sẽ dần hiện ra.",
+      "reversed": "Tạm tránh xa ồn ào, dành chút thời gian một mình để nghe lại tiếng nói bên trong."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-03",
+    "slug": "hoang-hau",
+    "arcana": "major",
+    "suit": null,
+    "number": 3,
+    "nameVi": "Hoàng Hậu",
+    "nameEn": "The Empress",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "nuôi dưỡng",
+        "sung túc",
+        "sáng tạo"
+      ],
+      "reversed": [
+        "bỏ bê bản thân",
+        "phụ thuộc",
+        "bế tắc sáng tạo"
+      ]
+    },
+    "summary": {
+      "upright": "Đây là mùa của sự đâm chồi, nuôi dưỡng và tận hưởng vẻ đẹp cuộc sống.",
+      "reversed": "Bạn có thể đang chăm lo cho mọi người mà quên mất chính mình."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang năng lượng của sự đủ đầy và phát triển. Những gì bạn đã gieo trồng bằng tình yêu có thể đang bắt đầu đơm hoa. Hãy cho phép mình tận hưởng những điều đẹp đẽ.",
+        "reversed": "Bạn có thể đang cạn năng lượng vì cho đi quá nhiều, hoặc cảm thấy ý tưởng không còn tuôn chảy. Đây là lúc quay về chăm sóc bản thân trước."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm ấm áp, dịu dàng và đầy quan tâm. Đây là thời điểm đẹp để vun đắp, thể hiện sự chăm sóc và cùng nhau tận hưởng những khoảnh khắc bình yên.",
+        "reversed": "Có thể bạn đang quá bao bọc, hoặc quá phụ thuộc vào người kia để thấy mình có giá trị. Một chút khoảng riêng sẽ giúp tình cảm khoẻ mạnh hơn."
+      },
+      "cong-viec": {
+        "upright": "Sự sáng tạo của bạn đang dồi dào. Những dự án cần sự chăm chút, thẩm mỹ hay quan tâm đến con người có thể phát triển tốt trong giai đoạn này.",
+        "reversed": "Bạn có thể đang thấy công việc khô khan, thiếu cảm hứng. Đổi không gian làm việc hoặc thử một cách tiếp cận mới có thể khơi lại nguồn sáng tạo."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý sự ổn định và cảm giác đủ đầy. Bạn có thể cho phép mình tận hưởng một chút, miễn là vẫn giữ được sự cân bằng trong chi tiêu.",
+        "reversed": "Có thể bạn đang chi tiêu để lấp đầy cảm xúc, hoặc lo lắng quá mức về tiền. Hãy nhìn lại đâu là nhu cầu thật, đâu là mong muốn nhất thời."
+      },
+      "suc-khoe": {
+        "upright": "Đây là lúc tốt để nuôi dưỡng cơ thể bằng bữa ăn lành mạnh, giấc ngủ đủ và thời gian ngoài thiên nhiên. Sự dịu dàng với bản thân chính là liều thuốc tinh thần.",
+        "reversed": "Bạn có thể đang bỏ bê nhu cầu nghỉ ngơi của mình. Hãy dành cho bản thân sự chăm sóc mà bạn vẫn dành cho người khác."
+      },
+      "gia-dinh": {
+        "upright": "Mái ấm có thể tràn đầy sự yêu thương và gắn kết. Đây có thể là thời điểm của những tin vui, những bữa cơm sum họp hay sự quan tâm giữa các thế hệ.",
+        "reversed": "Có thể có sự kiểm soát hoặc lo lắng thái quá trong cách yêu thương. Để mỗi người có không gian riêng cũng là một cách quan tâm."
+      },
+      "hoc-tap": {
+        "upright": "Bạn học hiệu quả khi được làm điều mình yêu thích. Các môn nghệ thuật, sáng tạo hay những gì gắn với cảm xúc có thể mang lại kết quả tốt.",
+        "reversed": "Bạn có thể đang mất hứng thú với việc học. Hãy tìm lại lý do bạn bắt đầu, và tạo một góc học dễ chịu để có động lực trở lại."
+      }
+    },
+    "advice": {
+      "upright": "Hãy nuôi dưỡng điều bạn trân quý, kể cả chính bạn. Sự dịu dàng tạo nên sức mạnh.",
+      "reversed": "Đổ đầy chiếc cốc của bạn trước khi rót cho người khác."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-04",
+    "slug": "hoang-de",
+    "arcana": "major",
+    "suit": null,
+    "number": 4,
+    "nameVi": "Hoàng Đế",
+    "nameEn": "The Emperor",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "kỷ luật",
+        "ổn định",
+        "trách nhiệm"
+      ],
+      "reversed": [
+        "cứng nhắc",
+        "kiểm soát",
+        "thiếu nền tảng"
+      ]
+    },
+    "summary": {
+      "upright": "Sự rõ ràng, kế hoạch và kỷ luật đang giúp bạn xây nền móng vững chắc.",
+      "reversed": "Sự kiểm soát có thể đang quá chặt, hoặc nền móng còn chưa đủ vững."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy đây là lúc cần trật tự và kế hoạch. Khi bạn đặt ra ranh giới rõ ràng và giữ lời với chính mình, mọi thứ có thể dần đi vào nề nếp.",
+        "reversed": "Bạn có thể đang quá cứng nhắc, muốn mọi thứ theo ý mình, hoặc ngược lại thiếu kỷ luật nên mọi việc dễ rời rạc. Hãy tìm điểm cân bằng giữa linh hoạt và nguyên tắc."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ cần sự ổn định và cam kết rõ ràng. Một người đáng tin cậy, biết bảo vệ và giữ lời có thể đang ở bên bạn hoặc chính là bạn.",
+        "reversed": "Có thể có sự áp đặt hoặc ganh đua quyền quyết định trong mối quan hệ. Lắng nghe nhau nhiều hơn sẽ giúp tình cảm bớt căng thẳng."
+      },
+      "cong-viec": {
+        "upright": "Bạn có tố chất lãnh đạo và tổ chức. Đây là lúc tốt để lập kế hoạch dài hạn, nhận trách nhiệm lớn hơn hoặc làm việc trong môi trường có quy trình rõ ràng.",
+        "reversed": "Bạn có thể đang gặp áp lực từ cấp trên quá khắt khe, hoặc chính bạn đang ôm quyền mà không tin ai. Chia sẻ trách nhiệm có thể giúp công việc nhẹ hơn."
+      },
+      "tai-chinh": {
+        "upright": "Kỷ luật trong chi tiêu đang mang lại sự an tâm. Một ngân sách rõ ràng và kế hoạch tiết kiệm đều đặn có thể giúp bạn thấy vững vàng hơn.",
+        "reversed": "Có thể bạn đang quá chặt chẽ đến mức căng thẳng, hoặc thiếu kế hoạch nên tiền bạc dễ trôi đi. Hãy xây một khung chi tiêu vừa sức."
+      },
+      "suc-khoe": {
+        "upright": "Một lịch sinh hoạt đều đặn, giờ giấc rõ ràng có thể là nền tảng cho sức khoẻ tốt. Sự kiên trì mỗi ngày quan trọng hơn những nỗ lực bùng nổ.",
+        "reversed": "Bạn có thể đang ép mình quá mức hoặc bỏ qua nhu cầu nghỉ ngơi. Hãy nhớ rằng nghỉ ngơi cũng là một phần của kỷ luật."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình được dẫn dắt bởi sự ổn định, có thể từ cha hoặc một người đóng vai trò trụ cột. Nề nếp rõ ràng giúp mọi người cảm thấy an toàn.",
+        "reversed": "Có thể có sự áp đặt hay khoảng cách giữa các thế hệ. Một chút mềm mỏng và lắng nghe sẽ giúp mái ấm bớt căng thẳng."
+      },
+      "hoc-tap": {
+        "upright": "Học theo kế hoạch, có thời gian biểu cụ thể sẽ mang lại kết quả tốt. Đây là lúc phù hợp để ôn tập có hệ thống cho kỳ thi.",
+        "reversed": "Bạn có thể học thiếu nề nếp, hoặc đặt áp lực quá lớn lên bản thân. Hãy chia mục tiêu thành những bước nhỏ, vừa sức."
+      }
+    },
+    "advice": {
+      "upright": "Xây nền móng trước, rồi mọi thứ khác sẽ có chỗ đứng.",
+      "reversed": "Nới lỏng sự kiểm soát một chút, và hỏi xem nguyên tắc nào thật sự cần giữ."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-05",
+    "slug": "giao-hoang",
+    "arcana": "major",
+    "suit": null,
+    "number": 5,
+    "nameVi": "Giáo Hoàng",
+    "nameEn": "The Hierophant",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "truyền thống",
+        "người dẫn dắt",
+        "niềm tin chung"
+      ],
+      "reversed": [
+        "phá lệ",
+        "tự tìm đường",
+        "khuôn khổ cứng nhắc"
+      ]
+    },
+    "summary": {
+      "upright": "Lời khuyên của người đi trước và những giá trị truyền thống có thể giúp bạn lúc này.",
+      "reversed": "Bạn có thể đang cảm thấy khuôn khổ cũ không còn phù hợp và muốn tìm con đường riêng."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài gợi ý giá trị của truyền thống, của những người có kinh nghiệm và của cộng đồng. Học hỏi từ người đi trước có thể giúp bạn tránh được nhiều bước vòng.",
+        "reversed": "Bạn có thể đang đặt câu hỏi với những quy tắc mình từng tin. Điều đó không sai, miễn là bạn tìm đường mới với sự tôn trọng và hiểu biết."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm có xu hướng hướng tới sự cam kết, có thể là ra mắt gia đình hay những dự định lâu dài. Hai bạn có thể chia sẻ cùng một hệ giá trị.",
+        "reversed": "Có thể có sự khác biệt về quan điểm sống hoặc áp lực từ kỳ vọng bên ngoài. Hãy cùng nhau tìm cách yêu phù hợp với chính hai bạn."
+      },
+      "cong-viec": {
+        "upright": "Môi trường có quy trình, có người hướng dẫn sẽ giúp bạn phát triển. Đây là lúc tốt để tìm một người thầy hoặc tham gia đào tạo bài bản.",
+        "reversed": "Bạn có thể cảm thấy gò bó bởi quy định cứng nhắc. Hãy thử đề xuất cách làm mới một cách khéo léo, thay vì âm thầm chịu đựng."
+      },
+      "tai-chinh": {
+        "upright": "Cách quản lý tiền an toàn, quen thuộc đang phù hợp với bạn. Lời khuyên từ người có kinh nghiệm có thể giúp bạn yên tâm hơn.",
+        "reversed": "Có thể bạn muốn thử cách quản lý tiền khác với số đông. Hãy tìm hiểu kỹ và tự chịu trách nhiệm với lựa chọn của mình."
+      },
+      "suc-khoe": {
+        "upright": "Những thói quen lành mạnh quen thuộc, như ăn đúng bữa hay ngủ đúng giờ, đang là nền tảng tốt. Đi khám định kỳ theo lời khuyên của bác sĩ cũng là cách chăm sóc bản thân.",
+        "reversed": "Bạn có thể đang thấy những lời khuyên chung chung không hợp với mình. Hãy quan sát cơ thể để tìm nhịp sinh hoạt phù hợp nhất với bạn."
+      },
+      "gia-dinh": {
+        "upright": "Truyền thống gia đình, những dịp lễ, giỗ hay họp mặt đang mang lại sự gắn kết. Lời dạy của ông bà, cha mẹ có thể có giá trị lúc này.",
+        "reversed": "Có thể có khoảng cách giữa mong muốn của bạn và kỳ vọng của gia đình. Trò chuyện chân thành sẽ giúp hai bên hiểu nhau hơn."
+      },
+      "hoc-tap": {
+        "upright": "Học bài bản, theo giáo trình và có thầy cô hướng dẫn sẽ mang lại hiệu quả. Đừng ngại hỏi khi chưa hiểu. Nền tảng vững hôm nay sẽ giúp bạn tự tin hơn ở những phần khó về sau.",
+        "reversed": "Cách học truyền thống có thể chưa hợp với bạn. Hãy thử phương pháp mới như học nhóm, học qua thực hành hay sơ đồ tư duy."
+      }
+    },
+    "advice": {
+      "upright": "Hãy tìm đến người có kinh nghiệm và khiêm tốn lắng nghe.",
+      "reversed": "Bạn có quyền đi con đường riêng, chỉ cần hiểu rõ vì sao mình chọn nó."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-06",
+    "slug": "tinh-nhan",
+    "arcana": "major",
+    "suit": null,
+    "number": 6,
+    "nameVi": "Tình Nhân",
+    "nameEn": "The Lovers",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "tình yêu",
+        "hoà hợp",
+        "lựa chọn từ trái tim"
+      ],
+      "reversed": [
+        "mất cân bằng",
+        "phân vân",
+        "giá trị lệch nhau"
+      ]
+    },
+    "summary": {
+      "upright": "Sự kết nối chân thành và một lựa chọn quan trọng dựa trên giá trị của bạn.",
+      "reversed": "Có thể có sự lệch nhịp trong một mối quan hệ, hoặc bạn đang khó lựa chọn."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về sự hoà hợp và những lựa chọn xuất phát từ trái tim. Bạn có thể đang đứng trước một quyết định quan trọng, hãy chọn điều phù hợp với giá trị sâu thẳm của mình.",
+        "reversed": "Bạn có thể đang phân vân giữa lý trí và cảm xúc, hoặc thấy mình không còn đồng điệu với ai đó. Hãy thành thật với bản thân trước khi quyết định."
+      },
+      "tinh-yeu": {
+        "upright": "Đây là một trong những lá đẹp nhất cho tình cảm. Sự đồng điệu, tin tưởng và gắn bó sâu sắc có thể đang hiện diện hoặc đang đến gần.",
+        "reversed": "Có thể có hiểu lầm, khoảng cách hoặc mong muốn khác nhau giữa hai người. Đây là lúc nói chuyện thật lòng thay vì để mọi thứ trôi đi."
+      },
+      "cong-viec": {
+        "upright": "Một sự hợp tác ăn ý có thể đang hình thành. Bạn cũng có thể phải lựa chọn giữa các hướng đi, hãy chọn nơi bạn thấy mình được là chính mình.",
+        "reversed": "Có thể có bất đồng với đồng nghiệp hoặc bạn đang làm việc trái với giá trị của mình. Hãy xem lại điều gì thật sự quan trọng với bạn."
+      },
+      "tai-chinh": {
+        "upright": "Những quyết định tiền bạc chung với người thân hoặc đối tác có thể thuận lợi nếu cả hai cùng thống nhất. Sự minh bạch là chìa khoá.",
+        "reversed": "Có thể có bất đồng về chuyện tiền bạc với người thân. Hãy ngồi lại, nói rõ mong muốn của mỗi người trước khi quyết định chung."
+      },
+      "suc-khoe": {
+        "upright": "Sự cân bằng giữa thân và tâm đang tốt. Những mối quan hệ yêu thương quanh bạn cũng là nguồn năng lượng tinh thần quý giá.",
+        "reversed": "Bạn có thể đang mất cân bằng, nghiêng quá về công việc hay một mối quan hệ. Hãy dành lại thời gian cho chính mình và giấc ngủ."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có sự đồng lòng và yêu thương. Đây cũng có thể là lúc người thân ủng hộ một lựa chọn quan trọng của bạn.",
+        "reversed": "Có thể có sự giằng co giữa mong muốn của bạn và gia đình. Hãy lắng nghe nhau, vì mỗi người đều có lý do của mình."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có thể đang đứng trước lựa chọn ngành học hay hướng đi. Hãy chọn điều bạn thật sự yêu thích. Học cùng bạn bè hợp ý cũng có thể giúp bạn tiến bộ.",
+        "reversed": "Bạn có thể đang phân vân, chưa biết nên theo đuổi điều gì. Hãy tìm hiểu thêm, trò chuyện với người đi trước trước khi chọn."
+      }
+    },
+    "advice": {
+      "upright": "Hãy chọn bằng trái tim, nhưng là một trái tim biết rõ giá trị của mình.",
+      "reversed": "Dừng lại và hỏi: điều này có thật sự phù hợp với con người tôi không?"
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-07",
+    "slug": "co-xe",
+    "arcana": "major",
+    "suit": null,
+    "number": 7,
+    "nameVi": "Cỗ Xe",
+    "nameEn": "The Chariot",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "quyết tâm",
+        "tiến lên",
+        "làm chủ"
+      ],
+      "reversed": [
+        "mất phương hướng",
+        "giằng co",
+        "nóng vội"
+      ]
+    },
+    "summary": {
+      "upright": "Ý chí và sự tập trung đang đưa bạn tiến về phía trước.",
+      "reversed": "Bạn có thể đang bị kéo về nhiều hướng khác nhau và cần lấy lại tay lái."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy sức mạnh của ý chí. Khi bạn biết mình muốn đi đâu và giữ vững tay lái, những trở ngại có thể dần được vượt qua.",
+        "reversed": "Bạn có thể đang mất phương hướng hoặc bị những mong muốn trái ngược kéo đi. Hãy dừng lại, xác định đích đến rồi mới tăng tốc."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn đang chủ động và quyết tâm vun đắp tình cảm. Nếu cả hai cùng hướng về một mục tiêu, mối quan hệ có thể tiến triển rõ rệt.",
+        "reversed": "Có thể có sự giành phần thắng hoặc ai đó muốn kiểm soát. Tình yêu không phải cuộc đua, hãy cùng nhau đi chậm lại."
+      },
+      "cong-viec": {
+        "upright": "Đây là lúc tốt để tiến lên mạnh mẽ, theo đuổi mục tiêu và vượt qua cạnh tranh. Sự tập trung và kỷ luật có thể mang lại kết quả đáng tự hào.",
+        "reversed": "Bạn có thể đang ôm đồm hoặc lao đi quá nhanh mà thiếu kế hoạch. Hãy sắp xếp lại ưu tiên trước khi đi tiếp."
+      },
+      "tai-chinh": {
+        "upright": "Ý chí kiểm soát chi tiêu của bạn đang mạnh. Một mục tiêu tài chính rõ ràng có thể giúp bạn tiến từng bước vững chắc.",
+        "reversed": "Có thể bạn đang quyết định tiền bạc một cách vội vã hoặc thiếu nhất quán. Hãy giữ một hướng đi rõ ràng thay vì đổi liên tục."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có đủ quyết tâm để duy trì thói quen tốt. Hãy đặt mục tiêu vừa sức và ghi nhận những tiến bộ nhỏ mỗi ngày.",
+        "reversed": "Bạn có thể đang đẩy mình quá sức hoặc căng thẳng vì muốn mọi thứ nhanh. Hãy cho cơ thể thời gian để theo kịp ý chí."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể đang là người dẫn dắt gia đình vượt qua một giai đoạn thay đổi. Sự vững vàng của bạn giúp người thân yên tâm hơn.",
+        "reversed": "Có thể có sự giằng co, mỗi người muốn một hướng. Hãy tìm điểm chung thay vì cố kéo mọi người theo ý mình. Đôi khi lùi một bước lại giúp cả nhà cùng tiến xa hơn."
+      },
+      "hoc-tap": {
+        "upright": "Sự tập trung và quyết tâm giúp bạn chinh phục mục tiêu học tập. Đây là năng lượng tốt cho giai đoạn nước rút trước kỳ thi.",
+        "reversed": "Bạn có thể đang học dàn trải mà không có trọng tâm. Hãy xác định phần quan trọng nhất và dồn sức vào đó trước."
+      }
+    },
+    "advice": {
+      "upright": "Giữ vững tay lái và nhìn thẳng về đích đến của bạn.",
+      "reversed": "Dừng lại để chọn một hướng đi, rồi hãy dồn sức cho nó."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-08",
+    "slug": "suc-manh",
+    "arcana": "major",
+    "suit": null,
+    "number": 8,
+    "nameVi": "Sức Mạnh",
+    "nameEn": "Strength",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "can đảm",
+        "kiên nhẫn",
+        "dịu dàng mà vững vàng"
+      ],
+      "reversed": [
+        "tự ti",
+        "mất kiên nhẫn",
+        "cảm xúc lấn át"
+      ]
+    },
+    "summary": {
+      "upright": "Sức mạnh thật sự của bạn nằm ở sự dịu dàng, kiên nhẫn và lòng can đảm.",
+      "reversed": "Bạn có thể đang nghi ngờ bản thân hoặc để cảm xúc dẫn dắt quá nhiều."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nhắc rằng sức mạnh không nằm ở sự cứng rắn mà ở sự bình tĩnh và lòng trắc ẩn. Bạn có thể vượt qua thử thách bằng sự kiên nhẫn và niềm tin vào bản thân.",
+        "reversed": "Bạn có thể đang thấy mình yếu đuối hoặc dễ mất bình tĩnh. Đó là điều bình thường, hãy đối xử với bản thân nhẹ nhàng và từ từ lấy lại sự tự tin."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm được nuôi dưỡng bằng sự bao dung và thấu hiểu. Bạn có thể giúp mối quan hệ vượt qua khó khăn bằng sự kiên nhẫn và dịu dàng.",
+        "reversed": "Có thể có sự ghen tuông, nóng nảy hoặc bạn thấy mình không đủ tốt. Hãy nhớ rằng bạn xứng đáng được yêu thương như chính con người mình."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể xử lý những tình huống khó, những người khó tính bằng sự mềm mỏng và bản lĩnh. Sự kiên trì của bạn đang được ghi nhận.",
+        "reversed": "Bạn có thể đang mệt mỏi, mất kiên nhẫn với công việc hay đồng nghiệp. Hãy nghỉ một nhịp để lấy lại sự điềm tĩnh trước khi phản ứng."
+      },
+      "tai-chinh": {
+        "upright": "Sự tự chủ giúp bạn kiềm chế những chi tiêu bốc đồng. Kiên nhẫn tích luỹ từng chút có thể mang lại cảm giác an tâm lâu dài.",
+        "reversed": "Có thể bạn đang chi tiêu để xoa dịu cảm xúc. Hãy nhận ra điều đó một cách nhẹ nhàng, không tự trách, rồi điều chỉnh dần."
+      },
+      "suc-khoe": {
+        "upright": "Tinh thần của bạn đang vững vàng, giúp bạn duy trì những thói quen tốt. Sự kiên nhẫn với cơ thể mang lại kết quả bền lâu hơn sự ép buộc.",
+        "reversed": "Bạn có thể đang cạn năng lượng hoặc căng thẳng kéo dài. Hãy cho phép mình nghỉ ngơi, và tìm người tin cậy để chia sẻ khi cần."
+      },
+      "gia-dinh": {
+        "upright": "Sự bao dung của bạn có thể là chỗ dựa cho cả nhà. Một lời nói nhẹ nhàng lúc này có sức mạnh hơn mọi tranh cãi.",
+        "reversed": "Có thể có những cơn nóng giận hay căng thẳng trong nhà. Hít thở sâu và chọn lúc bình tĩnh để nói chuyện sẽ giúp mọi thứ dịu lại."
+      },
+      "hoc-tap": {
+        "upright": "Sự kiên trì là chìa khoá lúc này. Dù gặp phần khó, bạn hoàn toàn có thể vượt qua nếu học đều đặn và tin vào bản thân.",
+        "reversed": "Bạn có thể đang nản lòng hoặc so sánh mình với người khác. Hãy nhìn vào tiến bộ của chính bạn, dù nhỏ. Mỗi bài tập làm xong đều là một bước tiến đáng ghi nhận."
+      }
+    },
+    "advice": {
+      "upright": "Hãy dịu dàng mà kiên định. Bạn mạnh mẽ hơn bạn nghĩ.",
+      "reversed": "Đối xử với chính mình bằng sự kiên nhẫn mà bạn vẫn dành cho người khác."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-09",
+    "slug": "an-si",
+    "arcana": "major",
+    "suit": null,
+    "number": 9,
+    "nameVi": "Ẩn Sĩ",
+    "nameEn": "The Hermit",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "chiêm nghiệm",
+        "tìm kiếm bên trong",
+        "sự khôn ngoan"
+      ],
+      "reversed": [
+        "cô lập",
+        "trốn tránh",
+        "lạc lối"
+      ]
+    },
+    "summary": {
+      "upright": "Một khoảng lặng để nhìn vào bên trong và tìm câu trả lời của riêng bạn.",
+      "reversed": "Sự một mình có thể đã kéo dài quá lâu và trở thành cô đơn."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mời bạn lùi lại khỏi ồn ào để suy ngẫm. Ngọn đèn nhỏ của Ẩn Sĩ tượng trưng cho sự hiểu biết đến từ bên trong, chỉ cần soi sáng đủ cho bước tiếp theo.",
+        "reversed": "Bạn có thể đang tự tách mình khỏi mọi người lâu hơn mức cần thiết. Cũng có thể bạn đang né tránh việc nhìn vào bên trong. Hãy cân bằng giữa riêng tư và kết nối."
+      },
+      "tinh-yeu": {
+        "upright": "Đây có thể là lúc bạn cần thời gian riêng để hiểu mình muốn gì trong tình yêu. Nếu đang có đôi, khoảng riêng lành mạnh cũng giúp hai người trân trọng nhau hơn.",
+        "reversed": "Bạn có thể đang khép lòng vì sợ tổn thương. Thử mở cánh cửa một chút, có những người sẵn sàng hiểu bạn. Bạn không cần mở lòng với tất cả, chỉ cần với một người đáng tin."
+      },
+      "cong-viec": {
+        "upright": "Công việc cần sự tập trung, nghiên cứu sâu hoặc làm một mình có thể tiến triển tốt. Đây cũng là lúc xem lại con đường sự nghiệp có thật sự hợp với bạn không.",
+        "reversed": "Bạn có thể đang cảm thấy lạc lõng hoặc thiếu kết nối với đồng nghiệp. Chủ động trò chuyện hoặc tìm người cố vấn có thể giúp bạn thấy rõ hơn."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý sống giản dị và chi tiêu có chủ đích. Dành thời gian xem lại những gì thật sự cần thiết có thể giúp bạn nhẹ lòng hơn.",
+        "reversed": "Bạn có thể đang né tránh việc nhìn thẳng vào tình hình tài chính. Hãy can đảm xem lại, và hỏi ý kiến người tin cậy nếu cần."
+      },
+      "suc-khoe": {
+        "upright": "Tinh thần của bạn đang cần sự yên tĩnh và nghỉ ngơi. Những buổi đi dạo một mình, đọc sách hay ngủ sớm có thể giúp bạn hồi phục.",
+        "reversed": "Sự cô lập kéo dài có thể làm tinh thần bạn trĩu nặng. Hãy kết nối lại với người thân, và đừng ngại tìm sự hỗ trợ khi cần."
+      },
+      "gia-dinh": {
+        "upright": "Có thể bạn hoặc một người thân đang cần không gian riêng. Tôn trọng khoảng lặng đó cũng là một cách yêu thương. Khi được nghỉ ngơi đủ, mỗi người sẽ quay về với nhau nhẹ nhàng hơn.",
+        "reversed": "Có thể có khoảng cách vô hình giữa các thành viên. Một bữa cơm chung hay cuộc gọi hỏi thăm có thể làm ấm lại sự gắn kết."
+      },
+      "hoc-tap": {
+        "upright": "Tự học, nghiên cứu sâu một chủ đề đang rất hợp với bạn. Sự tập trung trong yên tĩnh có thể mang lại hiểu biết vững chắc.",
+        "reversed": "Bạn có thể đang tự học một mình mà bí không biết hỏi ai. Hãy tìm thầy cô hoặc nhóm học để được hỗ trợ."
+      }
+    },
+    "advice": {
+      "upright": "Hãy dành thời gian một mình để lắng nghe. Ngọn đèn bên trong đủ soi đường cho bạn.",
+      "reversed": "Một mình là để hiểu mình, không phải để xa cách mọi người. Hãy nối lại một kết nối nhỏ."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-10",
+    "slug": "banh-xe-so-phan",
+    "arcana": "major",
+    "suit": null,
+    "number": 10,
+    "nameVi": "Bánh Xe Số Phận",
+    "nameEn": "Wheel of Fortune",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "chuyển vận",
+        "cơ hội",
+        "vòng tuần hoàn"
+      ],
+      "reversed": [
+        "trì hoãn",
+        "kháng cự thay đổi",
+        "chu kỳ lặp lại"
+      ]
+    },
+    "summary": {
+      "upright": "Bánh xe cuộc đời đang quay, mang đến những thay đổi và cơ hội mới.",
+      "reversed": "Mọi thứ có thể đang chậm lại, hoặc bạn đang lặp lại một vòng quen thuộc."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nhắc rằng cuộc sống luôn vận động. Một bước ngoặt hay cơ hội bất ngờ có thể đang đến gần, hãy sẵn sàng đón nhận và linh hoạt với thay đổi.",
+        "reversed": "Bạn có thể đang thấy mọi thứ không theo ý mình, hoặc gặp lại những bài học cũ. Đây là lúc hỏi xem mình có thể làm khác đi điều gì để thoát vòng lặp."
+      },
+      "tinh-yeu": {
+        "upright": "Một cuộc gặp gỡ tình cờ hoặc bước tiến mới trong mối quan hệ có thể xuất hiện. Hãy mở lòng với những điều bất ngờ mà cuộc sống mang tới.",
+        "reversed": "Có thể bạn đang lặp lại một kiểu yêu cũ khiến mình tổn thương. Nhận ra khuôn mẫu đó là bước đầu để thay đổi."
+      },
+      "cong-viec": {
+        "upright": "Có thể có thay đổi tích cực như cơ hội mới, dự án mới hay sự dịch chuyển vị trí. Hãy chủ động nắm bắt khi thời điểm đến.",
+        "reversed": "Công việc có thể đang chậm lại hoặc gặp trở ngại ngoài tầm kiểm soát. Hãy kiên nhẫn và tập trung vào những gì bạn có thể làm được."
+      },
+      "tai-chinh": {
+        "upright": "Tình hình tài chính có thể đang xoay chuyển theo hướng thuận lợi hơn. Dù vậy, giữ một khoản dự phòng sẽ giúp bạn vững vàng trước mọi biến động.",
+        "reversed": "Có thể có những biến động khiến bạn bất an. Hãy chuẩn bị kế hoạch dự phòng và tránh quyết định vội khi tâm lý chưa ổn định."
+      },
+      "suc-khoe": {
+        "upright": "Năng lượng của bạn có thể đang dần hồi phục, lên xuống theo nhịp tự nhiên. Hãy thuận theo nhịp đó, nghỉ khi mệt và vận động khi khoẻ.",
+        "reversed": "Bạn có thể đang mắc kẹt trong một thói quen chưa tốt lặp đi lặp lại. Thay đổi một điều nhỏ mỗi ngày có thể phá vỡ vòng lặp."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể đón nhận một thay đổi như chuyển nhà, có thành viên mới hay một tin vui. Hãy cùng nhau thích nghi với nhịp sống mới.",
+        "reversed": "Có thể những mâu thuẫn cũ đang quay trở lại. Đây là dịp để giải quyết tận gốc thay vì tạm gác sang một bên."
+      },
+      "hoc-tap": {
+        "upright": "Có thể có cơ hội học tập mới như học bổng, khoá học hay một người thầy tốt. Hãy sẵn sàng nắm lấy khi nó xuất hiện.",
+        "reversed": "Bạn có thể đang gặp lại những lỗi sai cũ. Hãy xem lại cách học, tìm ra nguyên nhân để không lặp lại. Ghi chép lại các lỗi hay gặp có thể giúp bạn tiến bộ rõ rệt."
+      }
+    },
+    "advice": {
+      "upright": "Hãy thuận theo dòng chảy và nắm lấy cơ hội khi bánh xe quay tới.",
+      "reversed": "Điều bạn không kiểm soát được thì buông, điều bạn thay đổi được thì bắt đầu ngay."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-11",
+    "slug": "cong-ly",
+    "arcana": "major",
+    "suit": null,
+    "number": 11,
+    "nameVi": "Công Lý",
+    "nameEn": "Justice",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "công bằng",
+        "trung thực",
+        "nhân quả"
+      ],
+      "reversed": [
+        "thiên lệch",
+        "né tránh trách nhiệm",
+        "thiếu minh bạch"
+      ]
+    },
+    "summary": {
+      "upright": "Sự thật và công bằng đang được đặt lên bàn cân, mỗi lựa chọn đều có hệ quả.",
+      "reversed": "Có điều gì đó chưa công bằng, hoặc bạn đang ngại nhìn thẳng vào sự thật."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về sự cân bằng và trách nhiệm. Những gì bạn làm một cách trung thực có thể đang mang lại kết quả xứng đáng. Hãy quyết định bằng lý trí sáng suốt.",
+        "reversed": "Bạn có thể đang cảm thấy bị đối xử chưa công bằng, hoặc chính mình đang né tránh một trách nhiệm. Nhìn thẳng vào sự việc là bước đầu để cân bằng lại."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ cần sự công bằng và cho nhận cân xứng. Sự thật lòng của cả hai có thể giúp tình cảm trở nên vững vàng hơn.",
+        "reversed": "Có thể một bên đang cho đi nhiều hơn bên kia, hoặc có điều chưa được nói thật. Hãy cùng nhìn lại để tìm sự cân bằng."
+      },
+      "cong-viec": {
+        "upright": "Nỗ lực của bạn có thể được đánh giá đúng. Những việc liên quan đến hợp đồng, giấy tờ hay quyết định quan trọng cần sự cẩn thận và minh bạch.",
+        "reversed": "Có thể có sự thiên vị hoặc bất công nơi làm việc. Hãy giữ sự chính trực và lưu lại bằng chứng rõ ràng cho những gì bạn làm."
+      },
+      "tai-chinh": {
+        "upright": "Đây là lúc tốt để rà soát giấy tờ, nợ nần và cam kết tài chính. Sự rõ ràng, sòng phẳng giúp bạn an tâm.",
+        "reversed": "Có thể có những khoản chưa minh bạch hoặc thoả thuận chưa rõ. Hãy kiểm tra kỹ và đừng ngại hỏi lại cho rõ ràng."
+      },
+      "suc-khoe": {
+        "upright": "Cơ thể đang phản ánh những thói quen bạn đã duy trì. Một nhịp sống cân bằng giữa làm việc và nghỉ ngơi là điều bạn nên giữ.",
+        "reversed": "Có thể có sự mất cân bằng trong sinh hoạt mà bạn chưa muốn thừa nhận. Hãy thành thật với bản thân và điều chỉnh từng chút."
+      },
+      "gia-dinh": {
+        "upright": "Sự công bằng giữa các thành viên giúp gia đình hoà thuận. Những chuyện cần phân xử có thể được giải quyết thấu tình đạt lý.",
+        "reversed": "Có thể có cảm giác thiên vị hay bất công trong nhà. Nói ra một cách bình tĩnh sẽ tốt hơn là giữ trong lòng."
+      },
+      "hoc-tap": {
+        "upright": "Kết quả học tập có thể phản ánh đúng công sức bạn bỏ ra. Đây là lúc tốt cho những môn cần logic, phân tích và sự chính xác.",
+        "reversed": "Bạn có thể thấy điểm số chưa xứng với nỗ lực, hoặc đã học chưa đủ kỹ. Hãy nhìn lại thật khách quan để điều chỉnh."
+      }
+    },
+    "advice": {
+      "upright": "Hãy trung thực với bản thân và người khác. Sự rõ ràng sẽ dẫn đường.",
+      "reversed": "Nhận phần trách nhiệm của mình, và mạnh dạn lên tiếng khi thấy điều chưa công bằng."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-12",
+    "slug": "nguoi-treo-nguoc",
+    "arcana": "major",
+    "suit": null,
+    "number": 12,
+    "nameVi": "Người Treo Ngược",
+    "nameEn": "The Hanged Man",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "tạm dừng",
+        "góc nhìn mới",
+        "buông bỏ"
+      ],
+      "reversed": [
+        "trì trệ",
+        "hy sinh vô ích",
+        "cố chấp"
+      ]
+    },
+    "summary": {
+      "upright": "Một khoảng dừng giúp bạn nhìn mọi thứ từ một góc hoàn toàn khác.",
+      "reversed": "Bạn có thể đang chờ đợi quá lâu hoặc cố níu giữ điều cần buông."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài gợi ý rằng đôi khi dừng lại cũng là một cách tiến lên. Khi bạn thôi cố ép mọi thứ và nhìn từ một góc khác, câu trả lời có thể tự hiện ra.",
+        "reversed": "Bạn có thể đang mắc kẹt trong sự chờ đợi mà không rõ mình chờ điều gì. Hoặc bạn đang hy sinh mà không được gì. Đã đến lúc đưa ra một quyết định."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ có thể đang ở giai đoạn chững lại. Đây là cơ hội để hiểu người kia sâu hơn và nhìn lại kỳ vọng của chính bạn.",
+        "reversed": "Bạn có thể đang hy sinh quá nhiều hoặc chờ đợi một người chưa sẵn sàng. Hãy hỏi lòng mình xem điều này còn khiến bạn hạnh phúc không."
+      },
+      "cong-viec": {
+        "upright": "Công việc có thể đang tạm dừng hoặc chậm lại. Thay vì sốt ruột, hãy tận dụng thời gian này để học hỏi, quan sát và tìm cách tiếp cận mới.",
+        "reversed": "Bạn có thể đang trì hoãn một quyết định cần thiết. Đứng yên quá lâu có thể khiến bạn mất động lực, hãy bước một bước nhỏ."
+      },
+      "tai-chinh": {
+        "upright": "Đây chưa phải lúc để quyết định lớn về tiền bạc. Tạm dừng, quan sát và suy nghĩ thấu đáo có thể giúp bạn tránh sai lầm.",
+        "reversed": "Có thể bạn đang trì hoãn việc sắp xếp lại tài chính. Đối diện sớm sẽ nhẹ nhàng hơn là để mọi thứ dồn lại."
+      },
+      "suc-khoe": {
+        "upright": "Cơ thể đang mời bạn chậm lại. Nghỉ ngơi lúc này không phải là lười biếng mà là cách để hồi phục năng lượng. Một giấc ngủ sâu hay một buổi chiều thong thả có thể giúp bạn hồi sức.",
+        "reversed": "Bạn có thể đang ở trạng thái uể oải kéo dài. Một thay đổi nhỏ trong sinh hoạt hay tìm người hỗ trợ có thể giúp bạn khởi động lại."
+      },
+      "gia-dinh": {
+        "upright": "Có thể bạn cần đặt mình vào vị trí của người thân để hiểu họ hơn. Một góc nhìn mới có thể làm dịu những bất đồng cũ.",
+        "reversed": "Có thể bạn đang hy sinh nhiều cho gia đình mà quên nhu cầu của mình. Bạn có quyền chia sẻ gánh nặng với người khác."
+      },
+      "hoc-tap": {
+        "upright": "Nếu đang bí một bài hay một môn, hãy thử tiếp cận từ hướng khác. Tạm nghỉ rồi quay lại có thể giúp bạn hiểu ra vấn đề.",
+        "reversed": "Bạn có thể đang trì hoãn việc học vì cảm thấy bế tắc. Hãy bắt đầu lại từ phần đơn giản nhất để lấy đà."
+      }
+    },
+    "advice": {
+      "upright": "Hãy buông sự vội vã và thử nhìn vấn đề theo cách ngược lại.",
+      "reversed": "Chờ đợi cũng cần có hạn. Hãy chọn một bước đi, dù nhỏ."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-13",
+    "slug": "cai-chet",
+    "arcana": "major",
+    "suit": null,
+    "number": 13,
+    "nameVi": "Cái Chết",
+    "nameEn": "Death",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "kết thúc để bắt đầu",
+        "chuyển hoá",
+        "buông bỏ cái cũ"
+      ],
+      "reversed": [
+        "níu kéo",
+        "sợ thay đổi",
+        "chuyển mình chậm"
+      ]
+    },
+    "summary": {
+      "upright": "Một chương cũ đang khép lại, nhường chỗ cho sự tái sinh và đổi mới.",
+      "reversed": "Bạn có thể đang níu giữ điều đã cũ vì ngại thay đổi."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Đừng lo lắng vì cái tên, lá bài này nói về sự chuyển hoá chứ không phải mất mát theo nghĩa đen. Một giai đoạn có thể đang khép lại để điều mới mẻ hơn được nảy mầm.",
+        "reversed": "Bạn có thể biết điều gì đó đã hết thời nhưng vẫn chưa sẵn sàng buông. Điều đó dễ hiểu. Hãy cho mình thời gian, và từng chút mở lòng với sự đổi thay."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ có thể đang bước sang một giai đoạn hoàn toàn mới, sâu sắc và trưởng thành hơn. Với người độc thân, đây là lúc khép lại chuyện cũ để lòng nhẹ nhõm.",
+        "reversed": "Bạn có thể đang níu kéo một điều không còn nuôi dưỡng mình. Buông ra không có nghĩa là thất bại, mà là trao cho mình cơ hội được hạnh phúc."
+      },
+      "cong-viec": {
+        "upright": "Một công việc, vai trò hay cách làm cũ có thể đang kết thúc để mở đường cho hướng đi phù hợp hơn. Sự thay đổi này có thể là bước ngoặt tích cực.",
+        "reversed": "Bạn có thể đang ở lại một vị trí không còn phù hợp vì sợ rủi ro. Hãy bắt đầu tìm hiểu những lựa chọn khác, dù chỉ là tìm hiểu."
+      },
+      "tai-chinh": {
+        "upright": "Đây là lúc tốt để thay đổi những thói quen tiền bạc không còn hiệu quả. Dọn dẹp và làm mới cách quản lý có thể giúp bạn nhẹ nhõm hơn.",
+        "reversed": "Bạn có thể đang giữ những khoản chi hay thói quen cũ dù biết chúng không còn hợp lý. Hãy bắt đầu cắt giảm từng thứ nhỏ."
+      },
+      "suc-khoe": {
+        "upright": "Đây là thời điểm tốt để từ bỏ một thói quen chưa lành mạnh và bắt đầu lối sống mới. Cơ thể và tinh thần có thể đang sẵn sàng làm mới.",
+        "reversed": "Bạn có thể biết mình cần thay đổi thói quen nhưng vẫn chần chừ. Hãy bắt đầu bằng một thay đổi thật nhỏ, đủ để không thấy nặng nề."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể đang bước vào một giai đoạn mới, như con cái trưởng thành hay ai đó rời nhà. Mỗi khép lại đều đi kèm một khởi đầu đáng trân trọng.",
+        "reversed": "Có thể có những nếp cũ trong nhà cần được thay đổi nhưng mọi người còn ngại. Một cuộc trò chuyện cởi mở có thể là bước đầu."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có thể đang khép lại một cấp học hay một cách học cũ để bước sang hành trình mới. Hãy đón nhận điều đó với sự tò mò.",
+        "reversed": "Cách học cũ có thể không còn hiệu quả nhưng bạn vẫn giữ vì quen. Thử đổi phương pháp có thể giúp bạn tiến bộ."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cảm ơn điều đã qua và nhẹ nhàng để nó ra đi. Chỗ trống sẽ được lấp đầy bởi điều mới.",
+      "reversed": "Không cần buông hết một lần. Mỗi ngày nới tay một chút cũng là đang chuyển mình."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-14",
+    "slug": "tiet-do",
+    "arcana": "major",
+    "suit": null,
+    "number": 14,
+    "nameVi": "Tiết Độ",
+    "nameEn": "Temperance",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "cân bằng",
+        "điều độ",
+        "kiên nhẫn hoà hợp"
+      ],
+      "reversed": [
+        "thái quá",
+        "mất cân bằng",
+        "vội vàng"
+      ]
+    },
+    "summary": {
+      "upright": "Sự hài hoà và chừng mực đang giúp mọi thứ hoà quyện một cách tự nhiên.",
+      "reversed": "Có điều gì đó đang bị thái quá, và bạn cần tìm lại điểm cân bằng."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về nghệ thuật kết hợp và giữ chừng mực. Khi bạn kiên nhẫn pha trộn các yếu tố một cách hài hoà, kết quả có thể tốt đẹp hơn bạn mong đợi.",
+        "reversed": "Bạn có thể đang làm điều gì đó quá mức, hoặc nóng vội muốn có kết quả ngay. Hãy chậm lại và xem phần nào trong cuộc sống đang bị lệch."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm êm đềm, hai người biết nhường nhịn và bổ sung cho nhau. Sự kiên nhẫn đang giúp mối quan hệ ngày càng hoà hợp.",
+        "reversed": "Có thể có sự mất cân bằng, ai đó đòi hỏi quá nhiều hoặc cảm xúc lên xuống thất thường. Hãy tìm lại nhịp chung của hai người."
+      },
+      "cong-viec": {
+        "upright": "Bạn đang làm việc với sự điềm tĩnh và khéo léo phối hợp. Đây là lúc tốt cho làm việc nhóm và tìm điểm chung giữa các bên.",
+        "reversed": "Bạn có thể đang làm việc quá sức hoặc thiếu nhịp nhàng với đồng nghiệp. Hãy sắp xếp lại khối lượng công việc cho vừa phải."
+      },
+      "tai-chinh": {
+        "upright": "Sự chừng mực trong chi tiêu đang giúp bạn ổn định. Cân bằng giữa tiết kiệm và tận hưởng là cách làm phù hợp lúc này.",
+        "reversed": "Có thể bạn đang chi tiêu quá tay hoặc quá khắt khe với bản thân. Hãy tìm mức vừa đủ, không thái quá ở bên nào."
+      },
+      "suc-khoe": {
+        "upright": "Năng lượng của bạn đang cân bằng. Ăn uống điều độ, vận động vừa phải và nghỉ ngơi đủ sẽ giúp bạn giữ được trạng thái này.",
+        "reversed": "Có thể bạn đang sinh hoạt thất thường, lúc quá sức lúc buông lơi. Hãy đưa nhịp sống về sự đều đặn và nhẹ nhàng."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình đang có sự hoà thuận, biết nhường nhịn nhau. Bạn có thể là người giúp dung hoà những khác biệt giữa các thành viên.",
+        "reversed": "Có thể có những phản ứng quá đà hoặc thiếu kiên nhẫn trong nhà. Một chút điềm tĩnh và nhẫn nại sẽ giúp không khí dịu lại."
+      },
+      "hoc-tap": {
+        "upright": "Học đều đặn, vừa sức đang mang lại hiệu quả. Kết hợp học và nghỉ hợp lý giúp bạn nhớ lâu hơn. Bạn không cần học thật nhiều trong một ngày, chỉ cần đều đặn mỗi ngày.",
+        "reversed": "Bạn có thể đang học dồn hoặc bỏ bẵng rồi lại cố gắng gấp. Hãy chia nhỏ thời gian học cho đều đặn. Học ít nhưng đều thường hiệu quả hơn học dồn vào phút cuối."
+      }
+    },
+    "advice": {
+      "upright": "Hãy kiên nhẫn và giữ sự vừa phải. Hoà hợp là chìa khoá.",
+      "reversed": "Nhận ra chỗ đang thái quá, rồi nhẹ nhàng đưa nó về mức cân bằng."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-15",
+    "slug": "ac-quy",
+    "arcana": "major",
+    "suit": null,
+    "number": 15,
+    "nameVi": "Ác Quỷ",
+    "nameEn": "The Devil",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "ràng buộc",
+        "cám dỗ",
+        "thói quen khó bỏ"
+      ],
+      "reversed": [
+        "giải thoát",
+        "nhận ra",
+        "lấy lại tự do"
+      ]
+    },
+    "summary": {
+      "upright": "Lá bài chỉ ra những ràng buộc đang giữ chân bạn, và rằng bạn có thể tháo gỡ chúng.",
+      "reversed": "Bạn đang dần nhận ra và nới lỏng những sợi dây trói buộc mình."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài không nhằm doạ bạn, mà giúp bạn nhìn rõ những gì đang níu chân mình: một thói quen, một nỗi sợ hay một sự phụ thuộc. Khi đã thấy rõ, bạn có thể chọn bước ra.",
+        "reversed": "Bạn có thể đang bắt đầu thoát khỏi một ràng buộc cũ. Hành trình này cần thời gian, hãy ghi nhận từng bước tiến của bản thân."
+      },
+      "tinh-yeu": {
+        "upright": "Có thể có sự gắn bó mạnh mẽ nhưng kèm theo ghen tuông, kiểm soát hay phụ thuộc. Hãy tự hỏi mối quan hệ này có khiến bạn được là chính mình không.",
+        "reversed": "Bạn có thể đang dần thoát khỏi một mối quan hệ khiến mình mệt mỏi, hoặc học cách yêu lành mạnh hơn. Đó là một bước trưởng thành."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể cảm thấy bị mắc kẹt trong công việc vì áp lực hay vì nỗi lo về tiền. Nhận ra điều đó là bước đầu để tìm lối ra phù hợp.",
+        "reversed": "Bạn có thể đang lấy lại quyền chủ động trong công việc, dám đặt ra giới hạn hoặc tìm hướng đi mới. Đó là dấu hiệu bạn đang trưởng thành và hiểu rõ giá trị của mình hơn."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý để ý những khoản chi theo cám dỗ hoặc thói quen mua sắm khó kiểm soát. Hiểu rõ lý do bạn chi tiêu có thể giúp bạn làm chủ lại.",
+        "reversed": "Bạn có thể đang dần thoát khỏi một gánh nặng tài chính hay thói quen tiêu xài cũ. Hãy giữ vững tiến bộ này. Mỗi lựa chọn chi tiêu tỉnh táo là một bước nhỏ đưa bạn đến sự an tâm."
+      },
+      "suc-khoe": {
+        "upright": "Có thể có một thói quen khiến bạn mệt mỏi mà khó dứt ra, như thức khuya hay dùng điện thoại quá nhiều. Hãy nhẹ nhàng với bản thân và tìm người hỗ trợ nếu cần.",
+        "reversed": "Bạn đang có cơ hội từ bỏ một thói quen chưa tốt. Mỗi ngày giữ được lựa chọn lành mạnh là một chiến thắng đáng tự hào."
+      },
+      "gia-dinh": {
+        "upright": "Có thể có những ràng buộc, kỳ vọng hay khuôn mẫu cũ trong gia đình khiến bạn thấy nặng nề. Nhận diện chúng giúp bạn biết đặt ranh giới phù hợp.",
+        "reversed": "Bạn có thể đang học cách yêu thương gia đình mà vẫn giữ được không gian của riêng mình. Đó là sự cân bằng đáng quý."
+      },
+      "hoc-tap": {
+        "upright": "Những xao nhãng như mạng xã hội hay trò chơi có thể đang lấy mất thời gian học. Nhận ra điều đó, bạn có thể đặt lại giới hạn cho mình.",
+        "reversed": "Bạn đang dần lấy lại sự tập trung. Hãy duy trì những thói quen giúp bạn tránh xa xao nhãng. Mỗi buổi học trọn vẹn không bị gián đoạn là một thành công nhỏ đáng ghi nhận."
+      }
+    },
+    "advice": {
+      "upright": "Hãy gọi tên điều đang níu chân bạn. Sợi xích thường lỏng hơn bạn tưởng.",
+      "reversed": "Tiếp tục bước ra, từng chút một. Bạn xứng đáng với sự tự do."
+    },
+    "yesNo": "khong"
+  },
+  {
+    "id": "major-16",
+    "slug": "toa-thap",
+    "arcana": "major",
+    "suit": null,
+    "number": 16,
+    "nameVi": "Toà Tháp",
+    "nameEn": "The Tower",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "thay đổi đột ngột",
+        "thức tỉnh",
+        "dọn đường"
+      ],
+      "reversed": [
+        "né tránh biến động",
+        "thay đổi từ bên trong",
+        "dư chấn"
+      ]
+    },
+    "summary": {
+      "upright": "Một sự thay đổi bất ngờ có thể làm lung lay điều cũ, để bạn xây lại trên nền vững chắc hơn.",
+      "reversed": "Bạn có thể đang cố trì hoãn một thay đổi không thể tránh, hoặc đang chuyển mình từ bên trong."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về những thay đổi bất ngờ, đôi khi khiến bạn chao đảo. Nhưng thứ sụp đổ thường là thứ vốn không vững. Sau đó, bạn có cơ hội xây lại điều chân thật hơn.",
+        "reversed": "Bạn có thể đang cảm nhận được sự lung lay nhưng cố giữ mọi thứ như cũ. Hoặc bạn đang trải qua một sự thức tỉnh lặng lẽ bên trong. Hãy để điều cần thay đổi được thay đổi."
+      },
+      "tinh-yeu": {
+        "upright": "Một sự thật hay biến cố có thể làm thay đổi cách bạn nhìn mối quan hệ. Dù không dễ chịu, nó giúp hai người đối diện với điều thật sự quan trọng.",
+        "reversed": "Có thể có những vấn đề âm ỉ mà cả hai đang né tránh. Nói ra sớm sẽ nhẹ nhàng hơn là để chúng bùng lên."
+      },
+      "cong-viec": {
+        "upright": "Công việc có thể có biến động bất ngờ như thay đổi kế hoạch hay cơ cấu. Hãy giữ bình tĩnh, đây có thể là cơ hội để bạn tìm hướng đi phù hợp hơn.",
+        "reversed": "Bạn có thể đang cảm thấy điều gì đó sắp thay đổi nhưng chưa muốn đối mặt. Chuẩn bị tinh thần và kỹ năng từ bây giờ sẽ giúp bạn chủ động."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý chuẩn bị một khoản dự phòng cho những tình huống bất ngờ. Khi có kế hoạch, bạn có thể đứng vững dù có biến động.",
+        "reversed": "Bạn có thể đã tránh được một biến động lớn, hoặc đang dần ổn định lại. Hãy rút kinh nghiệm để xây nền tài chính vững hơn."
+      },
+      "suc-khoe": {
+        "upright": "Có thể có một sự kiện khiến bạn căng thẳng hoặc mệt mỏi. Hãy cho mình thời gian để hồi phục, và đừng ngại tìm sự hỗ trợ từ người thân hay bác sĩ.",
+        "reversed": "Cơ thể có thể đang gửi tín hiệu rằng bạn cần thay đổi nhịp sống. Lắng nghe sớm sẽ giúp bạn tránh bị quá tải."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể trải qua một thay đổi bất ngờ. Đây là lúc các thành viên cần đứng bên nhau, cùng xây lại sự gắn kết.",
+        "reversed": "Có thể có những căng thẳng âm ỉ trong nhà. Một cuộc trò chuyện thẳng thắn nhưng nhẹ nhàng có thể giúp tránh xung đột lớn hơn."
+      },
+      "hoc-tap": {
+        "upright": "Có thể có thay đổi bất ngờ như đổi lịch thi hay đổi môn học. Hãy linh hoạt, đây có thể là dịp để bạn nhận ra lỗ hổng kiến thức và bù đắp.",
+        "reversed": "Bạn có thể đang học trên nền kiến thức chưa vững. Quay lại củng cố phần cơ bản bây giờ sẽ giúp bạn đỡ vất vả về sau."
+      }
+    },
+    "advice": {
+      "upright": "Khi điều cũ đổ xuống, hãy hít thở và nhớ rằng bạn có thể xây lại, lần này vững hơn.",
+      "reversed": "Đừng cố chống đỡ điều đã nứt vỡ. Thay đổi chủ động sẽ nhẹ nhàng hơn."
+    },
+    "yesNo": "khong"
+  },
+  {
+    "id": "major-17",
+    "slug": "ngoi-sao",
+    "arcana": "major",
+    "suit": null,
+    "number": 17,
+    "nameVi": "Ngôi Sao",
+    "nameEn": "The Star",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "hy vọng",
+        "chữa lành",
+        "niềm tin"
+      ],
+      "reversed": [
+        "mất niềm tin",
+        "nản lòng",
+        "cần tiếp sức"
+      ]
+    },
+    "summary": {
+      "upright": "Sau giông bão, ánh sao hy vọng đang soi sáng và chữa lành cho bạn.",
+      "reversed": "Ngọn lửa hy vọng có thể đang yếu đi, và bạn cần được tiếp thêm sức."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang năng lượng của hy vọng và sự bình yên. Sau những ngày khó khăn, bạn có thể đang dần hồi phục và tìm lại niềm tin vào tương lai.",
+        "reversed": "Bạn có thể đang cảm thấy mệt mỏi, nghi ngờ rằng mọi thứ sẽ tốt lên. Hãy nhớ rằng ngôi sao vẫn ở đó, chỉ là đang bị mây che. Hãy tìm điều nhỏ bé khiến bạn mỉm cười."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm có thể mang lại cảm giác bình yên và chữa lành. Nếu đang độc thân, trái tim bạn đang dần sẵn sàng mở ra với tình yêu mới.",
+        "reversed": "Bạn có thể đang mất niềm tin vào tình yêu sau những tổn thương. Hãy cho trái tim thời gian, và bắt đầu bằng việc yêu thương chính mình."
+      },
+      "cong-viec": {
+        "upright": "Có thể có tín hiệu tích cực, một ý tưởng truyền cảm hứng hay sự công nhận. Hãy theo đuổi điều khiến bạn thấy có ý nghĩa.",
+        "reversed": "Bạn có thể đang mất động lực hoặc không thấy rõ mục đích công việc. Hãy nhớ lại lý do ban đầu, hoặc tìm một nguồn cảm hứng mới."
+      },
+      "tai-chinh": {
+        "upright": "Tình hình tài chính có thể đang dần ổn định. Giữ thái độ lạc quan đi kèm kế hoạch rõ ràng sẽ giúp bạn tiến từng bước.",
+        "reversed": "Bạn có thể đang lo lắng hoặc thiếu niềm tin vào khả năng cải thiện tài chính. Hãy bắt đầu từ những mục tiêu nhỏ, dễ đạt."
+      },
+      "suc-khoe": {
+        "upright": "Đây là năng lượng của sự hồi phục và tái tạo. Nghỉ ngơi, thư giãn và gần gũi thiên nhiên có thể giúp tinh thần bạn tươi sáng hơn.",
+        "reversed": "Bạn có thể đang kiệt sức về tinh thần. Hãy cho phép mình nghỉ ngơi, chia sẻ với người tin cậy, và đừng ngần ngại tìm sự giúp đỡ."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể đang bước qua giai đoạn khó khăn và tìm lại sự bình yên. Những lời động viên nhỏ có thể sưởi ấm cả nhà.",
+        "reversed": "Có thể có người thân đang cần được an ủi và tiếp sức. Một sự hỏi han chân thành của bạn có thể có ý nghĩa rất lớn."
+      },
+      "hoc-tap": {
+        "upright": "Bạn đang có cảm hứng học tập và niềm tin vào khả năng của mình. Đây là lúc tốt để đặt ra mục tiêu dài hạn.",
+        "reversed": "Bạn có thể đang nản vì kết quả chưa như ý. Hãy nhìn lại những gì đã làm được và tiếp tục từng chút một."
+      }
+    },
+    "advice": {
+      "upright": "Hãy giữ niềm hy vọng và tin rằng bạn đang trên đường hồi phục.",
+      "reversed": "Tìm một điều nhỏ để tin vào hôm nay. Ánh sáng vẫn còn đó."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-18",
+    "slug": "mat-trang",
+    "arcana": "major",
+    "suit": null,
+    "number": 18,
+    "nameVi": "Mặt Trăng",
+    "nameEn": "The Moon",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "mơ hồ",
+        "trực giác",
+        "nỗi sợ vô hình"
+      ],
+      "reversed": [
+        "sáng tỏ dần",
+        "vượt qua lo âu",
+        "sự thật lộ diện"
+      ]
+    },
+    "summary": {
+      "upright": "Mọi thứ chưa rõ ràng, hãy đi chậm và tin vào trực giác giữa màn đêm.",
+      "reversed": "Màn sương đang tan dần, những điều mơ hồ bắt đầu sáng tỏ."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy giai đoạn còn nhiều điều chưa rõ ràng. Những lo âu có thể khiến bạn thấy mọi thứ đáng sợ hơn thực tế. Hãy đi chậm và tin vào trực giác.",
+        "reversed": "Bạn có thể đang dần nhìn rõ những gì trước đây còn mơ hồ. Những nỗi lo cũ đang nhẹ đi, nhường chỗ cho sự sáng suốt."
+      },
+      "tinh-yeu": {
+        "upright": "Có thể có những cảm xúc chưa rõ ràng hoặc điều chưa được nói ra. Đừng vội kết luận, hãy quan sát và trò chuyện để hiểu nhau hơn.",
+        "reversed": "Những hiểu lầm có thể đang được làm sáng tỏ. Đây là lúc tốt để nói chuyện thật lòng và xây lại sự tin tưởng."
+      },
+      "cong-viec": {
+        "upright": "Có thể có thông tin chưa đầy đủ hoặc tình huống khó đoán. Hãy cẩn thận, kiểm tra kỹ trước khi quyết định và đừng để lo lắng dẫn dắt.",
+        "reversed": "Sự việc mơ hồ trong công việc có thể đang rõ ràng hơn. Bạn có thể nhìn ra hướng đi sau thời gian phân vân."
+      },
+      "tai-chinh": {
+        "upright": "Đây chưa phải lúc để quyết định tài chính quan trọng khi mọi thứ còn mơ hồ. Hãy tìm hiểu kỹ và cẩn trọng với những lời hứa hẹn.",
+        "reversed": "Những điều chưa rõ về tiền bạc có thể đang được làm sáng tỏ. Hãy nhân dịp này sắp xếp lại mọi thứ minh bạch hơn."
+      },
+      "suc-khoe": {
+        "upright": "Tinh thần bạn có thể dễ lo âu, giấc ngủ chập chờn. Hãy tạo thói quen thư giãn trước khi ngủ, và tìm người chia sẻ khi thấy nặng lòng.",
+        "reversed": "Những lo lắng có thể đang dịu bớt. Hãy tiếp tục chăm sóc giấc ngủ và giữ những thói quen giúp bạn bình tâm. Tinh thần nhẹ nhõm hơn cũng giúp cơ thể dễ hồi phục hơn."
+      },
+      "gia-dinh": {
+        "upright": "Có thể có những điều chưa nói rõ khiến các thành viên hiểu lầm nhau. Kiên nhẫn lắng nghe sẽ giúp màn sương tan dần.",
+        "reversed": "Một hiểu lầm trong gia đình có thể đang được hoá giải. Hãy trân trọng sự cởi mở này và giữ cho nó tiếp diễn."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có thể thấy kiến thức còn mơ hồ hoặc lo lắng trước kỳ thi. Hãy hỏi lại những phần chưa hiểu thay vì đoán mò.",
+        "reversed": "Những phần khó hiểu đang dần sáng tỏ. Đây là lúc tốt để ôn tập lại và củng cố kiến thức. Bạn có thể thấy tự tin hơn khi làm bài so với trước đây."
+      }
+    },
+    "advice": {
+      "upright": "Đi chậm trong bóng tối, tin vào trực giác nhưng kiểm tra lại bằng sự thật.",
+      "reversed": "Đón nhận sự sáng tỏ đang đến, và nhẹ nhàng buông những nỗi lo cũ."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "major-19",
+    "slug": "mat-troi",
+    "arcana": "major",
+    "suit": null,
+    "number": 19,
+    "nameVi": "Mặt Trời",
+    "nameEn": "The Sun",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "niềm vui",
+        "thành công",
+        "rạng rỡ"
+      ],
+      "reversed": [
+        "niềm vui bị che khuất",
+        "lạc quan quá mức",
+        "tạm chững"
+      ]
+    },
+    "summary": {
+      "upright": "Ánh nắng ấm áp đang chiếu rọi, mang đến niềm vui và sự tự tin.",
+      "reversed": "Niềm vui vẫn ở đó, chỉ là đang bị mây che tạm thời."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Đây là một trong những lá bài tươi sáng nhất. Niềm vui, sự rõ ràng và thành công có thể đang đến với bạn. Hãy tự tin toả sáng và chia sẻ niềm vui với mọi người.",
+        "reversed": "Bạn có thể chưa cảm nhận được hết niềm vui vì mệt mỏi hay lo lắng. Hoặc bạn đang kỳ vọng quá nhiều. Hãy tìm lại niềm vui trong những điều giản dị."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm ấm áp, vui vẻ và chân thành. Đây có thể là thời điểm hạnh phúc, khi hai người thoải mái là chính mình bên nhau.",
+        "reversed": "Có thể có chút mây mù như hiểu lầm nhỏ hay sự nhàm chán. Một hoạt động vui vẻ cùng nhau có thể mang ánh nắng trở lại."
+      },
+      "cong-viec": {
+        "upright": "Nỗ lực của bạn có thể được ghi nhận và toả sáng. Đây là lúc tốt để thể hiện bản thân, nhận dự án mới hoặc chia sẻ thành quả.",
+        "reversed": "Thành công có thể đến chậm hơn mong đợi. Hãy giữ tinh thần lạc quan nhưng vẫn thực tế trong kế hoạch. Mỗi việc nhỏ làm tốt hôm nay đều đang góp phần vào thành quả sau này."
+      },
+      "tai-chinh": {
+        "upright": "Tình hình tài chính có thể thuận lợi, mang lại cảm giác thoải mái. Hãy tận hưởng nhưng vẫn giữ thói quen chi tiêu hợp lý.",
+        "reversed": "Có thể bạn đang lạc quan quá mức về tiền bạc. Hãy kiểm tra lại kế hoạch để chắc rằng mọi thứ vẫn trong tầm tay."
+      },
+      "suc-khoe": {
+        "upright": "Năng lượng dồi dào, tinh thần phấn chấn. Ra ngoài đón nắng sớm, vận động nhẹ nhàng có thể giúp bạn duy trì trạng thái tốt này.",
+        "reversed": "Năng lượng có thể tạm thấp hơn thường lệ. Hãy nghỉ ngơi và dành thời gian cho những điều khiến bạn vui. Một chút nắng sớm, một cuộc trò chuyện vui có thể giúp bạn khởi sắc trở lại."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình tràn ngập tiếng cười và sự ấm áp. Đây có thể là dịp của những buổi sum họp, tin vui hay niềm tự hào chung.",
+        "reversed": "Không khí gia đình có thể hơi trầm. Một bữa ăn chung hay một chuyến đi chơi ngắn có thể mang niềm vui trở lại."
+      },
+      "hoc-tap": {
+        "upright": "Kết quả học tập có thể khả quan, bạn hiểu bài và tự tin. Đây là năng lượng tốt cho thi cử và thể hiện bản thân.",
+        "reversed": "Bạn có thể chủ quan hoặc chưa đạt kết quả như mong muốn. Hãy ôn tập thêm và giữ tinh thần tích cực. Đừng để một lần chưa như ý làm bạn mất đi niềm vui học hỏi."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cứ toả sáng và đón nhận niềm vui một cách trọn vẹn.",
+      "reversed": "Nắng vẫn ở sau mây. Tìm một niềm vui nhỏ để bắt đầu ngày mới."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-20",
+    "slug": "phan-xet",
+    "arcana": "major",
+    "suit": null,
+    "number": 20,
+    "nameVi": "Phán Xét",
+    "nameEn": "Judgement",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "thức tỉnh",
+        "tiếng gọi bên trong",
+        "làm mới"
+      ],
+      "reversed": [
+        "tự phán xét",
+        "nghi ngờ bản thân",
+        "bỏ lỡ tiếng gọi"
+      ]
+    },
+    "summary": {
+      "upright": "Một tiếng gọi bên trong đang mời bạn nhìn lại và bước sang chương mới.",
+      "reversed": "Bạn có thể đang quá khắt khe với bản thân hoặc ngại đáp lại tiếng gọi của mình."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về sự thức tỉnh và đánh giá lại. Bạn có thể đang nhìn rõ những bài học đã qua và sẵn sàng đón một khởi đầu mới với tâm thế trưởng thành hơn.",
+        "reversed": "Bạn có thể đang tự trách mình quá nhiều vì những gì đã qua. Hãy nhìn lại với sự bao dung, vì ai cũng cần được tha thứ, kể cả chính bạn."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ có thể đang bước sang giai đoạn mới sau khi cả hai nhìn lại. Đây cũng có thể là lúc hàn gắn hoặc đưa ra quyết định quan trọng.",
+        "reversed": "Bạn có thể đang mang những tổn thương cũ vào mối quan hệ hiện tại. Hãy cho mình cơ hội buông bỏ để yêu thương nhẹ nhàng hơn."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể đang cảm nhận được tiếng gọi về một hướng đi phù hợp hơn. Đây là lúc đánh giá lại sự nghiệp và mạnh dạn chọn điều có ý nghĩa với bạn.",
+        "reversed": "Bạn có thể đang ngập ngừng trước một cơ hội vì sợ không đủ giỏi. Hãy tin vào những gì bạn đã tích luỹ được."
+      },
+      "tai-chinh": {
+        "upright": "Đây là lúc tốt để nhìn lại cách bạn đã quản lý tiền và rút ra bài học. Những quyết định tỉnh táo có thể giúp bạn làm mới tình hình.",
+        "reversed": "Bạn có thể đang day dứt vì sai lầm tài chính cũ. Hãy học từ đó rồi tập trung vào những gì có thể làm từ hôm nay."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có thể đang nhận ra cơ thể cần được chăm sóc tốt hơn. Đây là thời điểm đẹp để làm mới lối sống với những thói quen lành mạnh.",
+        "reversed": "Bạn có thể đang tự trách vì chưa chăm sóc bản thân tốt. Hãy bắt đầu lại nhẹ nhàng, không cần hoàn hảo. Mỗi ngày là một cơ hội mới để bạn đối xử tốt hơn với cơ thể."
+      },
+      "gia-dinh": {
+        "upright": "Có thể có sự hàn gắn, đoàn tụ hoặc những cuộc trò chuyện giúp hoá giải chuyện cũ. Gia đình đang có cơ hội gắn kết trở lại.",
+        "reversed": "Những chuyện cũ có thể vẫn còn làm mọi người khó xử. Một lời xin lỗi hay một lời tha thứ có thể mở ra nhiều điều."
+      },
+      "hoc-tap": {
+        "upright": "Đây là năng lượng tốt cho thi cử, đánh giá và tổng kết. Bạn có thể nhìn thấy rõ thành quả của quá trình học tập.",
+        "reversed": "Bạn có thể đang lo lắng về kết quả hay so sánh mình với người khác. Hãy tập trung vào tiến bộ của chính mình."
+      }
+    },
+    "advice": {
+      "upright": "Hãy lắng nghe tiếng gọi bên trong và đáp lại nó với sự can đảm.",
+      "reversed": "Tha thứ cho chính mình là bước đầu để bước tiếp."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "major-21",
+    "slug": "the-gioi",
+    "arcana": "major",
+    "suit": null,
+    "number": 21,
+    "nameVi": "Thế Giới",
+    "nameEn": "The World",
+    "element": null,
+    "keywords": {
+      "upright": [
+        "hoàn thành",
+        "trọn vẹn",
+        "thành tựu"
+      ],
+      "reversed": [
+        "chưa khép lại",
+        "thiếu một bước",
+        "trì hoãn kết thúc"
+      ]
+    },
+    "summary": {
+      "upright": "Một chặng đường đang khép lại trọn vẹn, mang đến cảm giác viên mãn.",
+      "reversed": "Bạn đã đi gần hết chặng đường, chỉ còn một chút nữa để hoàn tất."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy sự hoàn thành và viên mãn. Bạn có thể đang gặt hái thành quả sau một hành trình dài. Hãy tự hào và ăn mừng trước khi bước sang chương mới.",
+        "reversed": "Bạn có thể cảm thấy còn điều gì đó dang dở. Đừng nản, đôi khi chỉ cần thêm một bước nhỏ để mọi thứ trọn vẹn."
+      },
+      "tinh-yeu": {
+        "upright": "Tình cảm có thể đạt đến sự gắn bó trọn vẹn, như một cột mốc quan trọng hay cảm giác thật sự thuộc về nhau.",
+        "reversed": "Có thể có điều chưa được giải quyết khiến mối quan hệ chưa tiến tới. Hãy cùng nhau khép lại những chuyện cũ để bước tiếp."
+      },
+      "cong-viec": {
+        "upright": "Một dự án hay mục tiêu lớn có thể đang hoàn thành tốt đẹp. Đây là lúc ghi nhận thành quả và chuẩn bị cho thử thách mới.",
+        "reversed": "Công việc có thể đang chậm ở những bước cuối. Hãy kiên nhẫn hoàn tất từng chi tiết trước khi chuyển sang việc khác. Một kết thúc gọn gàng sẽ giúp bạn bắt đầu việc mới nhẹ nhõm hơn."
+      },
+      "tai-chinh": {
+        "upright": "Bạn có thể đạt được một mục tiêu tài chính đã đặt ra. Hãy ghi nhận điều đó và lên kế hoạch cho chặng tiếp theo.",
+        "reversed": "Mục tiêu tài chính có thể chưa đạt như mong muốn. Hãy xem lại kế hoạch và kiên trì thêm một chút. Bạn đã đi gần đến đích, đừng vội bỏ cuộc lúc này."
+      },
+      "suc-khoe": {
+        "upright": "Thân và tâm đang có sự hài hoà. Những thói quen tốt bạn duy trì có thể đang mang lại cảm giác khoẻ khoắn, trọn vẹn.",
+        "reversed": "Bạn có thể đã bắt đầu thói quen tốt nhưng chưa duy trì đến cùng. Hãy tiếp tục, bạn đã đi được một chặng dài rồi."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể đang ở giai đoạn viên mãn, với những dịp đoàn tụ hay cột mốc đáng nhớ. Mọi người cảm nhận được sự gắn bó.",
+        "reversed": "Có thể có một chuyện cũ chưa được giải quyết xong trong gia đình. Hãy cùng nhau khép lại để mọi người được thanh thản."
+      },
+      "hoc-tap": {
+        "upright": "Đây là năng lượng của tốt nghiệp, hoàn thành khoá học hay đạt được mục tiêu học tập. Hãy tự hào về hành trình của bạn.",
+        "reversed": "Bạn có thể còn một phần chưa hoàn thành, như một bài tập hay một kỳ thi. Hãy dồn sức cho bước cuối cùng. Khi khép lại được phần này, bạn sẽ thấy hành trình của mình thật trọn vẹn."
+      }
+    },
+    "advice": {
+      "upright": "Hãy ăn mừng những gì bạn đã đạt được. Bạn xứng đáng với điều đó.",
+      "reversed": "Hoàn tất điều còn dang dở, rồi bạn sẽ thấy lòng nhẹ nhõm để bước tiếp."
+    },
+    "yesNo": "co"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "pentacles-01",
+    "slug": "at-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 1,
+    "nameVi": "Át Tiền",
+    "nameEn": "Ace of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["cơ hội mới", "nền móng vững", "khởi đầu thịnh vượng"], "reversed": ["cơ hội bị lỡ", "kế hoạch chưa chín", "thiếu chuẩn bị"] },
+    "summary": {
+      "upright": "Một hạt giống thực tế vừa được trao vào tay bạn, sẵn sàng để gieo và vun đắp.",
+      "reversed": "Cơ hội có thể vẫn ở đó, nhưng bạn cần chuẩn bị kỹ hơn trước khi nắm lấy."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài gợi ý một khởi đầu cụ thể, có thể chạm vào được: một công việc, một dự án hay một cơ hội vật chất. Đây là lúc gieo hạt trên mảnh đất màu mỡ. Điều bạn bắt đầu hôm nay có thể lớn lên bền bỉ theo thời gian.",
+        "reversed": "Một cơ hội có thể đang trôi qua vì bạn chần chừ hoặc chưa sẵn sàng. Năng lượng khởi đầu vẫn có, nhưng bị chặn bởi kế hoạch còn mơ hồ. Hãy dừng lại, xem nền móng đã đủ chắc chưa."
+      },
+      "tinh-yeu": {
+        "upright": "Trong tình cảm, lá bài cho thấy một mối quan hệ có tiềm năng lâu dài, đặt trên sự chân thành và ổn định. Nếu đang độc thân, bạn có thể gặp ai đó đáng tin cậy, thực tế. Tình yêu ở đây lớn dần từ những điều giản dị.",
+        "reversed": "Có thể bạn đang mong một mối quan hệ vững vàng nhưng chưa sẵn sàng đầu tư thời gian và công sức. Hoặc mối quan hệ đang thiếu cảm giác an toàn. Hãy hỏi lòng mình thật sự cần điều gì."
+      },
+      "cong-viec": {
+        "upright": "Một lời mời làm việc, một vị trí mới hoặc một dự án đầy hứa hẹn có thể đang mở ra. Đây là thời điểm tốt để đặt những viên gạch đầu tiên cho sự nghiệp. Hãy nắm bắt bằng sự chăm chỉ và kiên trì.",
+        "reversed": "Một cơ hội nghề nghiệp có thể bị trì hoãn hoặc chưa như kỳ vọng. Có lẽ bạn cần thêm kỹ năng hay sự chuẩn bị trước khi bước tiếp. Đừng nản, nền móng tốt cần thời gian."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý năng lượng tích cực quanh chuyện tiền bạc, như một khoản thu mới hay cơ hội tích luỹ. Đây là lúc tốt để lập kế hoạch tài chính rõ ràng. Những bước nhỏ, đều đặn có thể tạo nên sự ổn định lâu dài.",
+        "reversed": "Có thể bạn đang chi tiêu thiếu kế hoạch hoặc bỏ qua một cơ hội tiết kiệm. Lá bài nhắc bạn cân nhắc kỹ trước những quyết định liên quan đến tiền. Sự cẩn trọng lúc này là người bạn tốt."
+      },
+      "suc-khoe": {
+        "upright": "Đây là thời điểm thuận lợi để bắt đầu một thói quen lành mạnh, như ăn uống điều độ hay vận động nhẹ mỗi ngày. Cơ thể bạn đang sẵn sàng đón nhận sự chăm sóc. Hãy bắt đầu từ những điều nhỏ và giữ đều.",
+        "reversed": "Có thể bạn đang lơ là những nhu cầu cơ bản của cơ thể như giấc ngủ hay bữa ăn. Năng lượng dễ bị hao hụt khi nền tảng chưa vững. Hãy lắng nghe cơ thể và nghỉ ngơi đủ."
+      },
+      "gia-dinh": {
+        "upright": "Mái ấm có thể đón nhận một điều mới mẻ, như dọn về nhà mới hay một khởi đầu chung của cả nhà. Sự ổn định và gắn kết đang được vun đắp. Đây là lúc tốt để cùng nhau xây dựng điều gì đó bền lâu.",
+        "reversed": "Những dự định chung trong gia đình có thể đang bị chậm lại vì thiếu bàn bạc. Có lẽ mỗi người đang mong một điều khác nhau. Một cuộc trò chuyện thẳng thắn có thể giúp mọi thứ rõ ràng hơn."
+      },
+      "hoc-tap": {
+        "upright": "Một khoá học mới hoặc một kỹ năng thực tế có thể mang lại giá trị lâu dài cho bạn. Lá bài khuyến khích bạn bắt đầu học một cách nghiêm túc. Kiến thức vững hôm nay là nền tảng cho ngày mai.",
+        "reversed": "Có thể bạn đang muốn học nhiều thứ nhưng chưa biết bắt đầu từ đâu. Hoặc bạn bỏ dở vì thiếu kế hoạch. Hãy chọn một mục tiêu nhỏ, cụ thể và bám theo nó."
+      }
+    },
+    "advice": {
+      "upright": "Hãy gieo hạt hôm nay bằng một hành động cụ thể. Điều nhỏ bé được chăm chút đều đặn có thể lớn lên rất xa.",
+      "reversed": "Đừng vội vàng chộp lấy mọi thứ. Hãy chuẩn bị nền móng thật kỹ rồi hãy bước tiếp."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-02",
+    "slug": "hai-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 2,
+    "nameVi": "Hai Tiền",
+    "nameEn": "Two of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["cân bằng", "linh hoạt", "xoay xở"], "reversed": ["quá tải", "mất cân bằng", "rối ren"] },
+    "summary": {
+      "upright": "Bạn đang khéo léo giữ thăng bằng giữa nhiều việc cùng lúc.",
+      "reversed": "Có quá nhiều thứ trong tay, và bạn cần buông bớt để thở."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy bạn đang tung hứng nhiều trách nhiệm cùng lúc, và vẫn giữ được nhịp. Sự linh hoạt là sức mạnh của bạn lúc này. Cuộc sống có lên có xuống, nhưng bạn đang thích nghi tốt.",
+        "reversed": "Có thể bạn đang ôm quá nhiều việc và cảm thấy mọi thứ trượt khỏi tay. Đây là tín hiệu để sắp xếp lại ưu tiên. Không cần làm hết mọi thứ cùng một lúc."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn đang cố cân bằng giữa tình cảm và những bận rộn khác trong đời. Mối quan hệ có thể cần sự linh hoạt và thấu hiểu từ cả hai phía. Những khoảnh khắc nhỏ dành cho nhau vẫn rất đáng quý.",
+        "reversed": "Tình cảm có thể đang bị đẩy xuống hàng sau vì công việc hay lo toan. Người kia có thể cảm thấy bị lãng quên. Hãy dành ra một khoảng thời gian trọn vẹn cho nhau."
+      },
+      "cong-viec": {
+        "upright": "Bạn đang xử lý nhiều đầu việc và làm khá tốt. Lá bài gợi ý khả năng thích nghi với thay đổi là điểm mạnh của bạn. Hãy giữ lịch trình rõ ràng để duy trì nhịp này.",
+        "reversed": "Khối lượng công việc có thể đang vượt quá sức. Bạn dễ quên việc hoặc làm vội. Hãy thử nhờ hỗ trợ hoặc nói rõ giới hạn của mình."
+      },
+      "tai-chinh": {
+        "upright": "Bạn đang xoay xở giữa các khoản thu chi, có lúc dư có lúc thiếu. Lá bài gợi ý bạn đang quản lý khá khéo. Một bảng theo dõi đơn giản có thể giúp bạn thấy rõ dòng tiền hơn.",
+        "reversed": "Các khoản chi có thể đang chồng chéo, khó kiểm soát. Đây là lúc nên nhìn lại toàn bộ bức tranh tài chính. Cắt giảm những khoản không cần thiết có thể giúp bạn nhẹ nhõm hơn."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang cố gắng giữ cân bằng giữa làm việc và nghỉ ngơi. Lá bài khuyến khích một nhịp sống linh hoạt nhưng đều đặn. Đừng quên những quãng nghỉ ngắn giữa ngày bận rộn.",
+        "reversed": "Nhịp sống quá dồn dập có thể khiến bạn mệt mỏi, khó ngủ. Cơ thể đang nhắc bạn chậm lại. Hãy ưu tiên giấc ngủ và giảm bớt những việc không cấp thiết."
+      },
+      "gia-dinh": {
+        "upright": "Bạn đang cân bằng giữa trách nhiệm với gia đình và cuộc sống riêng. Mọi người trong nhà có thể đang học cách thích nghi với thay đổi. Sự mềm mỏng giúp không khí gia đình dễ chịu hơn.",
+        "reversed": "Có thể bạn đang bị kéo về nhiều phía, khó chiều lòng tất cả mọi người. Áp lực này dễ gây mệt mỏi. Hãy chia sẻ để cả nhà cùng gánh vác."
+      },
+      "hoc-tap": {
+        "upright": "Bạn đang học nhiều môn hoặc vừa học vừa làm, và vẫn giữ được nhịp. Lá bài gợi ý kỹ năng sắp xếp thời gian của bạn đang tiến bộ. Hãy duy trì thời gian biểu đều đặn.",
+        "reversed": "Quá nhiều bài vở cùng lúc có thể làm bạn mất tập trung. Có lẽ bạn đang nhảy qua nhảy lại giữa các việc. Hãy làm xong từng phần một trước khi chuyển sang phần khác."
+      }
+    },
+    "advice": {
+      "upright": "Hãy giữ sự linh hoạt và nhẹ nhàng với chính mình. Bạn đang làm tốt hơn bạn nghĩ.",
+      "reversed": "Hãy chọn ra điều quan trọng nhất và buông bớt phần còn lại. Bớt một việc là thêm một hơi thở."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "pentacles-03",
+    "slug": "ba-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 3,
+    "nameVi": "Ba Tiền",
+    "nameEn": "Three of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["hợp tác", "tay nghề", "được ghi nhận"], "reversed": ["thiếu phối hợp", "làm việc đơn độc", "chất lượng chưa tới"] },
+    "summary": {
+      "upright": "Sự hợp tác và tay nghề của bạn đang dần được nhìn thấy và ghi nhận.",
+      "reversed": "Nhóm đang lệch nhịp, và cần lắng nghe nhau nhiều hơn."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy sức mạnh của làm việc cùng nhau, khi mỗi người góp một phần tay nghề riêng. Nỗ lực của bạn đang được người khác ghi nhận. Đây là lúc xây dựng điều gì đó chất lượng và bền vững.",
+        "reversed": "Có thể đang có sự lệch nhịp giữa bạn và những người xung quanh. Mỗi người kéo một hướng khiến kết quả chưa như ý. Hãy quay lại mục tiêu chung và lắng nghe nhau."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ được vun đắp như một công trình chung, cả hai cùng góp sức. Lá bài gợi ý sự tôn trọng và thấu hiểu lẫn nhau. Những dự định chung có thể giúp hai bạn gắn kết hơn.",
+        "reversed": "Có thể một người đang gánh nhiều hơn, hoặc hai bạn chưa cùng nhìn về một hướng. Sự thiếu trao đổi dễ tạo khoảng cách. Hãy ngồi lại và chia sẻ mong muốn của mỗi người."
+      },
+      "cong-viec": {
+        "upright": "Đây là thời điểm tốt cho làm việc nhóm và những dự án cần nhiều kỹ năng kết hợp. Tay nghề của bạn có thể được cấp trên hoặc đồng nghiệp đánh giá cao. Hãy tự tin đóng góp ý kiến.",
+        "reversed": "Nhóm làm việc có thể đang thiếu phối hợp, dẫn đến chậm tiến độ. Hoặc bạn cảm thấy công sức của mình chưa được nhìn nhận. Một buổi trao đổi rõ ràng về vai trò có thể giúp ích."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý thu nhập có thể đến từ tay nghề và sự hợp tác. Lắng nghe lời khuyên từ người có kinh nghiệm có thể giúp bạn lập kế hoạch tốt hơn. Sự chỉn chu đang mang lại giá trị.",
+        "reversed": "Có thể có hiểu lầm trong những thoả thuận chung về tiền bạc. Hãy làm rõ mọi điều khoản trước khi bắt tay. Sự minh bạch giúp tránh phiền lòng về sau."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có thể được hưởng lợi khi chăm sóc bản thân cùng người khác, như tập luyện theo nhóm. Sự đồng hành giúp thói quen tốt dễ duy trì hơn. Đừng ngại tìm người hướng dẫn phù hợp.",
+        "reversed": "Có thể bạn đang cố tự xoay xở mọi thứ một mình và thấy kiệt sức. Lá bài nhắc rằng nhờ giúp đỡ không phải là yếu đuối. Hãy chia sẻ với người thân hoặc hỏi ý kiến chuyên gia khi cần."
+      },
+      "gia-dinh": {
+        "upright": "Cả nhà có thể cùng nhau làm một việc chung, như sửa sang nhà cửa hay lên kế hoạch dịp lễ. Mỗi người góp một tay khiến mái ấm thêm gắn bó. Sự công nhận lẫn nhau làm không khí ấm áp hơn.",
+        "reversed": "Việc nhà có thể đang bị dồn lên một vài người, gây mệt mỏi và khó chịu. Hãy phân chia lại cho công bằng. Một lời cảm ơn đúng lúc cũng có thể làm dịu nhiều điều."
+      },
+      "hoc-tap": {
+        "upright": "Học nhóm hoặc làm dự án chung có thể mang lại kết quả tốt. Lá bài gợi ý bạn đang tiến bộ rõ về kỹ năng thực hành. Thầy cô hoặc bạn bè có thể ghi nhận nỗ lực của bạn.",
+        "reversed": "Làm việc nhóm có thể đang gặp trục trặc vì mỗi người một ý. Hoặc bạn chưa đầu tư đủ vào phần thực hành. Hãy chủ động nhận phần việc rõ ràng và hoàn thành tốt."
+      }
+    },
+    "advice": {
+      "upright": "Hãy trân trọng tay nghề của mình và của người khác. Cùng nhau, mọi thứ có thể đi xa hơn.",
+      "reversed": "Hãy lắng nghe nhiều hơn và nói rõ điều bạn cần. Một nhóm hoà nhịp mạnh hơn nhiều cá nhân riêng lẻ."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-04",
+    "slug": "bon-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 4,
+    "nameVi": "Bốn Tiền",
+    "nameEn": "Four of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["giữ gìn", "an toàn", "kiểm soát"], "reversed": ["buông bớt", "cởi mở", "chi tiêu thiếu kiểm soát"] },
+    "summary": {
+      "upright": "Bạn đang giữ chặt những gì mình có để cảm thấy an toàn.",
+      "reversed": "Bạn đang học cách nới lỏng vòng tay, hoặc buông quá nhanh."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy mong muốn giữ gìn sự ổn định và những gì bạn đã gây dựng. Điều này giúp bạn an tâm, nhưng giữ quá chặt có thể khiến bạn khép lại với điều mới. Hãy tự hỏi mình đang bảo vệ hay đang níu giữ.",
+        "reversed": "Bạn có thể đang bắt đầu buông bớt sự kiểm soát và cởi mở hơn. Đó là bước tốt nếu được làm có cân nhắc. Tuy nhiên, hãy chú ý đừng chuyển từ giữ chặt sang buông tay quá mức."
+      },
+      "tinh-yeu": {
+        "upright": "Có thể bạn đang giữ khoảng cách để bảo vệ trái tim, hoặc muốn kiểm soát mối quan hệ. Sự an toàn là cần thiết, nhưng tình yêu cũng cần chỗ để thở. Hãy thử mở lòng thêm một chút.",
+        "reversed": "Bạn có thể đang học cách tin tưởng và bớt ghen tuông, chiếm hữu. Đây là dấu hiệu trưởng thành trong tình cảm. Hãy để mối quan hệ tự nhiên hơn."
+      },
+      "cong-viec": {
+        "upright": "Bạn đang muốn giữ vững vị trí hiện tại và tránh rủi ro. Điều này mang lại sự ổn định trong ngắn hạn. Nhưng hãy để ý xem sự an toàn có đang khiến bạn ngại phát triển không.",
+        "reversed": "Có thể bạn đang sẵn sàng thử điều mới, chia sẻ kiến thức hay giao bớt việc. Đây là cơ hội để học hỏi. Hãy cởi mở nhưng vẫn giữ những nguyên tắc quan trọng."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý bạn đang tiết kiệm cẩn thận và ưu tiên sự an toàn. Đây là thói quen tốt. Chỉ cần lưu ý để nỗi lo thiếu thốn không khiến bạn quá khắt khe với bản thân.",
+        "reversed": "Có thể bạn đang chi tiêu thoải mái hơn, hoặc rộng rãi với người khác. Rộng lượng là điều đẹp, nhưng hãy giữ một kế hoạch rõ ràng. Cân nhắc trước khi tiêu những khoản lớn."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có thể đang giữ căng thẳng trong người mà không nhận ra, như vai gáy cứng hay khó thả lỏng. Lá bài nhắc bạn cho phép mình nghỉ ngơi thật sự. Hít thở sâu là một khởi đầu đơn giản.",
+        "reversed": "Bạn đang dần buông bỏ những căng thẳng tích tụ lâu nay. Cảm giác nhẹ nhõm có thể đang quay lại. Hãy duy trì những thói quen giúp bạn thư giãn."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể đang cố bảo vệ gia đình hoặc giữ mọi thứ theo khuôn nếp quen thuộc. Sự che chở là tình thương, nhưng cũng cần để mỗi người có không gian riêng. Hãy lắng nghe trước khi quyết định thay người khác.",
+        "reversed": "Không khí gia đình có thể đang cởi mở hơn, mọi người dễ chia sẻ hơn. Bạn đang học cách tin tưởng người thân. Hãy tiếp tục nuôi dưỡng sự thoải mái này."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có thể đang bám chặt vào cách học cũ vì thấy an toàn. Điều đó giúp bạn ổn định, nhưng đôi khi cản trở tiến bộ. Hãy thử mở lòng với một phương pháp mới.",
+        "reversed": "Bạn đang sẵn sàng thay đổi cách học và tiếp nhận góc nhìn mới. Chia sẻ kiến thức với bạn bè cũng giúp bạn nhớ lâu hơn. Hãy giữ sự tò mò này."
+      }
+    },
+    "advice": {
+      "upright": "Giữ gìn là tốt, nhưng đừng để nỗi sợ mất mát khép cánh cửa trước những điều mới.",
+      "reversed": "Hãy buông bớt một cách có chủ đích. Rộng mở nhưng vẫn giữ được điểm tựa của mình."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "pentacles-05",
+    "slug": "nam-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 5,
+    "nameVi": "Năm Tiền",
+    "nameEn": "Five of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["khó khăn", "cảm giác bị bỏ rơi", "thiếu thốn"], "reversed": ["hồi phục", "tìm thấy sự giúp đỡ", "ánh sáng trở lại"] },
+    "summary": {
+      "upright": "Bạn có thể đang trải qua giai đoạn khó khăn, nhưng sự giúp đỡ thường ở gần hơn bạn nghĩ.",
+      "reversed": "Những ngày khó khăn đang dần qua, và bạn bắt đầu thấy lối ra."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy một giai đoạn bạn cảm thấy thiếu thốn hoặc lạc lõng. Đây là cảm giác có thật, và bạn không cần giấu nó. Hãy nhớ rằng sự hỗ trợ có thể đang ở ngay bên cạnh, chỉ cần bạn ngẩng lên nhìn.",
+        "reversed": "Bạn đang dần bước ra khỏi giai đoạn chật vật. Có thể bạn đã tìm thấy người đồng hành hoặc một hướng đi mới. Hãy đón nhận sự hồi phục từng chút một."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn có thể cảm thấy cô đơn ngay cả khi đang ở trong một mối quan hệ. Hoặc cả hai đang cùng đối mặt với khó khăn bên ngoài. Hãy chia sẻ cảm xúc thay vì tự chịu đựng một mình.",
+        "reversed": "Sau thời gian xa cách hay tổn thương, hai bạn có thể đang tìm lại nhau. Nếu độc thân, trái tim bạn đang dần lành lại. Hãy để lòng mình mở ra với sự ấm áp."
+      },
+      "cong-viec": {
+        "upright": "Công việc có thể đang gặp trở ngại hoặc bạn cảm thấy không được hỗ trợ. Đây là lúc nên tìm đến đồng nghiệp hay người cố vấn. Khó khăn này có thể là bài học giúp bạn vững vàng hơn.",
+        "reversed": "Tình hình công việc có thể đang dần cải thiện. Một cơ hội hoặc sự giúp đỡ có thể xuất hiện. Hãy tiếp tục kiên nhẫn và đón nhận những thay đổi tích cực."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý bạn có thể đang lo lắng về chuyện tiền bạc. Hãy bình tĩnh nhìn lại các khoản chi và ưu tiên điều cần thiết. Đừng ngại tìm lời khuyên từ người đáng tin cậy.",
+        "reversed": "Tình hình tài chính có thể đang dần ổn định trở lại. Những bài học từ giai đoạn khó khăn giúp bạn chi tiêu khôn ngoan hơn. Hãy tiếp tục giữ kế hoạch tiết kiệm."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có thể cảm thấy mệt mỏi, thiếu năng lượng hoặc tinh thần chùng xuống. Hãy đối xử dịu dàng với bản thân và nghỉ ngơi nhiều hơn. Nếu cảm giác kéo dài, hỏi ý kiến bác sĩ là một bước đáng làm.",
+        "reversed": "Năng lượng đang dần quay trở lại. Bạn có thể cảm thấy nhẹ nhõm và có thêm động lực chăm sóc bản thân. Hãy giữ nhịp phục hồi chậm mà chắc."
+      },
+      "gia-dinh": {
+        "upright": "Gia đình có thể đang trải qua thời điểm khó khăn chung. Đôi khi bạn cảm thấy mình đứng ngoài, chưa được thấu hiểu. Hãy chủ động kết nối, một lời hỏi han có thể mở ra nhiều điều.",
+        "reversed": "Không khí gia đình đang dần ấm áp trở lại sau thời gian căng thẳng. Mọi người có thể đang học cách nâng đỡ nhau. Hãy trân trọng những khoảnh khắc đoàn tụ."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có thể thấy mình tụt lại hoặc gặp khó với một môn học. Đừng tự trách, ai cũng có lúc như vậy. Hãy mạnh dạn hỏi thầy cô hoặc bạn bè, sự giúp đỡ có thể đến nhanh hơn bạn nghĩ.",
+        "reversed": "Bạn đang lấy lại nhịp học sau giai đoạn chững lại. Những phần khó dần trở nên dễ hiểu hơn. Hãy giữ tinh thần này và tiến từng bước."
+      }
+    },
+    "advice": {
+      "upright": "Bạn không cần một mình vượt qua mọi thứ. Hãy ngẩng lên, có thể cánh cửa ấm áp đang ở ngay bên cạnh.",
+      "reversed": "Hãy đón nhận sự hồi phục và cảm ơn chính mình vì đã kiên trì đến đây."
+    },
+    "yesNo": "khong"
+  },
+  {
+    "id": "pentacles-06",
+    "slug": "sau-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 6,
+    "nameVi": "Sáu Tiền",
+    "nameEn": "Six of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["cho và nhận", "hào phóng", "cân bằng"], "reversed": ["mất cân bằng", "ràng buộc", "cho đi quá mức"] },
+    "summary": {
+      "upright": "Dòng chảy cho và nhận đang lưu thông nhẹ nhàng, công bằng.",
+      "reversed": "Cán cân cho và nhận có thể đang lệch, cần được điều chỉnh."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về sự hào phóng và chia sẻ. Bạn có thể đang ở vị trí giúp đỡ người khác, hoặc nhận được sự hỗ trợ đúng lúc. Dòng chảy này tạo nên sự cân bằng và biết ơn.",
+        "reversed": "Có thể sự cho và nhận đang không công bằng, hoặc đi kèm những ràng buộc ngầm. Bạn có thể đang cho quá nhiều mà quên mình. Hãy nhìn lại xem mối quan hệ nào cần được cân bằng lại."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ được nuôi dưỡng bằng sự quan tâm hai chiều. Cả hai đều sẵn lòng cho đi và đón nhận. Những cử chỉ nhỏ ân cần có thể nói lên rất nhiều.",
+        "reversed": "Có thể một bên đang cho nhiều hơn và cảm thấy mệt mỏi. Hoặc sự quan tâm đi kèm mong đợi được đáp trả. Hãy nói thật lòng về cảm giác của mình."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể nhận được sự hỗ trợ từ cấp trên, hoặc là người hướng dẫn cho đồng nghiệp. Công sức có thể được đền đáp xứng đáng. Môi trường làm việc mang tinh thần tương trợ.",
+        "reversed": "Có thể bạn cảm thấy công sức chưa được ghi nhận đúng mức. Hoặc có sự chênh lệch về quyền lực khiến bạn không thoải mái. Hãy cân nhắc trao đổi rõ ràng về giá trị của mình."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý dòng tiền đang lưu thông khá ổn. Bạn có thể có khả năng giúp đỡ người khác, hoặc nhận được sự hỗ trợ khi cần. Hãy chi tiêu và chia sẻ trong phạm vi kế hoạch của mình.",
+        "reversed": "Hãy cẩn trọng với những khoản cho vay hoặc giúp đỡ vượt quá khả năng. Cũng nên để ý những khoản hỗ trợ đi kèm điều kiện. Rõ ràng ngay từ đầu giúp giữ gìn cả tiền bạc lẫn tình cảm."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang cân bằng giữa chăm sóc người khác và chăm sóc bản thân. Đón nhận sự giúp đỡ cũng là một cách tự thương mình. Hãy giữ nhịp nghỉ ngơi đều đặn.",
+        "reversed": "Có thể bạn đang dồn hết năng lượng cho người khác mà quên chính mình. Sự kiệt sức có thể đến từ việc cho đi quá nhiều. Hãy dành thời gian nạp lại năng lượng."
+      },
+      "gia-dinh": {
+        "upright": "Các thành viên trong gia đình đang biết nâng đỡ lẫn nhau. Bạn có thể là người chăm lo cho cha mẹ hoặc được người thân hỗ trợ. Sự sẻ chia khiến mái ấm thêm gắn kết.",
+        "reversed": "Có thể đang có sự chênh lệch trong việc ai lo cho ai, gây ra áp lực ngầm. Hãy trò chuyện để mọi người thấu hiểu nhau hơn. Sự công bằng giúp tình thân bền lâu."
+      },
+      "hoc-tap": {
+        "upright": "Đây là lúc tốt để học hỏi từ người đi trước, hoặc giúp đỡ bạn bè cùng tiến bộ. Chia sẻ kiến thức giúp bạn hiểu sâu hơn. Bạn có thể nhận được sự hỗ trợ đúng lúc.",
+        "reversed": "Có thể bạn đang dựa dẫm quá nhiều vào người khác, hoặc giúp bạn bè đến mức bỏ quên việc học của mình. Hãy cân bằng lại. Tự lực là nền tảng của sự tiến bộ."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cho đi bằng tấm lòng và đón nhận bằng sự biết ơn. Cả hai đều quý giá như nhau.",
+      "reversed": "Hãy để ý cán cân cho và nhận. Thương người khác, nhưng đừng quên thương chính mình."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-07",
+    "slug": "bay-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 7,
+    "nameVi": "Bảy Tiền",
+    "nameEn": "Seven of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["kiên nhẫn", "đánh giá", "đầu tư dài hạn"], "reversed": ["sốt ruột", "nỗ lực chưa đúng chỗ", "nghi ngờ"] },
+    "summary": {
+      "upright": "Hạt giống bạn gieo đang lớn dần, hãy kiên nhẫn và nhìn lại hành trình.",
+      "reversed": "Sự sốt ruột có thể khiến bạn nghi ngờ công sức của mình."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy bạn đã bỏ ra nhiều công sức và giờ là lúc dừng lại đánh giá. Thành quả đang lớn lên, dù chưa đến mùa thu hoạch. Hãy kiên nhẫn và cân nhắc bước tiếp theo.",
+        "reversed": "Có thể bạn đang sốt ruột vì kết quả chưa đến như mong đợi. Hoặc bạn đang dồn sức vào điều không còn phù hợp. Hãy nhìn lại xem nên kiên trì hay đổi hướng."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ đang được vun đắp dần dần, cần thêm thời gian để chín muồi. Đây là lúc nhìn lại hành trình hai bạn đã đi. Sự kiên nhẫn có thể mang lại điều tốt đẹp.",
+        "reversed": "Bạn có thể đang tự hỏi liệu công sức dành cho mối quan hệ có xứng đáng. Cảm giác này cần được lắng nghe, không nên gạt đi. Hãy trò chuyện thẳng thắn về mong đợi của cả hai."
+      },
+      "cong-viec": {
+        "upright": "Dự án hoặc sự nghiệp của bạn đang tiến triển, dù chậm. Đây là lúc tốt để đánh giá tiến độ và điều chỉnh chiến lược. Thành quả lâu dài cần thời gian.",
+        "reversed": "Có thể bạn thấy nản vì làm nhiều mà chưa thấy kết quả. Hãy xem lại cách làm, có lẽ cần thay đổi một vài điều. Đừng vội bỏ cuộc khi chưa nhìn rõ toàn cảnh."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý những kế hoạch tài chính dài hạn cần thêm thời gian để thấy rõ kết quả. Hãy kiên nhẫn và định kỳ nhìn lại. Sự đều đặn quan trọng hơn sự nhanh chóng.",
+        "reversed": "Sự sốt ruột có thể khiến bạn muốn thay đổi kế hoạch quá vội. Hãy bình tĩnh cân nhắc trước mọi quyết định. Đánh giá lại mục tiêu một cách tỉnh táo có thể giúp ích hơn."
+      },
+      "suc-khoe": {
+        "upright": "Những thói quen tốt bạn xây dựng đang dần có tác dụng, dù chưa rõ rệt. Hãy kiên trì và ghi nhận những thay đổi nhỏ. Cơ thể cần thời gian để thích nghi.",
+        "reversed": "Có thể bạn thấy nản vì chưa thấy tiến bộ. Hãy xem lại thói quen hiện tại có thật sự phù hợp với mình không. Lắng nghe cơ thể thay vì ép mình quá sức."
+      },
+      "gia-dinh": {
+        "upright": "Những gì bạn vun đắp cho gia đình đang dần đơm hoa. Đây là lúc nhìn lại và trân trọng hành trình cả nhà đã đi qua. Sự bền bỉ trong yêu thương có thể được đền đáp.",
+        "reversed": "Có thể bạn cảm thấy nỗ lực vì gia đình chưa được thấu hiểu. Hãy nói ra điều đó một cách nhẹ nhàng. Đôi khi người thân cần được nghe để nhận ra."
+      },
+      "hoc-tap": {
+        "upright": "Bạn đã học chăm chỉ và giờ là lúc ôn lại, đánh giá những gì mình đã nắm. Kết quả có thể đến từ từ nhưng vững vàng hơn. Hãy tiếp tục kiên trì.",
+        "reversed": "Bạn có thể thấy học mãi mà điểm chưa cải thiện. Có lẽ phương pháp học cần điều chỉnh. Hãy thử một cách mới thay vì chỉ học nhiều hơn."
+      }
+    },
+    "advice": {
+      "upright": "Hãy kiên nhẫn với mùa màng của mình. Dừng lại đánh giá cũng là một phần của việc vun trồng.",
+      "reversed": "Đừng để sự sốt ruột quyết định thay bạn. Hãy nhìn lại cách làm trước khi bỏ cuộc."
+    },
+    "yesNo": "co-the"
+  },
+  {
+    "id": "pentacles-08",
+    "slug": "tam-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 8,
+    "nameVi": "Tám Tiền",
+    "nameEn": "Eight of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["rèn luyện", "tỉ mỉ", "tận tâm"], "reversed": ["cầu toàn", "nhàm chán", "thiếu tập trung"] },
+    "summary": {
+      "upright": "Sự tận tâm và luyện tập đều đặn đang mài giũa tay nghề của bạn.",
+      "reversed": "Có thể bạn đang mệt vì lặp lại, hoặc quá khắt khe với từng chi tiết."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy giai đoạn rèn luyện chăm chỉ và tập trung vào chất lượng. Mỗi ngày bạn đang tiến bộ một chút. Sự tỉ mỉ hôm nay là nền tảng cho thành thạo ngày mai.",
+        "reversed": "Có thể bạn đang cảm thấy nhàm chán với sự lặp lại, hoặc quá cầu toàn đến mức kiệt sức. Năng lượng học hỏi đang bị chững lại. Hãy tìm lại lý do ban đầu khiến bạn bắt đầu."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn đang nỗ lực vun đắp mối quan hệ một cách chân thành, từng chút một. Tình yêu cũng cần sự chăm chút như một nghề thủ công. Những nỗ lực nhỏ mỗi ngày rất đáng giá.",
+        "reversed": "Có thể công việc đang chiếm hết thời gian dành cho tình cảm. Hoặc bạn đang quá cố gắng làm mọi thứ hoàn hảo. Hãy thả lỏng và tận hưởng sự hiện diện bên nhau."
+      },
+      "cong-viec": {
+        "upright": "Đây là thời điểm tuyệt vời để nâng cao chuyên môn và làm việc tập trung. Sự chăm chỉ của bạn có thể được nhìn nhận. Hãy chú trọng chất lượng hơn số lượng.",
+        "reversed": "Có thể bạn đang làm việc máy móc, thiếu hứng thú. Hoặc quá sa đà vào tiểu tiết mà lỡ bức tranh lớn. Hãy thử đổi cách làm hoặc đặt mục tiêu mới để thấy hào hứng trở lại."
+      },
+      "tai-chinh": {
+        "upright": "Thu nhập có thể tăng dần nhờ tay nghề và sự chăm chỉ. Lá bài khuyến khích bạn quản lý tiền bạc tỉ mỉ, ghi chép rõ ràng. Những khoản nhỏ góp lại sẽ thành nhiều.",
+        "reversed": "Có thể bạn đang làm nhiều nhưng chưa thấy tài chính cải thiện tương xứng. Hãy xem lại cách mình đang dùng thời gian và công sức. Làm việc thông minh cũng quan trọng như làm việc chăm."
+      },
+      "suc-khoe": {
+        "upright": "Những thói quen lành mạnh được duy trì đều đặn đang mang lại lợi ích. Hãy kiên trì với nhịp sinh hoạt tốt. Sự kỷ luật nhẹ nhàng giúp bạn khoẻ khoắn hơn.",
+        "reversed": "Làm việc quá chăm có thể khiến bạn ngồi lâu, ít vận động, dễ mỏi mệt. Hãy nhớ đứng dậy, vươn vai và nghỉ ngơi. Năng suất bền vững cần cơ thể được chăm sóc."
+      },
+      "gia-dinh": {
+        "upright": "Bạn đang dành công sức chăm chút cho mái ấm, từ việc nhỏ đến việc lớn. Sự tận tâm này giúp gia đình cảm thấy được quan tâm. Hãy rủ người thân cùng tham gia.",
+        "reversed": "Có thể bạn đang mải mê công việc mà ít dành thời gian cho gia đình. Người thân có thể đang nhớ bạn. Một bữa cơm chung có thể kéo mọi người lại gần nhau."
+      },
+      "hoc-tap": {
+        "upright": "Đây là thời điểm lý tưởng để luyện tập chăm chỉ và đào sâu kiến thức. Mỗi buổi học tập trung đều đáng giá. Kỹ năng của bạn đang được mài giũa rõ rệt.",
+        "reversed": "Có thể bạn thấy chán vì phải ôn đi ôn lại. Hoặc quá cầu toàn khiến bạn chậm tiến độ. Hãy chia nhỏ mục tiêu và tự thưởng cho mình sau mỗi phần hoàn thành."
+      }
+    },
+    "advice": {
+      "upright": "Hãy tiếp tục rèn luyện với sự tận tâm. Thành thạo đến từ những ngày lặng lẽ cố gắng.",
+      "reversed": "Hãy tìm lại niềm vui trong việc mình làm. Đủ tốt đôi khi đã là rất tốt."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-09",
+    "slug": "chin-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 9,
+    "nameVi": "Chín Tiền",
+    "nameEn": "Nine of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["tự chủ", "sung túc", "tận hưởng thành quả"], "reversed": ["phụ thuộc", "làm việc quá sức", "giá trị bản thân lung lay"] },
+    "summary": {
+      "upright": "Bạn đang tận hưởng sự tự chủ và thành quả từ chính nỗ lực của mình.",
+      "reversed": "Có thể bạn chưa cho phép mình tận hưởng, hoặc đang dựa dẫm quá nhiều."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài cho thấy sự sung túc và độc lập mà bạn tự tay gây dựng. Bạn có quyền tận hưởng những gì mình đã đạt được. Đây là lúc trân trọng bản thân và sống chậm lại.",
+        "reversed": "Có thể bạn đang làm việc không ngừng mà quên tận hưởng. Hoặc cảm giác tự chủ đang lung lay vì phụ thuộc vào người khác. Hãy nhìn lại giá trị của chính mình."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn đang cảm thấy đủ đầy với chính mình, và điều đó khiến bạn hấp dẫn hơn. Trong một mối quan hệ, cả hai có thể vừa gắn bó vừa giữ được sự độc lập. Tình yêu lúc này đến từ sự tự tin.",
+        "reversed": "Có thể bạn đang tìm kiếm sự đủ đầy ở người khác thay vì ở chính mình. Hoặc quá độc lập đến mức khó mở lòng. Hãy cân bằng giữa tự chủ và gần gũi."
+      },
+      "cong-viec": {
+        "upright": "Công việc có thể đang mang lại sự ổn định và tự do. Bạn có thể được trao quyền tự quyết nhiều hơn. Hãy ghi nhận những gì mình đã đạt được.",
+        "reversed": "Có thể bạn đang cảm thấy công việc chưa thực sự phản ánh năng lực. Hoặc bạn làm quá sức mà chưa thấy xứng đáng. Hãy cân nhắc điều gì khiến bạn thực sự hài lòng."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý tài chính của bạn đang khá vững vàng nhờ quản lý tốt. Bạn có thể cho phép mình tận hưởng một chút. Hãy tiếp tục giữ thói quen chi tiêu có kế hoạch.",
+        "reversed": "Có thể bạn đang chi tiêu để tìm cảm giác hài lòng, hoặc phụ thuộc tài chính vào người khác. Hãy xem lại mục tiêu tài chính của riêng mình. Sự tự chủ bắt đầu từ những kế hoạch nhỏ."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang có năng lượng tốt và biết cách chăm sóc bản thân. Hãy dành thời gian cho những điều khiến bạn thư thái, như đi dạo hay chăm cây. Sự an yên là một phần của sức khoẻ.",
+        "reversed": "Có thể bạn đang bỏ bê nghỉ ngơi vì quá bận rộn. Cơ thể cần được nuông chiều một chút. Hãy dành cho mình một ngày thật nhẹ nhàng."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể đang tạo dựng một tổ ấm đẹp và đủ đầy. Gia đình có thể tự hào về sự trưởng thành của bạn. Hãy mời người thân cùng tận hưởng thành quả.",
+        "reversed": "Có thể bạn đang giữ khoảng cách với gia đình vì muốn tự lập. Hoặc cảm thấy chưa được công nhận. Hãy chia sẻ để người thân hiểu hành trình của bạn."
+      },
+      "hoc-tap": {
+        "upright": "Bạn đang gặt hái kết quả từ quá trình học tập chăm chỉ. Khả năng tự học của bạn là một tài sản quý. Hãy tự thưởng cho mình vì đã cố gắng.",
+        "reversed": "Có thể bạn đang dựa vào người khác quá nhiều trong học tập. Hoặc học mãi mà không cho mình nghỉ. Hãy tìm lại nhịp độ tự chủ và lành mạnh."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cho phép mình tận hưởng những gì đã gây dựng. Bạn xứng đáng với điều đó.",
+      "reversed": "Hãy nhớ rằng giá trị của bạn không chỉ nằm ở những gì bạn làm ra. Hãy nghỉ ngơi và tự trân trọng."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-10",
+    "slug": "muoi-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 10,
+    "nameVi": "Mười Tiền",
+    "nameEn": "Ten of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["bền vững", "gia đình", "di sản"], "reversed": ["bất ổn", "mâu thuẫn tài sản", "áp lực truyền thống"] },
+    "summary": {
+      "upright": "Sự ổn định lâu dài và gắn kết gia đình đang được vun đắp vững vàng.",
+      "reversed": "Nền tảng chung có thể đang cần được củng cố và trò chuyện lại."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài nói về sự đủ đầy bền vững, không chỉ cho bạn mà cho cả những người thân yêu. Những gì bạn gây dựng có thể kéo dài qua nhiều thế hệ. Đây là năng lượng của mái nhà vững chãi.",
+        "reversed": "Có thể nền tảng ổn định đang bị lung lay, hoặc có bất đồng về những giá trị chung. Áp lực từ kỳ vọng truyền thống cũng có thể khiến bạn ngột ngạt. Hãy tìm điều thật sự quan trọng với mình."
+      },
+      "tinh-yeu": {
+        "upright": "Mối quan hệ có thể đang hướng tới sự gắn bó lâu dài, như về chung một nhà. Hai gia đình có thể ủng hộ và chào đón. Đây là tình yêu có nền móng vững chắc.",
+        "reversed": "Có thể có những áp lực từ gia đình hai bên hoặc bất đồng về tương lai chung. Hãy cùng nhau trò chuyện về điều cả hai mong muốn. Sự đồng lòng là gốc rễ của bền vững."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể đang ở một nơi làm việc ổn định với triển vọng lâu dài. Đây là lúc xây dựng sự nghiệp bền vững hơn là chạy theo cái lợi trước mắt. Công sức hôm nay có thể là di sản ngày mai.",
+        "reversed": "Có thể môi trường làm việc đang có những thay đổi gây bất an. Hoặc bạn cảm thấy bị ràng buộc bởi lối mòn cũ. Hãy cân nhắc điều gì thực sự giúp bạn phát triển."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý sự an toàn tài chính lâu dài và những kế hoạch cho tương lai. Đây là lúc tốt để nghĩ về tiết kiệm dài hạn cho gia đình. Sự ổn định đến từ tầm nhìn xa.",
+        "reversed": "Có thể có bất đồng trong gia đình về chuyện tiền bạc hoặc tài sản chung. Hãy trao đổi minh bạch và bình tĩnh. Giữ hoà khí quan trọng không kém giữ của cải."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang có nền tảng sức khoẻ ổn định nhờ những thói quen tốt lâu dài. Những nếp sinh hoạt lành mạnh từ gia đình có thể là điểm tựa. Hãy tiếp tục duy trì chúng.",
+        "reversed": "Áp lực từ trách nhiệm gia đình có thể khiến bạn căng thẳng, mệt mỏi. Hãy dành thời gian cho riêng mình. Chăm sóc bản thân cũng là chăm sóc cả nhà."
+      },
+      "gia-dinh": {
+        "upright": "Đây là lá bài đẹp nhất cho gia đình: sự sum vầy, gắn kết giữa các thế hệ. Ông bà, cha mẹ, con cháu có thể đang quây quần ấm áp. Hãy trân trọng những khoảnh khắc này.",
+        "reversed": "Có thể đang có khoảng cách giữa các thế hệ hoặc mâu thuẫn chưa được nói ra. Hãy kiên nhẫn lắng nghe góc nhìn của nhau. Hiểu nhau là bước đầu để hàn gắn."
+      },
+      "hoc-tap": {
+        "upright": "Những gì bạn học hôm nay có thể là nền tảng cho cả chặng đường dài. Bạn có thể nhận được sự ủng hộ từ gia đình. Hãy học với tầm nhìn xa.",
+        "reversed": "Có thể bạn đang chịu áp lực theo con đường gia đình mong muốn mà chưa chắc là của mình. Hãy dành thời gian tìm hiểu điều bạn thật sự yêu thích. Một cuộc trò chuyện chân thành với cha mẹ có thể giúp ích."
+      }
+    },
+    "advice": {
+      "upright": "Hãy nghĩ xa và xây dựng điều gì đó bền lâu, cho mình và cho những người bạn thương.",
+      "reversed": "Hãy giữ gìn hoà khí và lắng nghe nhau. Nền tảng thật sự là sự thấu hiểu, không chỉ là của cải."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-11",
+    "slug": "tieu-dong-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 11,
+    "nameVi": "Tiểu Đồng Tiền",
+    "nameEn": "Page of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["ham học", "mục tiêu mới", "chăm chỉ"], "reversed": ["trì hoãn", "thiếu tập trung", "mơ mà chưa làm"] },
+    "summary": {
+      "upright": "Một tinh thần ham học, chăm chỉ đang mở ra những mục tiêu thực tế.",
+      "reversed": "Ý tưởng có đó, nhưng hành động còn đang bị trì hoãn."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang năng lượng của người học trò chăm chỉ, tò mò và nghiêm túc. Bạn có thể đang bắt đầu một mục tiêu mới với nhiều hào hứng. Hãy lên kế hoạch cụ thể và bước từng bước.",
+        "reversed": "Có thể bạn có nhiều dự định nhưng chưa bắt tay vào làm. Sự trì hoãn hoặc mất tập trung đang chặn đường. Hãy chọn một việc nhỏ và bắt đầu ngay hôm nay."
+      },
+      "tinh-yeu": {
+        "upright": "Một mối quan hệ có thể bắt đầu chậm rãi, chân thành và nghiêm túc. Bạn hoặc người ấy đang muốn tìm hiểu nhau kỹ càng. Tình cảm lớn dần qua những việc làm cụ thể.",
+        "reversed": "Có thể bạn đang ngập ngừng, chưa dám thể hiện tình cảm. Hoặc mối quan hệ thiếu những hành động rõ ràng. Hãy để lời nói đi kèm việc làm."
+      },
+      "cong-viec": {
+        "upright": "Đây là lúc tốt để học một kỹ năng mới hoặc nhận một vai trò khởi đầu. Tinh thần cầu tiến của bạn có thể gây ấn tượng tốt. Một tin vui về cơ hội làm việc có thể đang đến.",
+        "reversed": "Có thể bạn đang thiếu động lực hoặc làm việc chưa đến nơi đến chốn. Hãy đặt mục tiêu ngắn hạn rõ ràng. Hoàn thành từng việc nhỏ giúp bạn lấy lại đà."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài khuyến khích bạn tìm hiểu cách quản lý tiền bạc một cách bài bản. Bắt đầu tiết kiệm từ khoản nhỏ là một bước tốt. Sự học hỏi hôm nay giúp bạn vững vàng sau này.",
+        "reversed": "Có thể bạn đang trì hoãn việc lập kế hoạch tài chính. Hoặc chi tiêu theo cảm hứng nhất thời. Hãy bắt đầu bằng việc ghi lại các khoản chi trong một tuần."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có thể đang hào hứng tìm hiểu về lối sống lành mạnh. Đây là lúc tốt để bắt đầu một thói quen mới và theo dõi tiến bộ. Hãy kiên nhẫn với chính mình.",
+        "reversed": "Có thể bạn biết mình cần thay đổi thói quen nhưng cứ hẹn lần sau. Hãy bắt đầu bằng một điều thật nhỏ, như ngủ sớm hơn mười lăm phút. Bước nhỏ vẫn là bước tiến."
+      },
+      "gia-dinh": {
+        "upright": "Một thành viên trẻ trong gia đình có thể mang lại niềm vui hoặc tin tốt. Bạn cũng có thể đang học hỏi nhiều từ cha mẹ, ông bà. Sự ham học hỏi khiến không khí gia đình thêm tươi mới.",
+        "reversed": "Có thể có người trong nhà đang thiếu định hướng hoặc cần thêm sự kèm cặp. Hãy kiên nhẫn đồng hành thay vì trách móc. Sự khích lệ đúng lúc rất có giá trị."
+      },
+      "hoc-tap": {
+        "upright": "Đây là lá bài rất tốt cho học tập: tập trung, chăm chỉ và ham hiểu biết. Bạn có thể nhận được tin vui về kết quả học hay một cơ hội học mới. Hãy duy trì sự nghiêm túc này.",
+        "reversed": "Có thể bạn đang mất tập trung, dễ bị xao nhãng bởi điện thoại hay mạng xã hội. Hãy tạo một góc học yên tĩnh. Học ít mà đều vẫn tốt hơn học dồn."
+      }
+    },
+    "advice": {
+      "upright": "Hãy giữ sự tò mò và chăm chỉ của người học trò. Mỗi bước nhỏ đều đưa bạn đến gần mục tiêu.",
+      "reversed": "Đừng đợi cảm hứng hoàn hảo. Hãy bắt đầu một việc nhỏ ngay bây giờ."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-12",
+    "slug": "ky-si-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 12,
+    "nameVi": "Kỵ Sĩ Tiền",
+    "nameEn": "Knight of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["bền bỉ", "đáng tin cậy", "đều đặn"], "reversed": ["trì trệ", "cứng nhắc", "nhàm chán"] },
+    "summary": {
+      "upright": "Chậm mà chắc, sự bền bỉ của bạn đang đưa bạn đi đúng hướng.",
+      "reversed": "Sự cẩn thận có thể đang biến thành trì trệ hoặc cứng nhắc."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang hình ảnh người kỵ sĩ đi chậm nhưng không bao giờ bỏ cuộc. Sự kiên định, đáng tin cậy là sức mạnh của bạn lúc này. Mọi việc có thể không nhanh, nhưng vững vàng.",
+        "reversed": "Có thể bạn đang mắc kẹt trong lối mòn, làm mãi một việc mà không tiến lên. Sự cẩn thận quá mức có thể khiến bạn bỏ lỡ cơ hội. Hãy thử thay đổi một chút để làm mới năng lượng."
+      },
+      "tinh-yeu": {
+        "upright": "Đây là tình yêu chung thuỷ, đáng tin và thể hiện qua hành động. Người ấy có thể không lãng mạn ồn ào nhưng luôn có mặt khi cần. Mối quan hệ tiến triển chậm mà chắc.",
+        "reversed": "Mối quan hệ có thể đang trở nên đơn điệu, thiếu bất ngờ. Hoặc một bên quá dè dặt, chậm thể hiện tình cảm. Một chút mới mẻ có thể thổi lại sức sống."
+      },
+      "cong-viec": {
+        "upright": "Bạn đang làm việc chăm chỉ, có trách nhiệm và được tin cậy. Đây là lúc hoàn thành từng nhiệm vụ một cách chu đáo. Sự bền bỉ của bạn có thể được đền đáp.",
+        "reversed": "Có thể bạn đang thấy công việc nhàm chán, lặp lại. Hoặc quá cứng nhắc theo quy trình mà ngại thay đổi. Hãy cởi mở với cách làm mới."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý cách quản lý tiền bạc cẩn trọng, đều đặn, theo kế hoạch rõ ràng. Đây là thái độ rất tốt cho sự ổn định lâu dài. Hãy tiếp tục kiên trì.",
+        "reversed": "Có thể bạn quá dè dặt đến mức bỏ lỡ cơ hội, hoặc ngược lại lơ là kế hoạch. Hãy xem lại mục tiêu tài chính đã còn phù hợp chưa. Linh hoạt một chút có thể giúp ích."
+      },
+      "suc-khoe": {
+        "upright": "Nhịp sinh hoạt đều đặn đang giúp bạn giữ sức khoẻ ổn định. Hãy duy trì thói quen tốt, dù tiến bộ chậm. Sự bền bỉ quan trọng hơn cường độ.",
+        "reversed": "Có thể bạn đang ít vận động hoặc rơi vào trạng thái uể oải. Hãy thử thêm một hoạt động mới để cơ thể hứng khởi hơn. Thay đổi nhỏ cũng tạo nên khác biệt."
+      },
+      "gia-dinh": {
+        "upright": "Bạn là chỗ dựa vững chắc, đáng tin cậy cho gia đình. Sự chu đáo của bạn giúp mọi người cảm thấy an tâm. Hãy tiếp tục là người giữ nếp nhà.",
+        "reversed": "Có thể nếp sinh hoạt gia đình đang quá cứng nhắc, khiến ai đó thấy gò bó. Hoặc bạn đang gánh trách nhiệm một mình mà không nói ra. Hãy mở lời chia sẻ."
+      },
+      "hoc-tap": {
+        "upright": "Học đều đặn mỗi ngày là chìa khoá của bạn lúc này. Bạn có thể không phải người nhanh nhất, nhưng là người chắc nhất. Sự bền bỉ có thể mang lại kết quả tốt.",
+        "reversed": "Có thể bạn đang học theo thói quen mà thiếu hứng thú. Hoặc quá chậm so với kế hoạch đề ra. Hãy thử phương pháp mới để làm mới động lực."
+      }
+    },
+    "advice": {
+      "upright": "Hãy cứ đi đều bước. Chậm mà chắc vẫn là một cách về đích rất đẹp.",
+      "reversed": "Cẩn thận là tốt, nhưng đừng để nó thành lối mòn. Hãy cho phép mình thử điều mới."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-13",
+    "slug": "hoang-hau-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 13,
+    "nameVi": "Hoàng Hậu Tiền",
+    "nameEn": "Queen of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["chăm sóc", "thực tế", "ấm áp"], "reversed": ["quên chăm sóc bản thân", "lo toan quá mức", "mất cân bằng"] },
+    "summary": {
+      "upright": "Bạn đang nuôi dưỡng mọi thứ xung quanh bằng sự ấm áp và thực tế.",
+      "reversed": "Bạn lo cho mọi người nhiều đến mức quên lo cho chính mình."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang năng lượng của người biết chăm lo, vừa ấm áp vừa thực tế. Bạn có khả năng tạo ra không gian an toàn và đủ đầy cho người khác. Đây là lúc nuôi dưỡng mái ấm và chính mình.",
+        "reversed": "Có thể bạn đang dồn hết sức cho người khác mà bỏ quên nhu cầu của mình. Hoặc lo toan quá nhiều khiến bạn mệt mỏi. Hãy nhớ rằng bạn cũng cần được chăm sóc."
+      },
+      "tinh-yeu": {
+        "upright": "Tình yêu được thể hiện qua sự quan tâm thiết thực, như bữa cơm ngon hay lời hỏi han. Bạn hoặc người ấy là chỗ dựa ấm áp. Mối quan hệ mang cảm giác an toàn, bình yên.",
+        "reversed": "Có thể bạn đang chăm sóc người ấy nhiều đến mức thành bao bọc. Hoặc cảm thấy mình cho đi mà chưa được đáp lại. Hãy để cả hai cùng chăm sóc nhau."
+      },
+      "cong-viec": {
+        "upright": "Bạn làm việc hiệu quả, chu đáo và được mọi người tin tưởng. Khả năng cân bằng giữa công việc và cuộc sống của bạn là điểm mạnh. Đồng nghiệp có thể tìm đến bạn để xin lời khuyên.",
+        "reversed": "Có thể bạn đang ôm việc của người khác và cảm thấy quá tải. Hoặc công việc đang lấn át đời sống riêng. Hãy học cách từ chối nhẹ nhàng."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý bạn quản lý tiền bạc khéo léo, biết chi tiêu hợp lý cho gia đình. Sự thực tế giúp bạn tạo ra cuộc sống đủ đầy. Hãy tiếp tục giữ cân bằng giữa tiết kiệm và tận hưởng.",
+        "reversed": "Có thể bạn đang chi tiêu quá nhiều cho người khác hoặc lo lắng thái quá về tiền. Hãy nhìn lại kế hoạch một cách bình tĩnh. Dành một phần cho chính mình cũng là điều nên làm."
+      },
+      "suc-khoe": {
+        "upright": "Bạn đang chăm sóc cơ thể tốt bằng bữa ăn lành mạnh và nếp sống điều độ. Gần gũi thiên nhiên có thể giúp bạn thêm năng lượng. Hãy tiếp tục yêu thương cơ thể mình.",
+        "reversed": "Có thể bạn đang chăm lo cho cả nhà mà bỏ bữa, thiếu ngủ. Hãy dành thời gian nghỉ ngơi thật sự. Lắng nghe cơ thể khi nó cần được chăm sóc."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể là trái tim của gia đình, người giữ lửa ấm cho mái nhà. Sự chăm lo của bạn khiến mọi người cảm thấy được yêu thương. Đây là thời điểm gia đình hoà thuận, đủ đầy.",
+        "reversed": "Có thể bạn đang gánh hết việc nhà và cảm thấy kiệt sức. Hoặc quá lo lắng cho người thân đến mức thành kiểm soát. Hãy tin tưởng và để mọi người cùng chia sẻ."
+      },
+      "hoc-tap": {
+        "upright": "Bạn học tốt nhất khi được học trong không gian thoải mái và có ứng dụng thực tế. Bạn cũng có thể là người hỗ trợ bạn bè rất tận tình. Hãy giữ sự cân bằng giữa học và nghỉ.",
+        "reversed": "Có thể bạn đang lo việc của người khác mà quên việc học của mình. Hoặc áp lực trách nhiệm khiến bạn khó tập trung. Hãy dành thời gian riêng cho mục tiêu của bạn."
+      }
+    },
+    "advice": {
+      "upright": "Hãy tiếp tục lan toả sự ấm áp, và nhớ dành một phần yêu thương ấy cho chính mình.",
+      "reversed": "Bạn không thể rót từ một chiếc bình rỗng. Hãy chăm sóc bản thân trước đã."
+    },
+    "yesNo": "co"
+  },
+  {
+    "id": "pentacles-14",
+    "slug": "vua-tien",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 14,
+    "nameVi": "Vua Tiền",
+    "nameEn": "King of Pentacles",
+    "element": "dat",
+    "keywords": { "upright": ["vững vàng", "thành đạt", "trách nhiệm"], "reversed": ["cứng nhắc", "coi trọng vật chất quá mức", "kiểm soát"] },
+    "summary": {
+      "upright": "Sự vững vàng và trách nhiệm của bạn đang tạo nên thành quả bền lâu.",
+      "reversed": "Có thể bạn đang quá chú trọng thành công vật chất mà quên điều khác."
+    },
+    "meaning": {
+      "tong-quat": {
+        "upright": "Lá bài mang hình ảnh người đã gặt hái thành công nhờ sự chăm chỉ và tầm nhìn. Bạn đang ở vị trí vững vàng, có thể làm chỗ dựa cho người khác. Đây là năng lượng của sự trưởng thành và ổn định.",
+        "reversed": "Có thể bạn đang quá tập trung vào thành tích hoặc tiền bạc mà quên đi những giá trị khác. Hoặc sự cứng nhắc khiến bạn khó thích nghi. Hãy nhìn lại điều gì thật sự làm bạn hạnh phúc."
+      },
+      "tinh-yeu": {
+        "upright": "Bạn hoặc người ấy là người đáng tin cậy, chu đáo và có trách nhiệm. Mối quan hệ mang lại cảm giác an toàn, vững chãi. Tình yêu được thể hiện qua sự lo lắng thiết thực cho tương lai chung.",
+        "reversed": "Có thể công việc đang chiếm hết thời gian dành cho nhau. Hoặc một bên đang thể hiện tình cảm chủ yếu qua vật chất. Hãy dành thêm sự hiện diện và lắng nghe."
+      },
+      "cong-viec": {
+        "upright": "Bạn có thể đang ở vị trí lãnh đạo hoặc được giao trọng trách. Kinh nghiệm và sự điềm tĩnh giúp bạn đưa ra quyết định đúng đắn. Đây là thời điểm gặt hái thành quả từ công sức nhiều năm.",
+        "reversed": "Có thể bạn đang quá ôm đồm hoặc kiểm soát mọi thứ. Áp lực thành công khiến bạn căng thẳng. Hãy tin tưởng giao việc và lắng nghe ý kiến của người khác."
+      },
+      "tai-chinh": {
+        "upright": "Lá bài gợi ý sự ổn định tài chính nhờ quản lý khôn ngoan và tầm nhìn dài hạn. Bạn có thể là người được hỏi ý kiến về chuyện tiền bạc. Hãy tiếp tục cân nhắc kỹ trước mọi quyết định lớn.",
+        "reversed": "Có thể bạn đang quá lo giữ của hoặc quá chạy theo tiền bạc. Hãy nhớ rằng tiền là công cụ, không phải mục đích. Một kế hoạch cân bằng giúp bạn an tâm hơn."
+      },
+      "suc-khoe": {
+        "upright": "Bạn có nền tảng sức khoẻ tốt nhờ lối sống điều độ, có kỷ luật. Hãy tiếp tục duy trì nhịp sống ổn định. Thỉnh thoảng cho mình những khoảng thư giãn trọn vẹn.",
+        "reversed": "Làm việc quá sức và căng thẳng kéo dài có thể khiến bạn mệt mỏi. Hãy giảm bớt nhịp độ và ưu tiên nghỉ ngơi. Thành công sẽ ý nghĩa hơn khi bạn khoẻ để tận hưởng."
+      },
+      "gia-dinh": {
+        "upright": "Bạn có thể là trụ cột vững chắc của gia đình, mang lại sự an tâm cho mọi người. Cha mẹ hay người thân có thể tự hào về bạn. Mái ấm đang được che chở bởi sự trách nhiệm của bạn.",
+        "reversed": "Có thể bạn đang lo cho gia đình bằng vật chất mà ít dành thời gian ở bên. Hoặc quá nghiêm khắc khiến người thân ngại chia sẻ. Hãy mềm mỏng và gần gũi hơn."
+      },
+      "hoc-tap": {
+        "upright": "Bạn có phương pháp học bài bản, kỷ luật và hướng tới mục tiêu rõ ràng. Kiến thức bạn tích luỹ có giá trị thực tế cao. Bạn cũng có thể hướng dẫn người khác rất tốt.",
+        "reversed": "Có thể bạn đang học chỉ vì điểm số hay thành tích mà quên niềm vui hiểu biết. Hoặc quá cứng nhắc với một cách học. Hãy cởi mở và tìm lại hứng thú ban đầu."
+      }
+    },
+    "advice": {
+      "upright": "Hãy dùng sự vững vàng của mình để nâng đỡ người khác. Thành công thật sự là khi nó mang lại bình an.",
+      "reversed": "Hãy nhớ rằng giá trị của đời sống không chỉ đo bằng của cải. Hãy dành thời gian cho những người bạn thương."
+    },
+    "yesNo": "co"
+  }
+]

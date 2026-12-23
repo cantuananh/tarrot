@@ -174,7 +174,7 @@
   <!-- Bước: chọn lá -->
   <section class="panel compact" id="stepPick" hidden aria-labelledby="pickTitle">
     <h2 class="h3" id="pickTitle">Hít thở chậm. Chọn thêm 3 lá</h2>
-    <p class="small muted" id="pickHint">Đặt ngón tay lên vòng bài và rê nhẹ, lá dưới tay sẽ nhô lên. Thả tay để rút lá đó.</p>
+    <p class="small muted" id="pickHint">Kéo hoặc vuốt để xoay quả cầu bài quanh bạn. Chạm vào lá nào thì rút lá đó.</p>
     <div class="positions" id="pickPositions"><span>Quá khứ</span><span>Hiện tại</span><span>Tương lai</span></div>
     <div class="actions"><button class="btn btn-ghost btn-block" id="intuitionBtn" type="button">Để trực giác chọn</button></div>
   </section>
@@ -864,7 +864,7 @@ function spreadView(reading = false) {
   const sidePanel = reading && innerWidth >= 1024; // màn hình rộng: bảng lời giải nằm bên phải
   const target = new THREE.Vector3(0, 0, SLOT_Z + (reading && !sidePanel ? (camera.aspect < 1 ? 1.7 : 0.9) : 0.25));
   const needW = sidePanel ? 2.6 / (1 - 480 / innerWidth) : 2.6, needH = sidePanel ? 2.4 : 1.9;
-  const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const half = Math.tan(THREE.MathUtils.degToRad(fovFor() / 2)); // dùng góc nhìn đích (đang thu hẹp lại sau quả cầu)
   let dist = Math.max(needH, needW / camera.aspect) / 2 / half * 1.05;
   if (reading && camera.aspect < 1) dist *= 1.15;
   if (sidePanel) target.x += (needW * 480 / innerWidth) / 2; // dời 3 lá sang trái, chừa chỗ cho bảng
@@ -941,8 +941,8 @@ const vibrate = (ms) => { if (navigator.vibrate && !reducedMotion) try { navigat
    7. TRẠNG THÁI LUỒNG BÓI (DESIGN.md mục 5)
    ===================================================================== */
 const state = {
-  stage: 'intro', topic: 'tong-quat', question: '', picked: [], fanRot: 0, fanRotTarget: 0,
-  highlighted: null, hovered: null, intuition: null, kbIndex: 39, lastPointer: 'touch',
+  stage: 'intro', topic: 'tong-quat', question: '', picked: [], spinning: false,
+  highlighted: null, hovered: null, intuition: null, lastPointer: 'touch',
   hold: null, lanternBoost: 0, moment: null, constellation: null, revealDone: false,
 };
 const panels = { ask: $('stepAsk'), shuffle: $('stepShuffle'), pick: $('stepPick'), reveal: $('stepReveal'), reading: $('stepReading') };
@@ -1052,49 +1052,69 @@ function updateShuffle(now) {
 }
 
 /* ---------- Bước chọn lá ---------- */
-const FAN_A = THREE.MathUtils.degToRad(150);
-let FAN_R = 3.2, FAN_Z = -1.2; // bán kính & vị trí đỉnh vòng cung — tính lại theo màn hình
-/* Co vòng bài cho hai đầu nằm gọn trong màn hình (không tràn viền) */
-function fitFan() {
-  const v = presetVectors('fan');
-  const cam = new THREE.PerspectiveCamera(camera.fov, camera.aspect, 0.05, 300);
-  cam.position.copy(v.pos); cam.lookAt(v.target); cam.updateMatrixWorld();
-  // Mép trên của bảng hướng dẫn (toạ độ màn hình -1..1): vòng bài phải nằm phía trên nó
-  const panelTop = panels.pick.hidden ? canvas.clientHeight : panels.pick.getBoundingClientRect().top;
-  const minY = 1 - (2 * (panelTop - 12)) / canvas.clientHeight;
-  const th = FAN_A / 2, halfL = CARD_H / 2 + 0.06, halfW = CARD_W / 2;
-  const tmp = new THREE.Vector3();
-  const fits = (R, Z) => [[R + halfL, halfW], [R - halfL, halfW], [R + halfL, -halfW], [R - halfL, -halfW]].every(([r, t]) => {
-    // các góc của lá ở đầu vòng cung — chỗ dễ tràn mép và dễ bị bảng che nhất
-    tmp.set(r * Math.sin(th) + t * Math.cos(th), 0.05, -r * Math.cos(th) + t * Math.sin(th) + R + Z).project(cam);
-    return Math.abs(tmp.x) <= 0.94 && tmp.y >= minY;
-  });
-  const zs = camera.aspect < 1 ? [-0.5, -0.75, -1.0, -1.25] : [-1.2]; // màn hình dọc: ưu tiên kéo vòng bài lại gần cho to
-  for (let R = 3.2; R >= 0.8; R -= 0.05) for (const Z of zs) if (fits(R, Z)) { FAN_R = R; FAN_Z = Z; return; }
-  FAN_R = 0.8; FAN_Z = zs[zs.length - 1];
+/* ---------- Quả cầu bài: 78 lá bay quanh người xem, kéo để xoay, chạm để rút ---------- */
+const TAU = Math.PI * 2;
+const SPHERE_C = new THREE.Vector3(0, 6.2, 0.6);                    // tâm quả cầu = chỗ người xem đứng
+const SPHERE_LOOK = new THREE.Vector3(-0.12, 0.18, -1).normalize(); // nhìn về phía trăng
+const SPHERE_R = 4.6;
+PRESETS.sphere = { pos: SPHERE_C.toArray(), target: SPHERE_C.clone().add(SPHERE_LOOK).toArray() };
+/* Hướng nhà của từng lá: rải đều kiểu hoa hướng dương trong dải vĩ độ ±62° (tránh hai cực) */
+const SPH_HOME = [], SPH_ROLL = [];
+{
+  const n = 78, maxLat = THREE.MathUtils.degToRad(62), golden = Math.PI * (3 - Math.sqrt(5)), r = seeded(78);
+  for (let i = 0; i < n; i++) {
+    const y = Math.sin(maxLat) * (1 - (2 * (i + 0.5)) / n), rad = Math.sqrt(1 - y * y), a = i * golden;
+    SPH_HOME.push(new THREE.Vector3(Math.cos(a) * rad, y, Math.sin(a) * rad));
+    SPH_ROLL.push((r() - 0.5) * 0.5); // mỗi lá nghiêng nhẹ một chút cho tự nhiên
+  }
 }
-/* Tìm lá dưới ngón tay theo góc trên vòng cung (ổn định hơn dò từng lá) */
-const tablePlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05), planeHit = new THREE.Vector3();
-function fanCardAt(ev) {
-  const r = canvas.getBoundingClientRect();
-  ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
-  raycaster.setFromCamera(ndc, camera);
-  if (!raycaster.ray.intersectPlane(tablePlane, planeHit)) return null;
-  const dx = planeHit.x, dz = planeHit.z - (FAN_R + FAN_Z);
-  const rad = Math.hypot(dx, dz), th = Math.atan2(dx, -dz);
-  if (rad < FAN_R - CARD_H * 0.6 || rad > FAN_R + CARD_H * 0.75 || Math.abs(th) > FAN_A / 2 + 0.08) return null;
-  const n = deckOrder.length, i0 = clamp(Math.round(((th + FAN_A / 2) / FAN_A) * (n - 1)), 0, n - 1);
-  for (let d = 0; d <= 4; d++) for (const i of [i0 - d, i0 + d]) if (deckOrder[i]?.state === 'fan') return deckOrder[i];
-  return null;
+const _e2 = new THREE.Euler(0, 0, 0, 'XYZ');
+const sph = { yaw: 0, pitch: 0, vYaw: 0, vPitch: 0, auto: 0.09 }; // góc quay quả cầu + vận tốc
+const sphQ = new THREE.Quaternion(), _e = new THREE.Euler(0, 0, 0, 'XYZ'), _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _up = new THREE.Vector3(), _z = new THREE.Vector3(0, 0, 1);
+const breathe = (i, t) => 1 + 0.025 * Math.sin(t * 0.9 + i * 1.7); // quả cầu "thở" nhẹ
+function sphereSlot(i, t, out = {}) {
+  sphQ.setFromEuler(_e.set(sph.pitch, sph.yaw, 0));
+  const dir = _v.copy(SPH_HOME[i % SPH_HOME.length]).applyQuaternion(sphQ);
+  const pos = (out.pos || (out.pos = new THREE.Vector3())).copy(SPHERE_C).addScaledVector(dir, SPHERE_R * breathe(i, t));
+  _up.set(0, 1, 0).applyQuaternion(sphQ);
+  _m.lookAt(SPHERE_C, pos, _up); // trục +z của lá hướng vào tâm → mặt sau nhìn về người xem
+  const q = (out.q || (out.q = new THREE.Quaternion())).setFromRotationMatrix(_m);
+  q.multiply(_q.setFromAxisAngle(_z, SPH_ROLL[i % SPH_ROLL.length]));
+  return out;
 }
-const fanAngle = (i) => -FAN_A / 2 + (i * FAN_A) / (deckOrder.length - 1);
+function fitFan() {} // quả cầu không cần co theo màn hình; chỉ đổi góc nhìn (xem fovFor)
+const fovFor = () => (state.stage === 'pick' ? (camera.aspect < 1 ? 74 : 58) : 45);
+
+/* Lá dưới ngón tay */
+function sphereCardAt(ev) { return hitCard(ev, (c) => c.state === 'sphere'); }
+/* Lá gần giữa tầm nhìn nhất */
+const _fw = new THREE.Vector3();
+function centerCard() {
+  camera.getWorldDirection(_fw);
+  let best = null, bd = -1;
+  for (const c of cards) {
+    if (c.state !== 'sphere') continue;
+    const d = _v.copy(c.holder.position).sub(camera.position).normalize().dot(_fw);
+    if (d > bd) { bd = d; best = c; }
+  }
+  return best;
+}
+/* Góc xoay để đưa lá i ra giữa tầm nhìn */
+function anglesToFace(i) {
+  const h = SPH_HOME[i % SPH_HOME.length];
+  const L = SPHERE_LOOK;
+  const yaw = Math.atan2(L.x, L.z) - Math.atan2(h.x, h.z);
+  const pitch = clamp(Math.asin(h.y) - Math.asin(L.y), -0.6, 0.6);
+  return { yaw, pitch: -pitch };
+}
+
 function goPick() {
-  state.stage = 'pick'; state.picked = []; state.fanRot = state.fanRotTarget = 0; state.intuition = null; state.kbIndex = Math.floor(deckOrder.length / 2);
-  state.hovered = null;
+  state.stage = 'pick'; state.picked = []; state.intuition = null; state.hovered = null; state.spinning = false;
+  sph.yaw = -1.2; sph.pitch = 0; sph.vYaw = 1.6; sph.vPitch = 0; // vào bước chọn bằng một vòng xoáy
   const now = performance.now();
-  deckOrder.forEach((c, i) => { c.state = 'fan'; c.delayUntil = now + dur(i * 8); });
-  updatePickUI(); showPanel('pick'); fitFan(); camTo('fan', DUR.ritual);
-  announce('Bộ bài đã xoè ra. Chọn 3 lá.');
+  deckOrder.forEach((c, i) => { c.state = 'sphere'; c.sIdx = i; c.delayUntil = now + dur(i * 9); c.scaleT = 1; });
+  updatePickUI(); showPanel('pick'); camTo('sphere', DUR.ritual);
+  announce('Bộ bài đã bay lên thành một quả cầu quanh bạn. Kéo để xoay, chạm vào lá để rút. Cần chọn 3 lá.');
 }
 function updatePickUI() {
   const left = 3 - state.picked.length;
@@ -1102,43 +1122,81 @@ function updatePickUI() {
   document.querySelectorAll('#pickPositions span').forEach((s, i) => s.classList.toggle('done', i < state.picked.length));
   $('intuitionBtn').textContent = state.intuition ? 'Rút lá đang sáng' : 'Để trực giác chọn';
 }
-function fanTargets(now) {
-  const t = now / 1000;
-  deckOrder.forEach((c, i) => {
-    if (c.state !== 'fan' || now < c.delayUntil) return;
-    const th = fanAngle(i) + state.fanRot;
-    let y = 0.02 + i * 0.0006, lift = 0;
-    if (c === state.highlighted) lift = 0.14;
-    if (c === state.intuition) lift = 0.1 + 0.06 * (0.5 + 0.5 * Math.sin((t * Math.PI * 2) / 1.2));
-    const out = lift * 0.6;
-    c.target = { x: (FAN_R + out) * Math.sin(th), y: y + lift, z: -(FAN_R + out) * Math.cos(th) + FAN_R + FAN_Z, rz: -th };
-  });
+/* Vật lý quả cầu: tự trôi chậm, quán tính sau khi thả tay, nghiêng lên/xuống có giới hạn */
+function updateSphere(dt, t) {
+  if (!state.spinning && !drag?.sphere) {
+    const fr = Math.exp(-dt * (reducedMotion ? 6 : 1.6));
+    sph.vYaw = lerp(sph.auto * (reducedMotion ? 0 : 1), sph.vYaw, fr); // trôi dần về tốc độ tự quay
+    sph.vPitch *= fr;
+    sph.yaw += sph.vYaw * dt; sph.pitch += sph.vPitch * dt;
+    sph.pitch = lerp(sph.pitch, clamp(sph.pitch, -0.45, 0.45), 1 - Math.exp(-dt * 6));
+  }
+  const slot = {};
+  for (const c of cards) {
+    if (c.state !== 'sphere') continue;
+    sphereSlot(c.sIdx, t, slot);
+    let pull = 0, s = 1;
+    if (c === state.highlighted) { pull = 0.6; s = 1.15; }
+    if (c === state.intuition) { const p = 0.5 + 0.5 * Math.sin(t * 5.2); pull = 0.8 + 0.15 * p; s = 1.2 + 0.04 * p; }
+    if (pull) slot.pos.lerp(SPHERE_C, pull / SPHERE_R); // lá được chọn tiến lại gần người xem
+    c.sPos = slot.pos.clone(); c.sQ = slot.q.clone(); c.scaleT = s;
+  }
 }
-function centerFanOn(card) { state.kbIndex = deckOrder.indexOf(card); } // vòng bài đã nằm gọn trong màn hình, không cần xoay
-$('intuitionBtn').onclick = () => {
-  if (state.stage !== 'pick') return;
+async function spinTo(card, turns = 2) {
+  const a = anglesToFace(card.sIdx);
+  const y0 = sph.yaw, p0 = sph.pitch;
+  let dy = a.yaw - y0; dy -= TAU * Math.round(dy / TAU); dy += Math.sign(dy || 1) * TAU * turns;
+  state.spinning = true; sph.vYaw = sph.vPitch = 0;
+  await tween(dur(turns ? 2800 : 700), (e) => { sph.yaw = y0 + dy * e; sph.pitch = lerp(p0, a.pitch, e); }, ease.out);
+  state.spinning = false; sph.vYaw = 0;
+}
+$('intuitionBtn').onclick = async () => {
+  if (state.stage !== 'pick' || state.spinning) return;
   if (state.intuition) { pick(state.intuition); return; }
-  const avail = deckOrder.filter((c) => c.state === 'fan');
-  state.intuition = avail[randInt(avail.length)];
-  centerFanOn(state.intuition); updatePickUI(); vibrate(15); sound.rustle(0.1, 4000, 0.06);
-  announce('Một lá bài đang phát sáng. Chạm vào nó hoặc bấm Rút lá đang sáng.');
+  const avail = cards.filter((c) => c.state === 'sphere');
+  const chosen = avail[randInt(avail.length)];
+  state.hovered = null; $('intuitionBtn').disabled = true; sound.whoosh();
+  const saved = sph.auto; sph.auto = 0;
+  await spinTo(chosen, reducedMotion ? 0 : 2);
+  $('intuitionBtn').disabled = false;
+  if (state.stage !== 'pick' || chosen.state !== 'sphere') { sph.auto = saved; return; }
+  state.intuition = chosen;
+  updatePickUI(); vibrate(15); sound.flip();
+  announce('Quả cầu dừng lại ở một lá đang phát sáng. Chạm vào nó hoặc bấm Rút lá đang sáng.');
+  // giữ yên cho tới khi người xem rút lá hoặc kéo quả cầu
+  const stop = setInterval(() => { if (state.intuition !== chosen) { sph.auto = saved; clearInterval(stop); } }, 200);
 };
 async function pick(card) {
-  if (state.stage !== 'pick' || state.picked.length >= 3 || !card || card.state !== 'fan') return;
+  if (state.stage !== 'pick' || state.picked.length >= 3 || !card || card.state !== 'sphere') return;
   const slot = state.picked.length; state.picked.push(card); card.slot = slot; card.state = 'flying';
   if (state.intuition === card) state.intuition = null;
   if (state.highlighted === card) state.highlighted = null;
+  state.hovered = null;
   updatePickUI(); vibrate(12); sound.whoosh();
   announce(`Đã chọn lá cho vị trí ${POSITIONS[slot].label}.`);
   ensureFront(card);
-  const p0 = card.holder.position.clone(), p2 = slotPos(slot), p1 = p0.clone().lerp(p2, 0.5); p1.y += 1.1;
-  const rz0 = card.holder.rotation.z, tmp = new THREE.Vector3();
-  await tween(DUR.slow + 200, (e) => {
-    const u = 1 - e;
-    tmp.set(u * u * p0.x + 2 * u * e * p1.x + e * e * p2.x, u * u * p0.y + 2 * u * e * p1.y + e * e * p2.y, u * u * p0.z + 2 * u * e * p1.z + e * e * p2.z);
-    card.holder.position.copy(tmp); card.holder.rotation.z = lerp(rz0, 0, e);
-    if (e < 0.95) emitDust(tmp, 2);
+  const h = card.holder;
+  // 1) lá rời quả cầu, bay tới trước mặt người xem
+  const p0 = h.position.clone(), q0 = h.quaternion.clone(), s0 = h.scale.x;
+  camera.getWorldDirection(_fw);
+  const front = camera.position.clone().addScaledVector(_fw, camera.aspect < 1 ? 2.4 : 1.6).add(_v.set((slot - 1) * 0.28, -0.05, 0));
+  const qFront = new THREE.Quaternion().setFromRotationMatrix(_m.lookAt(camera.position, front, camera.up));
+  const tmp = new THREE.Vector3();
+  await tween(dur(650), (e) => {
+    h.position.lerpVectors(p0, front, e); h.quaternion.slerpQuaternions(q0, qFront, e); h.scale.setScalar(lerp(s0, 1.05, e));
+    if (e < 0.95) emitDust(h.position, 2);
   }, ease.out);
+  emitDust(front, 10, 0.3);
+  await wait(220);
+  // 2) lá lượn xuống bàn, vào đúng ô của mình
+  const p1 = h.position.clone(), p2 = slotPos(slot), mid = p1.clone().lerp(p2, 0.5); mid.y += 0.6;
+  const q1 = h.quaternion.clone(), q2 = new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0, 'XYZ'));
+  await tween(dur(800), (e) => {
+    const u = 1 - e;
+    tmp.set(u * u * p1.x + 2 * u * e * mid.x + e * e * p2.x, u * u * p1.y + 2 * u * e * mid.y + e * e * p2.y, u * u * p1.z + 2 * u * e * mid.z + e * e * p2.z);
+    h.position.copy(tmp); h.quaternion.slerpQuaternions(q1, q2, e); h.scale.setScalar(lerp(1.05, 1, e));
+  }, ease.inOut);
+  h.rotation.set(-Math.PI / 2, 0, 0);
   card.state = 'placed'; card.target = { x: p2.x, y: p2.y, z: p2.z, rz: 0 };
   emitDust(p2, 14, 0.5);
   if (state.picked.length === 3 && state.picked.every((c) => c.state === 'placed')) { await wait(350); goReveal(); }
@@ -1154,9 +1212,9 @@ function ensureFront(card) {
 function goReveal() {
   if (state.stage !== 'pick') return;
   state.stage = 'reveal'; state.highlighted = null; state.revealDone = false;
-  const pile = deckOrder.filter((c) => c.state === 'fan');
+  const pile = deckOrder.filter((c) => c.state === 'sphere');
   const now = performance.now();
-  pile.forEach((c, i) => { c.state = 'pile'; c.delayUntil = now + dur(i * 5); c.target = { x: -2.4, y: 0.012 + i * 0.0026, z: 0.9, rz: 0.35 }; });
+  pile.forEach((c, i) => { c.scaleT = 1; c.state = 'pile'; c.delayUntil = now + dur(i * 5); c.target = { x: -2.4, y: 0.012 + i * 0.0026, z: 0.9, rz: 0.35 }; });
   showPanel('reveal'); camTo(() => spreadView(false), DUR.ritual);
   announce('Chạm vào từng lá để lật, hoặc bấm Lật tất cả.');
 }
@@ -1318,6 +1376,7 @@ $('againBtn').onclick = () => {
   cards.forEach((c) => {
     if (c.front.material !== blankFrontMat) { c.front.material.map.dispose(); c.front.material.dispose(); c.front.material = blankFrontMat; }
     if (c.foil) { c.flipper.remove(c.foil); c.foil.material.dispose(); c.foil = null; }
+    c.holder.scale.setScalar(1); c.inSphere = false; c.sPos = null;
     c.flipper.rotation.y = Math.PI; c.flipped = false; c.reversed = false; c.slot = -1; c.state = 'deck'; c.delayUntil = 0;
   });
   deckOrder = cards.slice(); stackTargets();
@@ -1340,49 +1399,62 @@ function hitCard(ev, filter) {
 let drag = null;
 canvas.addEventListener('pointerdown', (e) => {
   state.lastPointer = e.pointerType;
-  drag = { x: e.clientX, y: e.clientY, moved: false };
+  const now = performance.now();
+  drag = { x: e.clientX, y: e.clientY, moved: false, sphere: false, lastX: e.clientX, lastY: e.clientY, lastT: now, vx: 0, vy: 0 };
   canvas.setPointerCapture(e.pointerId);
-  if (state.stage === 'pick') { state.hovered = fanCardAt(e); if (state.hovered) vibrate(5); }
+  if (state.stage === 'pick' && !state.spinning) { drag.sphere = true; sph.vYaw = sph.vPitch = 0; } // nắm lấy quả cầu
 });
 canvas.addEventListener('pointermove', (e) => {
   if (e.pointerType === 'mouse') {
     state.lastPointer = 'mouse';
     tiltTarget.set((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1);
-    if (state.stage === 'pick' && !drag) state.hovered = fanCardAt(e);
+    if (state.stage === 'pick' && !drag) state.hovered = sphereCardAt(e);
   }
-  if (drag) {
-    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 8) drag.moved = true;
-    if (state.stage === 'pick') { // rê ngón tay dọc vòng bài: lá dưới tay nhô lên
-      const c = fanCardAt(e);
-      if (c && c !== state.hovered) vibrate(4);
-      state.hovered = c;
-    }
+  if (!drag) return;
+  if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 8) drag.moved = true;
+  if (drag.sphere && state.stage === 'pick') { // kéo để xoay quả cầu theo cả hai chiều
+    const now = performance.now(), hgt = canvas.clientHeight || innerHeight;
+    const k = THREE.MathUtils.degToRad(camera.fov) / hgt; // kéo 1 px ≈ xoay 1 px trên màn hình
+    const dYaw = (e.clientX - drag.lastX) * k, dPitch = (e.clientY - drag.lastY) * k;
+    sph.yaw -= dYaw; sph.pitch = clamp(sph.pitch - dPitch, -0.6, 0.6);
+    const dts = Math.max(1, now - drag.lastT) / 1000;
+    drag.vx = lerp(drag.vx, -dYaw / dts, 0.35); drag.vy = lerp(drag.vy, -dPitch / dts, 0.35);
+    drag.lastX = e.clientX; drag.lastY = e.clientY; drag.lastT = now;
+    if (drag.moved) { state.hovered = null; if (state.intuition) { state.intuition = null; updatePickUI(); } }
   }
 });
 canvas.addEventListener('pointerup', (e) => {
   const d = drag; drag = null; if (!d) return;
-  if (state.stage === 'pick') { // thả tay → rút lá đang nhô lên
-    const c = fanCardAt(e) || state.hovered;
+  if (state.stage === 'pick') {
+    if (d.moved) { // thả tay: quả cầu trôi tiếp theo đà
+      const idle = performance.now() - d.lastT;
+      sph.vYaw = idle > 90 ? 0 : clamp(d.vx, -6, 6); sph.vPitch = idle > 90 ? 0 : clamp(d.vy, -2, 2);
+    } else { // chạm: rút lá dưới ngón tay
+      const c = sphereCardAt(e);
+      if (c) pick(c);
+    }
     if (e.pointerType !== 'mouse') state.hovered = null;
-    if (c) pick(c);
   } else if (state.stage === 'reveal' && !d.moved) {
     const c = hitCard(e, (c) => c.state === 'placed' && state.picked.includes(c) && !c.flipped);
     if (c) flip(c);
   }
 });
 canvas.addEventListener('pointercancel', () => { drag = null; if (state.lastPointer !== 'mouse') state.hovered = null; });
+canvas.addEventListener('wheel', (e) => { // con lăn chuột / bàn di cảm ứng cũng xoay được
+  if (state.stage !== 'pick' || state.spinning) return;
+  e.preventDefault();
+  sph.vYaw = clamp(sph.vYaw + (e.deltaX || e.deltaY) * 0.004, -5, 5);
+}, { passive: false });
 window.addEventListener('keydown', (e) => {
   if (state.stage === 'pick') {
-    const avail = deckOrder.map((c, i) => [c, i]).filter(([c]) => c.state === 'fan');
-    if (!avail.length) return;
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    if (e.key.startsWith('Arrow')) {
       e.preventDefault(); state.lastPointer = 'keyboard';
-      const dir = e.key === 'ArrowRight' ? 1 : -1;
-      let i = state.kbIndex;
-      do { i = clamp(i + dir, 0, deckOrder.length - 1); } while (deckOrder[i].state !== 'fan' && i > 0 && i < deckOrder.length - 1);
-      centerFanOn(deckOrder[i]);
+      if (state.spinning) return;
+      const step = 0.22;
+      if (e.key === 'ArrowLeft') sph.vYaw = -step * 6; if (e.key === 'ArrowRight') sph.vYaw = step * 6;
+      if (e.key === 'ArrowUp') sph.vPitch = -1.2; if (e.key === 'ArrowDown') sph.vPitch = 1.2;
     } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === document.body) {
-      e.preventDefault(); pick(state.highlighted || deckOrder[state.kbIndex]);
+      e.preventDefault(); pick(state.intuition || state.highlighted || centerCard());
     }
   } else if (state.stage === 'reveal' && (e.key === 'Enter' || e.key === ' ') && document.activeElement === document.body) {
     e.preventDefault(); const c = state.picked.find((c) => !c.flipped && c.state === 'placed'); if (c) flip(c);
@@ -1517,27 +1589,40 @@ function loop(now) {
   // Trạng thái bàn bài
   if (state.stage === 'shuffle') updateShuffle(now);
   if (state.stage === 'pick') {
-    state.fanRot = lerp(state.fanRot, state.fanRotTarget, 1 - Math.exp(-dt * 10));
-    if (state.lastPointer === 'keyboard') state.highlighted = deckOrder[state.kbIndex]?.state === 'fan' ? deckOrder[state.kbIndex] : null;
-    else state.highlighted = state.hovered && state.hovered.state === 'fan' ? state.hovered : null;
-    fanTargets(now);
+    const hov = state.hovered && state.hovered.state === 'sphere' ? state.hovered : null;
+    state.highlighted = hov || (state.lastPointer === 'keyboard' && !state.spinning ? centerCard() : null);
+    updateSphere(dt, t);
   }
   const k = 1 - Math.exp(-dt * (state.stage === 'shuffle' ? 18 : 10));
   for (const c of cards) {
     if (c.state === 'flying' || c.state === 'flipping') continue;
     if (now < c.delayUntil) continue;
     const p = c.holder.position;
-    p.x = lerp(p.x, c.target.x, k); p.y = lerp(p.y, c.target.y, k); p.z = lerp(p.z, c.target.z, k);
-    c.holder.rotation.z = lerp(c.holder.rotation.z, c.target.rz, k);
+    const hq = c.holder.quaternion;
+    if (c.state === 'sphere' && c.sPos) { // trên quả cầu: bay tới chỗ của mình rồi bám theo
+      const kk = c.inSphere ? 1 - Math.exp(-dt * 16) : 1 - Math.exp(-dt * 3.2);
+      p.lerp(c.sPos, kk); hq.slerp(c.sQ, kk);
+      c.holder.scale.setScalar(lerp(c.holder.scale.x, c.scaleT, 1 - Math.exp(-dt * 10)));
+      if (!c.inSphere && p.distanceTo(c.sPos) < 0.05) c.inSphere = true;
+    } else {
+      c.inSphere = false;
+      p.x = lerp(p.x, c.target.x, k); p.y = lerp(p.y, c.target.y, k); p.z = lerp(p.z, c.target.z, k);
+      if (c.holder.scale.x !== 1) c.holder.scale.setScalar(lerp(c.holder.scale.x, 1, k));
+      _q.setFromEuler(_e2.set(-Math.PI / 2, 0, c.target.rz)); hq.slerp(_q, k);
+    }
     if (c.foil) c.foil.material.uniforms.uTime.value = t;
   }
 
   // Quầng sáng dưới lá đang chọn
   const glowCard = state.stage === 'pick' ? (state.intuition || state.highlighted) : null;
-  if (glowCard) {
-    halo.position.copy(glowCard.holder.position).y -= 0.004; halo.rotation.z = glowCard.holder.rotation.z;
+  if (glowCard) { // quầng sáng nằm ngay sau lưng lá, cùng hướng với lá
+    halo.quaternion.copy(glowCard.holder.quaternion); halo.scale.setScalar(glowCard.holder.scale.x);
+    halo.position.copy(glowCard.holder.position).addScaledVector(_v.set(0, 0, 1).applyQuaternion(glowCard.holder.quaternion), -0.01);
     halo.material.opacity = lerp(halo.material.opacity, glowCard === state.intuition ? 0.6 + 0.4 * Math.sin(t * 5.2) : 0.8, k);
   } else halo.material.opacity = lerp(halo.material.opacity, 0, k);
+  // Góc nhìn: rộng hơn khi đứng giữa quả cầu
+  const fov = fovFor();
+  if (Math.abs(camera.fov - fov) > 0.05) { camera.fov = lerp(camera.fov, fov, 1 - Math.exp(-dt * 3)); camera.updateProjectionMatrix(); }
 
   // Khung vị trí trải bài
   slotMarkers.forEach((m, i) => {
